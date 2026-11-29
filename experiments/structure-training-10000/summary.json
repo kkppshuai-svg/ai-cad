@@ -1,0 +1,3511 @@
+{
+  "trainingGroups": 10000,
+  "rewardUpdates": 21500,
+  "cumulativeTrainingGroups": 20000,
+  "cumulativeRewardUpdates": 45073,
+  "heldOutGroups": 1200,
+  "heldOutBuilds": 2580,
+  "familiesByCandidateCount": {
+    "2": 86,
+    "3": 13,
+    "4": 1
+  },
+  "metrics": {
+    "previousPolicy": {
+      "passes": 1200,
+      "totalReward": 2228.791479529761
+    },
+    "trainingBestFixed": {
+      "passes": 640,
+      "totalReward": 463.40496854303257
+    },
+    "learned": {
+      "passes": 1200,
+      "totalReward": 2228.791479529761
+    },
+    "bestMeasured": {
+      "passes": 1200,
+      "totalReward": 2228.826407988132
+    }
+  },
+  "firstChoiceComparison": {
+    "groups": 1200,
+    "changedActions": 0,
+    "before": 1200,
+    "after": 1200,
+    "improved": 0,
+    "lost": 0
+  },
+  "mountHoldout": {
+    "previousPolicy": {
+      "passes": 12,
+      "totalReward": 20.725813328039898
+    },
+    "trainingBestFixed": {
+      "passes": 12,
+      "totalReward": 20.644418054264143
+    },
+    "learned": {
+      "passes": 12,
+      "totalReward": 20.725813328039898
+    },
+    "bestMeasured": {
+      "passes": 12,
+      "totalReward": 20.760741786411025
+    }
+  },
+  "mountChallengeHoldout": {
+    "groups": 3,
+    "metrics": {
+      "previousPolicy": {
+        "passes": 3,
+        "totalReward": 5.43074819694032
+      },
+      "trainingBestFixed": {
+        "passes": 3,
+        "totalReward": 5.43074819694032
+      },
+      "learned": {
+        "passes": 3,
+        "totalReward": 5.43074819694032
+      },
+      "bestMeasured": {
+        "passes": 3,
+        "totalReward": 5.454994654545393
+      }
+    },
+    "testIndices": [
+      4,
+      6,
+      7
+    ],
+    "example": {
+      "file": "examples/mount_bridge_shoe_focus.step",
+      "testIndex": 6,
+      "action": "sliding_bridge_shoes",
+      "solidCount": 5,
+      "stepReimportPassed": true
+    }
+  },
+  "prior816Regression": {
+    "groups": 816,
+    "changedActions": 0,
+    "before": 816,
+    "after": 816,
+    "improved": 0,
+    "lost": 0,
+    "rebuiltCandidates": 0
+  },
+  "verificationFallback": {
+    "firstChoicePasses": 1200,
+    "passesAfterFiltering": 1200,
+    "sequentialChecks": 1200,
+    "replayedRejectedCases": []
+  },
+  "validStepExports": 101,
+  "allRewardsReplayed": true,
+  "baseGitCommit": "6acd01372b2a3b6f2108d4ff0ba0baf2b61ecb5f",
+  "cadqueryVersion": "2.7.0",
+  "families": [
+    {
+      "id": "mount",
+      "label": "安装板",
+      "updates": 400,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 4,
+          "totalReward": -3.702145947337871
+        },
+        "trainingBestFixed": {
+          "passes": 12,
+          "totalReward": 20.644418054264143
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 20.725813328039898
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 20.760741786411025
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 20.725813328039898
+        }
+      },
+      "example": {
+        "file": "examples/mount.step",
+        "testIndex": 0,
+        "action": "four_holes",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "beam",
+      "label": "矩形悬臂支臂",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 7,
+          "totalReward": 4.318655543003003
+        },
+        "trainingBestFixed": {
+          "passes": 12,
+          "totalReward": 16.92719922680515
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 17.600298142640792
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 17.600298142640792
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 17.600298142640792
+        }
+      },
+      "example": {
+        "file": "examples/beam.step",
+        "testIndex": 0,
+        "action": "stock_10",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "rotary_flange",
+      "label": "多孔安装法兰",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 4,
+          "totalReward": -5.674073171934319
+        },
+        "trainingBestFixed": {
+          "passes": 5,
+          "totalReward": -0.2612618021710458
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 18.9603431469881
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 18.9603431469881
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 18.9603431469881
+        }
+      },
+      "example": {
+        "file": "examples/rotary_flange.step",
+        "testIndex": 0,
+        "action": "eight_bolts",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "shaft_spacer",
+      "label": "轴用台阶隔套",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 4,
+          "totalReward": -2.4298810454083286
+        },
+        "trainingBestFixed": {
+          "passes": 8,
+          "totalReward": 10.702527743859843
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.13164904321501
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.13164904321501
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.13164904321501
+        }
+      },
+      "example": {
+        "file": "examples/shaft_spacer.step",
+        "testIndex": 0,
+        "action": "two_shoulders",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "linear_guide_slide",
+      "label": "直线滑轨与滑块",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 9,
+          "totalReward": 13.303216109555866
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 13.303216109555866
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.50595087480872
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.50595087480872
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.50595087480872
+        }
+      },
+      "example": {
+        "file": "examples/linear_guide_slide.step",
+        "testIndex": 0,
+        "action": "open_slide",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "clevis_pin",
+      "label": "叉耳、舌板和销轴",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 9,
+          "totalReward": 13.52585637849869
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 13.52585637849869
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.65261083925588
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.65261083925588
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.65261083925588
+        }
+      },
+      "example": {
+        "file": "examples/clevis_pin.step",
+        "testIndex": 0,
+        "action": "straight_ears",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "angle_bracket",
+      "label": "直角支座",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 9,
+          "totalReward": 10.460219126773605
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 10.460219126773605
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 18.52989458233598
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 18.52989458233598
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 18.52989458233598
+        }
+      },
+      "example": {
+        "file": "examples/angle_bracket.step",
+        "testIndex": 0,
+        "action": "center_rib",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "shaft_collar",
+      "label": "轴夹环",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 3,
+          "totalReward": -5.042617220517134
+        },
+        "trainingBestFixed": {
+          "passes": 4,
+          "totalReward": -2.036097159990316
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.33980054984052
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.33980054984052
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.33980054984052
+        }
+      },
+      "example": {
+        "file": "examples/shaft_collar.step",
+        "testIndex": 0,
+        "action": "split_clamp",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "keyed_hub",
+      "label": "键槽轮毂",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 4,
+          "totalReward": -2.372758339026917
+        },
+        "trainingBestFixed": {
+          "passes": 5,
+          "totalReward": 0.6345489439995833
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.691365116348
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.691365116348
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.691365116348
+        }
+      },
+      "example": {
+        "file": "examples/keyed_hub.step",
+        "testIndex": 0,
+        "action": "narrow_keyway",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "rigid_shaft_coupling",
+      "label": "刚性轴联接套",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 5,
+          "totalReward": -0.32794682123110697
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 12.608390280591314
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.69495148671013
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.69495148671013
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.69495148671013
+        }
+      },
+      "example": {
+        "file": "examples/rigid_shaft_coupling.step",
+        "testIndex": 0,
+        "action": "through_bore",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "v_groove_pulley",
+      "label": "V 槽带轮",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 4,
+          "totalReward": -3.685893450184949
+        },
+        "trainingBestFixed": {
+          "passes": 5,
+          "totalReward": -0.853221426064001
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 18.96090832444473
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 18.96090832444473
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 18.96090832444473
+        }
+      },
+      "example": {
+        "file": "examples/v_groove_pulley.step",
+        "testIndex": 0,
+        "action": "narrow_v",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "bearing_support_housing",
+      "label": "轴承支撑座",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 4,
+          "totalReward": -3.0249018739791707
+        },
+        "trainingBestFixed": {
+          "passes": 5,
+          "totalReward": 0.023940499220686196
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 19.9724118101944
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 19.9724118101944
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 19.9724118101944
+        }
+      },
+      "example": {
+        "file": "examples/bearing_support_housing.step",
+        "testIndex": 0,
+        "action": "open_bore",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "linear_toothed_rack",
+      "label": "直线齿条",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 9,
+          "totalReward": 13.446924504844127
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 13.446924504844127
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.73918504152111
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.73918504152111
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.73918504152111
+        }
+      },
+      "example": {
+        "file": "examples/linear_toothed_rack.step",
+        "testIndex": 0,
+        "action": "low_profile",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "eccentric_disk_cam",
+      "label": "偏心盘形凸轮",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 9,
+          "totalReward": 12.76399876310356
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 12.76399876310356
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.846177617946715
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.846177617946715
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.846177617946715
+        }
+      },
+      "example": {
+        "file": "examples/eccentric_disk_cam.step",
+        "testIndex": 0,
+        "action": "low_lift",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "two_pin_connecting_link",
+      "label": "双销连杆",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 9,
+          "totalReward": 13.755926276909832
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 13.755926276909832
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.145018033778502
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.145018033778502
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.145018033778502
+        }
+      },
+      "example": {
+        "file": "examples/two_pin_connecting_link.step",
+        "testIndex": 0,
+        "action": "waisted",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "wedge_leveling_support",
+      "label": "找平楔块",
+      "updates": 300,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 9,
+          "totalReward": 13.641477177414407
+        },
+        "trainingBestFixed": {
+          "passes": 9,
+          "totalReward": 13.641477177414407
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.009779709506603
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.009779709506603
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.009779709506603
+        }
+      },
+      "example": {
+        "file": "examples/wedge_leveling_support.step",
+        "testIndex": 0,
+        "action": "shallow",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "pipe_saddle",
+      "label": "管路鞍座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 8,
+          "totalReward": 9.568706705252827
+        },
+        "trainingBestFixed": {
+          "passes": 8,
+          "totalReward": 9.568706705252827
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.452845356032455
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.452845356032455
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.452845356032455
+        }
+      },
+      "example": {
+        "file": "examples/pipe_saddle.step",
+        "testIndex": 0,
+        "action": "open_saddle",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "gasket_cover",
+      "label": "垫片检修盖板",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 8,
+          "totalReward": 9.14488742421942
+        },
+        "trainingBestFixed": {
+          "passes": 8,
+          "totalReward": 9.14488742421942
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 20.98481556889716
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 20.98481556889716
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 20.98481556889716
+        }
+      },
+      "example": {
+        "file": "examples/gasket_cover.step",
+        "testIndex": 0,
+        "action": "flat_cover",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "routing_elbow",
+      "label": "线束弯角导向座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 8,
+          "totalReward": 10.771979435319226
+        },
+        "trainingBestFixed": {
+          "passes": 8,
+          "totalReward": 10.771979435319226
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.272123632124586
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.272123632124586
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.272123632124586
+        }
+      },
+      "example": {
+        "file": "examples/routing_elbow.step",
+        "testIndex": 0,
+        "action": "compact_radius",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "captured_end_stop",
+      "label": "防脱可调挡块",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 8,
+          "totalReward": 10.723085073164988
+        },
+        "trainingBestFixed": {
+          "passes": 8,
+          "totalReward": 10.723085073164988
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.09613110409587
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.09613110409587
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.09613110409587
+        }
+      },
+      "example": {
+        "file": "examples/captured_end_stop.step",
+        "testIndex": 0,
+        "action": "fixed_socket",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "spur_tooth_wheel",
+      "label": "直齿轮几何样件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.368900632303121
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.06786377810117
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 20.43676441040429
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 20.43676441040429
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 20.43676441040429
+        }
+      },
+      "example": {
+        "file": "examples/spur_tooth_wheel.step",
+        "testIndex": 0,
+        "action": "solid_web",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "belt_timing_pulley",
+      "label": "同步带轮几何样件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.507758391505159
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.507758391505159
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 19.665034728328393
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 19.665034728328393
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 19.665034728328393
+        }
+      },
+      "example": {
+        "file": "examples/belt_timing_pulley.step",
+        "testIndex": 0,
+        "action": "bare",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "roller_chain_sprocket",
+      "label": "滚子链链轮",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.8428136791559178
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.8428136791559178
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 18.908061310826998
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 18.908061310826998
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 18.908061310826998
+        }
+      },
+      "example": {
+        "file": "examples/roller_chain_sprocket.step",
+        "testIndex": 0,
+        "action": "single_row",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "friction_drive_roller",
+      "label": "摩擦传动滚轮",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.473020176525583
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.5212871164427093
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 19.994307292968294
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 19.994307292968294
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 19.994307292968294
+        }
+      },
+      "example": {
+        "file": "examples/friction_drive_roller.step",
+        "testIndex": 0,
+        "action": "straight",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "leadscrew_nut_block",
+      "label": "丝杠螺母座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.123557043353347
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.123557043353347
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.170101924233663
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.170101924233663
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.170101924233663
+        }
+      },
+      "example": {
+        "file": "examples/leadscrew_nut_block.step",
+        "testIndex": 0,
+        "action": "pass_hex",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "manual_handwheel",
+      "label": "手轮",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.473020176525583
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.178444787682495
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 20.651464964208078
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 20.651464964208078
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 20.651464964208078
+        }
+      },
+      "example": {
+        "file": "examples/manual_handwheel.step",
+        "testIndex": 0,
+        "action": "closed_disk",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "ratchet_index_wheel",
+      "label": "棘轮",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 0.8763419365094725
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 0.8763419365094725
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 19.72852280995081
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 19.72852280995081
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 19.72852280995081
+        }
+      },
+      "example": {
+        "file": "examples/ratchet_index_wheel.step",
+        "testIndex": 0,
+        "action": "positive_flank",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "geneva_index_wheel",
+      "label": "槽轮分度盘",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.9106407605554176
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.9574302663019507
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 20.268071026857367
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 20.268071026857367
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 20.268071026857367
+        }
+      },
+      "example": {
+        "file": "examples/geneva_index_wheel.step",
+        "testIndex": 0,
+        "action": "four_index",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "face_dog_clutch",
+      "label": "端面牙嵌离合件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.446916157451047
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.446916157451047
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 19.856322697230258
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 19.856322697230258
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 19.856322697230258
+        }
+      },
+      "example": {
+        "file": "examples/face_dog_clutch.step",
+        "testIndex": 0,
+        "action": "four_dog",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "offset_journal_shaft",
+      "label": "偏心轴",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.084154667280445
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.084154667280445
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.14005283405609
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.14005283405609
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.14005283405609
+        }
+      },
+      "example": {
+        "file": "examples/offset_journal_shaft.step",
+        "testIndex": 0,
+        "action": "offset_3",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "t_slot_anchor",
+      "label": "T 槽锚固件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.064763360377047
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.064763360377047
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.052190268215462
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.052190268215462
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.052190268215462
+        }
+      },
+      "example": {
+        "file": "examples/t_slot_anchor.step",
+        "testIndex": 0,
+        "action": "narrow_anchor",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "captive_nut_pocket",
+      "label": "防转螺母座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.6194087754952995
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.634166954318378
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.253575729813676
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.253575729813676
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.253575729813676
+        }
+      },
+      "example": {
+        "file": "examples/captive_nut_pocket.step",
+        "testIndex": 0,
+        "action": "hex_pocket",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "v_block_locator",
+      "label": "V 型定位块",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 1.490075118342575
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 1.6074398542510082
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.097514972593583
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.097514972593583
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.097514972593583
+        }
+      },
+      "example": {
+        "file": "examples/v_block_locator.step",
+        "testIndex": 0,
+        "action": "narrow_v",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "dowel_locating_base",
+      "label": "双销定位基板",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.4691709360893674
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.4691709360893674
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.933664221311354
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.933664221311354
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.933664221311354
+        }
+      },
+      "example": {
+        "file": "examples/dowel_locating_base.step",
+        "testIndex": 0,
+        "action": "close_dowels",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "panel_hinge_leaf",
+      "label": "面板合页",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.8810718713458576
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.8810718713458576
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.758047401829305
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.758047401829305
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.758047401829305
+        }
+      },
+      "example": {
+        "file": "examples/panel_hinge_leaf.step",
+        "testIndex": 0,
+        "action": "centred_hinge",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "telescoping_square_sleeve",
+      "label": "伸缩方套",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.193321035415136
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.193321035415136
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.26352413284639
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.26352413284639
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.26352413284639
+        }
+      },
+      "example": {
+        "file": "examples/telescoping_square_sleeve.step",
+        "testIndex": 0,
+        "action": "compact_sleeve",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "ball_end_joint",
+      "label": "球头接头",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.479812667725245
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.511729931723419
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.991542599448664
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.991542599448664
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.991542599448664
+        }
+      },
+      "example": {
+        "file": "examples/ball_end_joint.step",
+        "testIndex": 0,
+        "action": "retaining_socket",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "vise_soft_jaw",
+      "label": "台钳软爪",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.907570182572118
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.9420518705715213
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.849622053143637
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.849622053143637
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.849622053143637
+        }
+      },
+      "example": {
+        "file": "examples/vise_soft_jaw.step",
+        "testIndex": 0,
+        "action": "vee_jaw",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "c_style_edge_clamp",
+      "label": "C 形边夹",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.8519718005390566
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.8519718005390566
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.401700550023047
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.401700550023047
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.401700550023047
+        }
+      },
+      "example": {
+        "file": "examples/c_style_edge_clamp.step",
+        "testIndex": 0,
+        "action": "compact_frame",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "sliding_latch_keeper",
+      "label": "门闩导向座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.741702848257475
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.741702848257475
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.48408787522453
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.48408787522453
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.48408787522453
+        }
+      },
+      "example": {
+        "file": "examples/sliding_latch_keeper.step",
+        "testIndex": 0,
+        "action": "raised_keeper",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "fluid_elbow",
+      "label": "流道弯头",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.235982287888214
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.235982287888214
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.345356255127793
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.345356255127793
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.345356255127793
+        }
+      },
+      "example": {
+        "file": "examples/fluid_elbow.step",
+        "testIndex": 0,
+        "action": "short_elbow",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "branch_manifold",
+      "label": "分流歧管",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.018959318111922
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.018959318111922
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.020351257545688
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.020351257545688
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.020351257545688
+        }
+      },
+      "example": {
+        "file": "examples/branch_manifold.step",
+        "testIndex": 0,
+        "action": "side_exit",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "ball_check_cage",
+      "label": "止回阀球笼",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.136335532380781
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.136335532380781
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.200492530189493
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.200492530189493
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.200492530189493
+        }
+      },
+      "example": {
+        "file": "examples/ball_check_cage.step",
+        "testIndex": 0,
+        "action": "compact_cage",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "labyrinth_seal_pair",
+      "label": "迷宫密封环对",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.352529167604151
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.352529167604151
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.93710798963465
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.93710798963465
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.93710798963465
+        }
+      },
+      "example": {
+        "file": "examples/labyrinth_seal_pair.step",
+        "testIndex": 0,
+        "action": "shallow_labyrinth",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "filter_cartridge_cage",
+      "label": "滤网护笼",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.624790588454578
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.6344895969919806
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.259280185446556
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.259280185446556
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.259280185446556
+        }
+      },
+      "example": {
+        "file": "examples/filter_cartridge_cage.step",
+        "testIndex": 0,
+        "action": "single_band",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "louver_vent_plate",
+      "label": "百叶通风板",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.6378493732590087
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.6378493732590087
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.27588736482882
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.27588736482882
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.27588736482882
+        }
+      },
+      "example": {
+        "file": "examples/louver_vent_plate.step",
+        "testIndex": 0,
+        "action": "low_blade",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "finned_heat_sink",
+      "label": "鳍片散热器",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.628236531116793
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.628236531116793
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.026066136345914
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.026066136345914
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.026066136345914
+        }
+      },
+      "example": {
+        "file": "examples/finned_heat_sink.step",
+        "testIndex": 0,
+        "action": "short_fins",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "flexure_hinge_strip",
+      "label": "柔性铰链片",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.847334808345381
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.847334808345381
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.647363839514668
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.647363839514668
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.647363839514668
+        }
+      },
+      "example": {
+        "file": "examples/flexure_hinge_strip.step",
+        "testIndex": 0,
+        "action": "thin_section",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "parallel_gripper_fingers",
+      "label": "平行夹爪",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.747335343072495
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.747335343072495
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.46723128952111
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.46723128952111
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.46723128952111
+        }
+      },
+      "example": {
+        "file": "examples/parallel_gripper_fingers.step",
+        "testIndex": 0,
+        "action": "straight_tip",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "rotary_plug_valve",
+      "label": "旋塞阀芯与阀体",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.2930373111741393
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.2930373111741393
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.5856733931376
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.5856733931376
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.5856733931376
+        }
+      },
+      "example": {
+        "file": "examples/rotary_plug_valve.step",
+        "testIndex": 0,
+        "action": "select_x",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "scotch_yoke_drive",
+      "label": "曲柄滑槽往复机构",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.5385645486009
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.5385645486009
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.3501337071579
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.3501337071579
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.3501337071579
+        }
+      },
+      "example": {
+        "file": "examples/scotch_yoke_drive.step",
+        "testIndex": 0,
+        "action": "compact_yoke_crank",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "eccentric_roller_follower",
+      "label": "偏心圆盘滚轮从动机构",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.2883944580362465
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.2883944580362465
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.974994639483032
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.974994639483032
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.974994639483032
+        }
+      },
+      "example": {
+        "file": "examples/eccentric_roller_follower.step",
+        "testIndex": 0,
+        "action": "small_eccentric_cam",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "slotted_quick_return",
+      "label": "槽杆式急回机构",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.506206849969895
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.506206849969895
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.318238277785913
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.318238277785913
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.318238277785913
+        }
+      },
+      "example": {
+        "file": "examples/slotted_quick_return.step",
+        "testIndex": 0,
+        "action": "compact_slotted_lever",
+        "solidCount": 4,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "bell_crank_linkage",
+      "label": "转向摇臂机构",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.237004710031583
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.237004710031583
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.47035675009259
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.47035675009259
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.47035675009259
+        }
+      },
+      "example": {
+        "file": "examples/bell_crank_linkage.step",
+        "testIndex": 0,
+        "action": "right_angle_arm",
+        "solidCount": 4,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "guided_scissor_stage",
+      "label": "导轨剪叉升降机构",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.528417612815125
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.528417612815125
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.965997607753728
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.965997607753728
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.965997607753728
+        }
+      },
+      "example": {
+        "file": "examples/guided_scissor_stage.step",
+        "testIndex": 0,
+        "action": "compact_scissor_links",
+        "solidCount": 9,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "split_bearing_pedestal",
+      "label": "可拆分轴承座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.030930187312037
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.030930187312037
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.45345053015995
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.45345053015995
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.45345053015995
+        }
+      },
+      "example": {
+        "file": "examples/split_bearing_pedestal.step",
+        "testIndex": 0,
+        "action": "top_split",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "floating_nut_carrier",
+      "label": "双向选型浮动螺母组件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.375981171465017
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.375981171465017
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.550930136926993
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.550930136926993
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.550930136926993
+        }
+      },
+      "example": {
+        "file": "examples/floating_nut_carrier.step",
+        "testIndex": 0,
+        "action": "x_float_cage",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "shaft_axial_retainer_stack",
+      "label": "轴向卡环限位组件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.469059441859585
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.469059441859585
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.29858808936519
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.29858808936519
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.29858808936519
+        }
+      },
+      "example": {
+        "file": "examples/shaft_axial_retainer_stack.step",
+        "testIndex": 0,
+        "action": "close_axial_stack",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "removable_linear_guard",
+      "label": "直线机构可拆护罩",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.2993648019941775
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.2993648019941775
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.592401412613416
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.592401412613416
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.592401412613416
+        }
+      },
+      "example": {
+        "file": "examples/removable_linear_guard.step",
+        "testIndex": 0,
+        "action": "top_lift_cover",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "face_radial_seal_gland",
+      "label": "端面或径向密封压盖",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.442236891434911
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.442236891434911
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.27739831560987
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.27739831560987
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.27739831560987
+        }
+      },
+      "example": {
+        "file": "examples/face_radial_seal_gland.step",
+        "testIndex": 0,
+        "action": "flange_face_groove",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "tube_bulkhead_feedthrough",
+      "label": "穿板通管接头",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.9219971800935456
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.9219971800935456
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.5636703424071
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.5636703424071
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.5636703424071
+        }
+      },
+      "example": {
+        "file": "examples/tube_bulkhead_feedthrough.step",
+        "testIndex": 0,
+        "action": "short_shank",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "sanitary_face_ferrule",
+      "label": "带密封槽的卫生级卡箍接管",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.231566401699221
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.231566401699221
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.461749144681512
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.461749144681512
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.461749144681512
+        }
+      },
+      "example": {
+        "file": "examples/sanitary_face_ferrule.step",
+        "testIndex": 0,
+        "action": "inner_groove",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "angled_y_junction",
+      "label": "斜支管 Y 形接头",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.6114057504840185
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.6114057504840185
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.220950766352743
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.220950766352743
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.220950766352743
+        }
+      },
+      "example": {
+        "file": "examples/angled_y_junction.step",
+        "testIndex": 0,
+        "action": "left_lateral",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "tapered_metering_needle",
+      "label": "锥针节流机构",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.083921892262337
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.083921892262337
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.165966825396424
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.165966825396424
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.165966825396424
+        }
+      },
+      "example": {
+        "file": "examples/tapered_metering_needle.step",
+        "testIndex": 0,
+        "action": "insert_metering_stem",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "replaceable_orifice_insert",
+      "label": "可更换孔板芯",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.3967421962198046
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.415615999787682
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.812358196007487
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.812358196007487
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.812358196007487
+        }
+      },
+      "example": {
+        "file": "examples/replaceable_orifice_insert.step",
+        "testIndex": 0,
+        "action": "fine_orifice",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "coaxial_two_path_jacket",
+      "label": "同轴双通路夹套",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.3895360821458596
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.3895360821458596
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.130592256703892
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.130592256703892
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.130592256703892
+        }
+      },
+      "example": {
+        "file": "examples/coaxial_two_path_jacket.step",
+        "testIndex": 0,
+        "action": "close_jacket",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "staggered_baffle_duct",
+      "label": "错列挡板导流筒",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.511147092656581
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.511147092656581
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.019721749912854
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.019721749912854
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.019721749912854
+        }
+      },
+      "example": {
+        "file": "examples/staggered_baffle_duct.step",
+        "testIndex": 0,
+        "action": "left_first",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "corrugated_expansion_sleeve",
+      "label": "波纹管接套",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.30824041312852
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.30824041312852
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.515634762520076
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.515634762520076
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.515634762520076
+        }
+      },
+      "example": {
+        "file": "examples/corrugated_expansion_sleeve.step",
+        "testIndex": 0,
+        "action": "three_corrugations",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "rectangular_round_transition",
+      "label": "方圆变径接管",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.3051872121209884
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.469941584054358
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.375128796175346
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.375128796175346
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.375128796175346
+        }
+      },
+      "example": {
+        "file": "examples/rectangular_round_transition.step",
+        "testIndex": 0,
+        "action": "small_round_exit",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "isolated_dual_circuit_block",
+      "label": "双回路隔离分配块",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 1.1959654798953063
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 1.1959654798953063
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 19.1879120898955
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 19.1879120898955
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 19.1879120898955
+        }
+      },
+      "example": {
+        "file": "examples/isolated_dual_circuit_block.step",
+        "testIndex": 0,
+        "action": "parallel_ports",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "oldham_cross_slider",
+      "label": "十字滑块联轴器",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.593848743123808
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.593848743123808
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.918984738930973
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.918984738930973
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.918984738930973
+        }
+      },
+      "example": {
+        "file": "examples/oldham_cross_slider.step",
+        "testIndex": 0,
+        "action": "short_cross_grooves",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "cardan_cross_yokes",
+      "label": "十字轴万向节叉架",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.190134709287849
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.190134709287849
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.36810662573338
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.36810662573338
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.36810662573338
+        }
+      },
+      "example": {
+        "file": "examples/cardan_cross_yokes.step",
+        "testIndex": 0,
+        "action": "small_yoke_journals",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "belt_idler_tension_slot",
+      "label": "偏置惰轮张紧支架",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.6090270550744927
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.609261070829406
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.218288125903896
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.218288125903896
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.218288125903896
+        }
+      },
+      "example": {
+        "file": "examples/belt_idler_tension_slot.step",
+        "testIndex": 0,
+        "action": "below_center_slot",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "miter_axis_bearing_carrier",
+      "label": "直交锥齿轮轴承载体",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.5892056186091743
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.5892056186091743
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.075274698980635
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.075274698980635
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.075274698980635
+        }
+      },
+      "example": {
+        "file": "examples/miter_axis_bearing_carrier.step",
+        "testIndex": 0,
+        "action": "low_intersecting_axes",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "roller_freewheel_ramp",
+      "label": "滚柱超越离合楔轨样段",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.8623714825473168
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.8623714825473168
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.724703095004898
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.724703095004898
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.724703095004898
+        }
+      },
+      "example": {
+        "file": "examples/roller_freewheel_ramp.step",
+        "testIndex": 0,
+        "action": "release_right",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "dual_nut_preload_cartridge",
+      "label": "双螺母预紧调节套",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.051127229824277
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.051127229824277
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.00871798178017
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.00871798178017
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.00871798178017
+        }
+      },
+      "example": {
+        "file": "examples/dual_nut_preload_cartridge.step",
+        "testIndex": 0,
+        "action": "short_spacer_pocket",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "detent_indexing_drum",
+      "label": "弹簧柱塞分度鼓",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.4288990004192974
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.4288990004192974
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.855158285843213
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.855158285843213
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.855158285843213
+        }
+      },
+      "example": {
+        "file": "examples/detent_indexing_drum.step",
+        "testIndex": 0,
+        "action": "radial_detents",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "slip_spline_coupling",
+      "label": "滑移花键联轴套",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.4629443074222217
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.464121240239538
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.92706554766176
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.92706554766176
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.92706554766176
+        }
+      },
+      "example": {
+        "file": "examples/slip_spline_coupling.step",
+        "testIndex": 0,
+        "action": "four_spline_keys",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "captured_face_cam_follower",
+      "label": "闭槽盘形端面凸轮",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 1.774744608853148
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 1.7749730533279318
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.54971766218108
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.54971766218108
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.54971766218108
+        }
+      },
+      "example": {
+        "file": "examples/captured_face_cam_follower.step",
+        "testIndex": 0,
+        "action": "concentric_face_track",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "over_center_toggle_links",
+      "label": "过中心肘节锁扣静态样件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.409205116927283
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.409205116927283
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.817741912440685
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.817741912440685
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.817741912440685
+        }
+      },
+      "example": {
+        "file": "examples/over_center_toggle_links.step",
+        "testIndex": 0,
+        "action": "knee_toward_positive",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "joggled_panel_seam",
+      "label": "错台搭接钣金接缝",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.204979297883927
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.205570760156808
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.810550058040736
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.810550058040736
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.810550058040736
+        }
+      },
+      "example": {
+        "file": "examples/joggled_panel_seam.step",
+        "testIndex": 0,
+        "action": "flush_joggle",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "bulkhead_edge_grommet",
+      "label": "机箱穿线孔护套",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.3361154452069925
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.343472486305698
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.47958793151269
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.47958793151269
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.47958793151269
+        }
+      },
+      "example": {
+        "file": "examples/bulkhead_edge_grommet.step",
+        "testIndex": 0,
+        "action": "round_collar",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "raised_floor_drain_tray",
+      "label": "带翻边排液托盘",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 1.6582884490646952
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 1.6582884490646952
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.51186784880775
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.51186784880775
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.51186784880775
+        }
+      },
+      "example": {
+        "file": "examples/raised_floor_drain_tray.step",
+        "testIndex": 0,
+        "action": "left_floor_outlet",
+        "solidCount": 1,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "cabinet_door_overlap_baffle",
+      "label": "柜门搭接挡边",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.185926160936855
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.185926160936855
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.36474914505227
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.36474914505227
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.36474914505227
+        }
+      },
+      "example": {
+        "file": "examples/cabinet_door_overlap_baffle.step",
+        "testIndex": 0,
+        "action": "rear_baffle",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "pcb_card_guide_pair",
+      "label": "印制板双边插卡导轨",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.6413665728514633
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.6413665728514633
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.171879223779563
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.171879223779563
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.171879223779563
+        }
+      },
+      "example": {
+        "file": "examples/pcb_card_guide_pair.step",
+        "testIndex": 0,
+        "action": "thin_board_track",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "pcb_standoff_frame",
+      "label": "电路板隔高支柱组件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.815311630542684
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.815311630542684
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.378414597995924
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.378414597995924
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.378414597995924
+        }
+      },
+      "example": {
+        "file": "examples/pcb_standoff_frame.step",
+        "testIndex": 0,
+        "action": "low_standoffs",
+        "solidCount": 6,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "recessed_panel_handle",
+      "label": "柜门内嵌拉手托槽",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.2204906729554255
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.2204906729554255
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.718256936106577
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.718256936106577
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.718256936106577
+        }
+      },
+      "example": {
+        "file": "examples/recessed_panel_handle.step",
+        "testIndex": 0,
+        "action": "shallow_drawn_pocket",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "din_rail_equipment_foot",
+      "label": "顶帽导轨设备卡脚",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.381008973372767
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.378282447176325
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.35929142054909
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.35929142054909
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.35929142054909
+        }
+      },
+      "example": {
+        "file": "examples/din_rail_equipment_foot.step",
+        "testIndex": 0,
+        "action": "compact_rail_foot",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "rack_ear_pair",
+      "label": "设备机架安装耳组件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 1.5406602410483048
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 1.5406602410483048
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 19.859980971384363
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 19.859980971384363
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 19.859980971384363
+        }
+      },
+      "example": {
+        "file": "examples/rack_ear_pair.step",
+        "testIndex": 0,
+        "action": "flush_ears",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "keyhole_panel_hanger",
+      "label": "设备板钥匙孔挂件",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.108550437621021
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.108550437621021
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.211413700241895
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.211413700241895
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.211413700241895
+        }
+      },
+      "example": {
+        "file": "examples/keyhole_panel_hanger.step",
+        "testIndex": 0,
+        "action": "vertical_keyholes",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "vacuum_cup_fixture_plate",
+      "label": "双吸盘工装板",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 0.6150531208896066
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 0.6150531208896066
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.209891569692203
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.209891569692203
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.209891569692203
+        }
+      },
+      "example": {
+        "file": "examples/vacuum_cup_fixture_plate.step",
+        "testIndex": 0,
+        "action": "x_ports",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "spring_index_plunger",
+      "label": "弹簧定位销套筒",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.250512215079903
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.250512215079903
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.415200057350496
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.415200057350496
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.415200057350496
+        }
+      },
+      "example": {
+        "file": "examples/spring_index_plunger.step",
+        "testIndex": 0,
+        "action": "compact_cartridge",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "quick_pull_stud_receiver",
+      "label": "拉钉快装接座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.22867129457011
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.22867129457011
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.445311937158777
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.445311937158777
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.445311937158777
+        }
+      },
+      "example": {
+        "file": "examples/quick_pull_stud_receiver.step",
+        "testIndex": 0,
+        "action": "shallow_receiver",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "screw_jack_swivel_foot",
+      "label": "螺杆支撑球铰脚座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 4.2230729070538535
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 4.2230729070538535
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.36175775527491
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.36175775527491
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.36175775527491
+        }
+      },
+      "example": {
+        "file": "examples/screw_jack_swivel_foot.step",
+        "testIndex": 0,
+        "action": "low_swivel",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "two_shoe_expanding_mandrel",
+      "label": "双块胀芯夹具",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.412542661522761
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.412542661522761
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.43084384556148
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.43084384556148
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.43084384556148
+        }
+      },
+      "example": {
+        "file": "examples/two_shoe_expanding_mandrel.step",
+        "testIndex": 0,
+        "action": "small_shoes",
+        "solidCount": 3,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "oscillating_rotary_end_stop",
+      "label": "摆臂双向硬限位",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.333121877934061
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.333121877934061
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.65498528519275
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.65498528519275
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.65498528519275
+        }
+      },
+      "example": {
+        "file": "examples/oscillating_rotary_end_stop.step",
+        "testIndex": 0,
+        "action": "quarter_arc_stop",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "interchangeable_punch_die",
+      "label": "可换冲头与凹模",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.407082775930487
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.407082775930487
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.80697173496129
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.80697173496129
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.80697173496129
+        }
+      },
+      "example": {
+        "file": "examples/interchangeable_punch_die.step",
+        "testIndex": 0,
+        "action": "round_tool",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "indexable_insert_holder",
+      "label": "可转位刀片座",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.9295100865141452
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.9295100865141452
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 22.84684777817108
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 22.84684777817108
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 22.84684777817108
+        }
+      },
+      "example": {
+        "file": "examples/indexable_insert_holder.step",
+        "testIndex": 0,
+        "action": "three_index_seat",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "trunnion_tilt_workholder",
+      "label": "耳轴翻转工装",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 3.578099065820831
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 3.578099065820831
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 23.05530689922206
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 23.05530689922206
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 23.05530689922206
+        }
+      },
+      "example": {
+        "file": "examples/trunnion_tilt_workholder.step",
+        "testIndex": 0,
+        "action": "short_yoke",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    },
+    {
+      "id": "three_ball_kinematic_coupler",
+      "label": "锥槽平面三点定位联接",
+      "updates": 200,
+      "metrics": {
+        "stockBaseline": {
+          "passes": 6,
+          "totalReward": 2.9679679720059706
+        },
+        "trainingBestFixed": {
+          "passes": 6,
+          "totalReward": 2.9679679720059706
+        },
+        "learned": {
+          "passes": 12,
+          "totalReward": 21.54738040871147
+        },
+        "bestMeasured": {
+          "passes": 12,
+          "totalReward": 21.54738040871147
+        },
+        "previousPolicy": {
+          "passes": 12,
+          "totalReward": 21.54738040871147
+        }
+      },
+      "example": {
+        "file": "examples/three_ball_kinematic_coupler.step",
+        "testIndex": 0,
+        "action": "compact_seat_pattern",
+        "solidCount": 2,
+        "stepReimportPassed": true
+      }
+    }
+  ]
+}

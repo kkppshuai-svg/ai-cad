@@ -10,6 +10,8 @@ AI-CAD 把 FBS 的行为目标连到工程验证。系统从用户需求中提�
 
 离线尺寸策略使用 BRep 重建和工程验收结果计算奖励，并在留出算例上与固定规则比较。[尺寸策略训练与评估](docs/reinforcement-learning.md)
 
+100 类机械结构的离线实验已累计训练 20,000 组，保留每个候选的数字验收证据。[训练结果与复现](experiments/structure-training-10000/README.md)
+
 ## 从需求到验证和策略更新
 
 ```mermaid

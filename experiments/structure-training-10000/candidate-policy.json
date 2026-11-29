@@ -1,0 +1,1989 @@
+{
+  "format": "aicad-multistructure-experiment-v1",
+  "trainingGroups": 20000,
+  "rewardUpdates": 45073,
+  "incrementalTrainingGroups": 10000,
+  "incrementalRewardUpdates": 21500,
+  "sourcePolicySha256": "a7adf9dc6545820a075652f53efe8cf78c20c9e0f7a33d7b0b31fd832de75b28",
+  "baseGitCommit": "6acd01372b2a3b6f2108d4ff0ba0baf2b61ecb5f",
+  "learningRate": 0.2,
+  "orderSeed": 42,
+  "families": {
+    "mount": {
+      "label": "安装板",
+      "actions": [
+        "four_holes",
+        "twin_slots",
+        "four_slots",
+        "sliding_bridge_shoes"
+      ],
+      "defaultAction": "sliding_bridge_shoes",
+      "q": {
+        "4/0/1": {
+          "four_holes": 1.7014647945954002,
+          "twin_slots": -1.4999999996180557,
+          "four_slots": -1.2499999823315293,
+          "sliding_bridge_shoes": 1.6894174443058159
+        },
+        "2/1/0": {
+          "four_holes": -1.249999999378346,
+          "twin_slots": 1.6477196779944105,
+          "four_slots": 1.6543342727303443,
+          "sliding_bridge_shoes": 1.646465786162401
+        },
+        "4/1/1": {
+          "four_holes": -1.4468924143348694,
+          "twin_slots": -1.4999996143348693,
+          "four_slots": -1.2499908656147667,
+          "sliding_bridge_shoes": 1.5351831503727167
+        },
+        "2/0/0": {
+          "four_holes": 1.6458257390749043,
+          "twin_slots": 1.2400029589627757,
+          "four_slots": 1.243799232837315,
+          "sliding_bridge_shoes": 1.642800764444759
+        },
+        "4/1/0": {
+          "four_holes": -1.2499908656147667,
+          "twin_slots": -1.2499908656147667,
+          "four_slots": 1.7562723079125087,
+          "sliding_bridge_shoes": 1.55524339774619
+        },
+        "4/1/0|neighbor_clear": {
+          "four_holes": -1.2499999823315293,
+          "twin_slots": -1.2499999823315293,
+          "four_slots": 1.6985629919576815,
+          "sliding_bridge_shoes": 1.6812764359946968
+        },
+        "4/1/0|neighbor_overlap": {
+          "four_holes": -1.2499999999466003,
+          "twin_slots": -1.2499999999466003,
+          "four_slots": 0.21371299332459742,
+          "sliding_bridge_shoes": 1.8093524936980068
+        },
+        "4/1/1|neighbor_clear": {
+          "four_holes": -1.4391050002489492,
+          "twin_slots": -1.4999999990675188,
+          "four_slots": -1.2499999779144118,
+          "sliding_bridge_shoes": 1.6696065215139269
+        },
+        "4/1/1|neighbor_overlap": {
+          "four_holes": -1.3868489268698512,
+          "twin_slots": -1.4999999990675188,
+          "four_slots": -1.2499999779144118,
+          "sliding_bridge_shoes": 1.8095352478728404
+        }
+      }
+    },
+    "beam": {
+      "label": "矩形悬臂支臂",
+      "actions": [
+        "stock_6",
+        "stock_8",
+        "stock_10"
+      ],
+      "defaultAction": "stock_10",
+      "q": {
+        "general": {
+          "stock_6": -1.2499803022446676,
+          "stock_8": 1.512519666946135,
+          "stock_10": 1.4568514778047883
+        },
+        "compact": {
+          "stock_6": 1.5916300361189326,
+          "stock_8": 1.5207544608896058,
+          "stock_10": 1.4650454051713748
+        },
+        "stiff": {
+          "stock_6": -1.249999999999989,
+          "stock_8": -1.249999999999989,
+          "stock_10": 1.36500667651108
+        }
+      }
+    },
+    "rotary_flange": {
+      "label": "多孔安装法兰",
+      "actions": [
+        "four_bolts",
+        "six_bolts",
+        "eight_bolts"
+      ],
+      "defaultAction": "eight_bolts",
+      "q": {
+        "min_bolts_6": {
+          "four_bolts": -1.4999999999999791,
+          "six_bolts": 1.6089715658805375,
+          "eight_bolts": -1.1666666666666505
+        },
+        "min_bolts_4": {
+          "four_bolts": 1.6313808571068862,
+          "six_bolts": -1.1666666666666663,
+          "eight_bolts": -1.1666666666666663
+        },
+        "min_bolts_8": {
+          "four_bolts": -1.4999999999999867,
+          "six_bolts": -1.4999999999999867,
+          "eight_bolts": 1.62863478837859
+        }
+      }
+    },
+    "shaft_spacer": {
+      "label": "轴用台阶隔套",
+      "actions": [
+        "straight",
+        "one_shoulder",
+        "two_shoulders"
+      ],
+      "defaultAction": "two_shoulders",
+      "q": {
+        "outer_supports_1": {
+          "straight": -1.1666666666666505,
+          "one_shoulder": 1.9203094794025126,
+          "two_shoulders": 1.9105658383046829
+        },
+        "outer_supports_0": {
+          "straight": 1.9354475959204496,
+          "one_shoulder": -1.1666666666666663,
+          "two_shoulders": -1.1666666666666663
+        },
+        "outer_supports_2": {
+          "straight": -1.3333333333333215,
+          "one_shoulder": -1.1666666666666565,
+          "two_shoulders": 1.9256339070151434
+        }
+      }
+    },
+    "linear_guide_slide": {
+      "label": "直线滑轨与滑块",
+      "actions": [
+        "open_slide",
+        "captured_slide"
+      ],
+      "defaultAction": "open_slide",
+      "q": {
+        "anti_lift": {
+          "open_slide": -1.1999999999999833,
+          "captured_slide": 1.8380804635082075
+        },
+        "top_access": {
+          "open_slide": 1.8634783540866868,
+          "captured_slide": -1.1999999999999995
+        },
+        "general": {
+          "open_slide": 1.8716555705084266,
+          "captured_slide": 1.8589916877642276
+        }
+      }
+    },
+    "clevis_pin": {
+      "label": "叉耳、舌板和销轴",
+      "actions": [
+        "straight_ears",
+        "ribbed_ears"
+      ],
+      "defaultAction": "straight_ears",
+      "q": {
+        "large_ear_root": {
+          "straight_ears": -1.1666666666666505,
+          "ribbed_ears": 1.8611051556933271
+        },
+        "compact": {
+          "straight_ears": 1.8862521592887005,
+          "ribbed_ears": -1.1666666666666663
+        },
+        "general": {
+          "straight_ears": 1.8915484859149747,
+          "ribbed_ears": 1.8770977608415211
+        }
+      }
+    },
+    "angle_bracket": {
+      "label": "直角支座",
+      "actions": [
+        "plain",
+        "center_rib",
+        "side_ribs"
+      ],
+      "defaultAction": "center_rib",
+      "q": {
+        "center_access": {
+          "plain": -1.1666666666666505,
+          "center_rib": -1.1666666666666505,
+          "side_ribs": 1.5206564737027108
+        },
+        "open": {
+          "plain": 1.601484247444607,
+          "center_rib": 1.5754897092155995,
+          "side_ribs": 1.5517152030822368
+        },
+        "edge_access": {
+          "plain": -1.1666666666666565,
+          "center_rib": 1.5922487318840104,
+          "side_ribs": -1.1666666666666565
+        }
+      }
+    },
+    "shaft_collar": {
+      "label": "轴夹环",
+      "actions": [
+        "plain_ring",
+        "set_screw",
+        "split_clamp"
+      ],
+      "defaultAction": "plain_ring",
+      "q": {
+        "radial_fastener": {
+          "plain_ring": -1.1666666666666505,
+          "set_screw": 1.84267091123755,
+          "split_clamp": -1.1666666666666505
+        },
+        "continuous_ring": {
+          "plain_ring": 1.8686477839257372,
+          "set_screw": -1.1666666666666663,
+          "split_clamp": -1.1666666666666663
+        },
+        "blocked_shaft_ends": {
+          "plain_ring": -1.1666666666666565,
+          "set_screw": -1.1666666666666565,
+          "split_clamp": 1.7746516828420154
+        }
+      }
+    },
+    "keyed_hub": {
+      "label": "键槽轮毂",
+      "actions": [
+        "narrow_keyway",
+        "standard_keyway",
+        "wide_keyway"
+      ],
+      "defaultAction": "narrow_keyway",
+      "q": {
+        "3.92": {
+          "narrow_keyway": -1.1999999955535838,
+          "standard_keyway": 1.7814746655789218,
+          "wide_keyway": -1.1999999955535838
+        },
+        "4.92": {
+          "narrow_keyway": -1.1999999891444915,
+          "standard_keyway": -1.1999999891444915,
+          "wide_keyway": 1.7784919354398836
+        },
+        "2.92": {
+          "narrow_keyway": 1.7910033153096616,
+          "standard_keyway": -1.1999999977234348,
+          "wide_keyway": -1.1999999977234348
+        }
+      }
+    },
+    "rigid_shaft_coupling": {
+      "label": "刚性轴联接套",
+      "actions": [
+        "through_bore",
+        "stepped_bore",
+        "opposed_blind_bores"
+      ],
+      "defaultAction": "stepped_bore",
+      "q": {
+        "reducer": {
+          "through_bore": -1.2499999953683165,
+          "stepped_bore": 1.76265834020776,
+          "opposed_blind_bores": -1.2499999953683165
+        },
+        "stop": {
+          "through_bore": -1.4999999864306144,
+          "stepped_bore": -1.2499999886921789,
+          "opposed_blind_bores": 1.7362500819725364
+        },
+        "equal": {
+          "through_bore": 1.8186801333910296,
+          "stepped_bore": 1.8186801333910296,
+          "opposed_blind_bores": -1.2499999976285783
+        }
+      }
+    },
+    "v_groove_pulley": {
+      "label": "V 槽带轮",
+      "actions": [
+        "narrow_v",
+        "standard_v",
+        "wide_v"
+      ],
+      "defaultAction": "narrow_v",
+      "q": {
+        "6.84": {
+          "narrow_v": -1.2499999953683165,
+          "standard_v": 1.519555333072498,
+          "wide_v": -1.2499999953683165
+        },
+        "8.84": {
+          "narrow_v": -1.2499999886921789,
+          "standard_v": -1.2499999886921789,
+          "wide_v": 1.510244924509798
+        },
+        "4.84": {
+          "narrow_v": 1.5389288427809418,
+          "standard_v": -1.2499999976285783,
+          "wide_v": -1.2499999976285783
+        }
+      }
+    },
+    "bearing_support_housing": {
+      "label": "轴承支撑座",
+      "actions": [
+        "open_bore",
+        "one_counterbore",
+        "two_counterbores"
+      ],
+      "defaultAction": "open_bore",
+      "q": {
+        "single_seat": {
+          "open_bore": -1.1999999955535838,
+          "one_counterbore": 1.611598977128135,
+          "two_counterbores": -1.1999999955535838
+        },
+        "two_seats": {
+          "open_bore": -1.1999999891444915,
+          "one_counterbore": -1.1999999891444915,
+          "two_counterbores": 1.6213891084816445
+        },
+        "open_service": {
+          "open_bore": 1.667390044342825,
+          "one_counterbore": -1.1999999977234348,
+          "two_counterbores": -1.1999999977234348
+        }
+      }
+    },
+    "linear_toothed_rack": {
+      "label": "直线齿条",
+      "actions": [
+        "low_profile",
+        "standard",
+        "deep_profile"
+      ],
+      "defaultAction": "standard",
+      "q": {
+        "medium": {
+          "low_profile": -1.1999999955535838,
+          "standard": 1.8912503811064643,
+          "deep_profile": 1.8818755529402678
+        },
+        "deep": {
+          "low_profile": -1.1999999891444915,
+          "standard": -1.1999999891444915,
+          "deep_profile": 1.86487522380583
+        },
+        "low": {
+          "low_profile": 1.8913675194457173,
+          "standard": 1.8810253049594583,
+          "deep_profile": -1.1999999977234348
+        }
+      }
+    },
+    "eccentric_disk_cam": {
+      "label": "偏心盘形凸轮",
+      "actions": [
+        "low_lift",
+        "middle_lift",
+        "high_lift"
+      ],
+      "defaultAction": "middle_lift",
+      "q": {
+        "medium": {
+          "low_lift": -1.1999999955535838,
+          "middle_lift": 1.8138581708907806,
+          "high_lift": 1.802816990713536
+        },
+        "long": {
+          "low_lift": -1.1999999891444915,
+          "middle_lift": -1.1999999891444915,
+          "high_lift": 1.8005029062891973
+        },
+        "short": {
+          "low_lift": 1.8309626881667638,
+          "middle_lift": 1.8199021421655515,
+          "high_lift": -1.1999999977234348
+        }
+      }
+    },
+    "two_pin_connecting_link": {
+      "label": "双销连杆",
+      "actions": [
+        "waisted",
+        "straight",
+        "wide_web"
+      ],
+      "defaultAction": "straight",
+      "q": {
+        "general": {
+          "waisted": -1.1999999955535838,
+          "straight": 1.9263720657620906,
+          "wide_web": 1.9079524863387964
+        },
+        "large_web": {
+          "waisted": -1.1999999891444915,
+          "straight": -1.1999999891444915,
+          "wide_web": 1.9053830087477412
+        },
+        "clearance": {
+          "waisted": 1.9371166718908126,
+          "straight": 1.9261882635135321,
+          "wide_web": -1.1999999977234348
+        }
+      }
+    },
+    "wedge_leveling_support": {
+      "label": "找平楔块",
+      "actions": [
+        "shallow",
+        "medium",
+        "steep"
+      ],
+      "defaultAction": "medium",
+      "q": {
+        "medium": {
+          "shallow": -1.1999999955535838,
+          "medium": 1.9138431985766158,
+          "steep": 1.90082013755179
+        },
+        "steep": {
+          "shallow": -1.1999999891444915,
+          "medium": -1.1999999891444915,
+          "steep": 1.896208574838145
+        },
+        "shallow": {
+          "shallow": 1.9280894751237712,
+          "medium": 1.9152037311719812,
+          "steep": -1.3999999973440074
+        }
+      }
+    },
+    "pipe_saddle": {
+      "label": "管路鞍座",
+      "actions": [
+        "open_saddle",
+        "retaining_saddle"
+      ],
+      "defaultAction": "open_saddle",
+      "q": {
+        "retain_at_top": {
+          "open_saddle": -1.1999999955535838,
+          "retaining_saddle": 1.7176923901288568
+        },
+        "either": {
+          "open_saddle": 1.733357947074453,
+          "retaining_saddle": 1.7084674029643796
+        },
+        "insert_from_top": {
+          "open_saddle": 1.7609266577757512,
+          "retaining_saddle": -1.1999999977234348
+        }
+      }
+    },
+    "gasket_cover": {
+      "label": "垫片检修盖板",
+      "actions": [
+        "flat_cover",
+        "grooved_cover"
+      ],
+      "defaultAction": "flat_cover",
+      "q": {
+        "recessed_gasket": {
+          "flat_cover": -1.1999999955535838,
+          "grooved_cover": 1.7230906611332575
+        },
+        "either": {
+          "flat_cover": 1.7061961229950897,
+          "grooved_cover": 1.7177095718806805
+        },
+        "external_gasket": {
+          "flat_cover": 1.7228081545044858,
+          "grooved_cover": -1.1999999977234348
+        }
+      }
+    },
+    "routing_elbow": {
+      "label": "线束弯角导向座",
+      "actions": [
+        "compact_radius",
+        "large_radius"
+      ],
+      "defaultAction": "compact_radius",
+      "q": {
+        "gentle_bend": {
+          "compact_radius": -1.1999999955535838,
+          "large_radius": 1.9210487352500567
+        },
+        "either": {
+          "compact_radius": 1.9389129307310007,
+          "large_radius": 1.9188929031555138
+        },
+        "compact": {
+          "compact_radius": 1.9450927950371477,
+          "large_radius": -1.1999999977234348
+        }
+      }
+    },
+    "captured_end_stop": {
+      "label": "防脱可调挡块",
+      "actions": [
+        "fixed_socket",
+        "adjustment_slot"
+      ],
+      "defaultAction": "fixed_socket",
+      "q": {
+        "continuous_adjustment": {
+          "fixed_socket": -1.166666662343762,
+          "adjustment_slot": 1.9161589509708703
+        },
+        "either": {
+          "fixed_socket": 1.9117365912084707,
+          "adjustment_slot": 1.9132804381968105
+        },
+        "limited_aperture": {
+          "fixed_socket": 1.9170716538318953,
+          "adjustment_slot": -1.1666666644533394
+        }
+      }
+    },
+    "spur_tooth_wheel": {
+      "label": "直齿轮几何样件",
+      "actions": [
+        "solid_web",
+        "spoked"
+      ],
+      "defaultAction": "spoked",
+      "q": {
+        "lightened_web": {
+          "solid_web": -1.249999999916563,
+          "spoked": 1.7331716469932221
+        },
+        "closed_web": {
+          "solid_web": 1.5976188570203118,
+          "spoked": -1.249999999916563
+        }
+      }
+    },
+    "belt_timing_pulley": {
+      "label": "同步带轮几何样件",
+      "actions": [
+        "bare",
+        "flanged"
+      ],
+      "defaultAction": "bare",
+      "q": {
+        "retaining_flanks": {
+          "bare": -1.249999999916563,
+          "flanged": 1.5480004403880032
+        },
+        "open_sides": {
+          "bare": 1.617553862756644,
+          "flanged": -1.249999999916563
+        }
+      }
+    },
+    "roller_chain_sprocket": {
+      "label": "滚子链链轮",
+      "actions": [
+        "single_row",
+        "dual_row"
+      ],
+      "defaultAction": "single_row",
+      "q": {
+        "double_row": {
+          "single_row": -1.1999999999199005,
+          "dual_row": 1.4161131980286608
+        },
+        "single_row": {
+          "single_row": 1.6225916999063124,
+          "dual_row": -1.1999999999199005
+        }
+      }
+    },
+    "friction_drive_roller": {
+      "label": "摩擦传动滚轮",
+      "actions": [
+        "straight",
+        "crowned"
+      ],
+      "defaultAction": "crowned",
+      "q": {
+        "crowned_contact": {
+          "straight": -1.249999999916563,
+          "crowned": 1.6075262737679656
+        },
+        "straight_contact": {
+          "straight": 1.6125663906415073,
+          "crowned": -1.249999999916563
+        }
+      }
+    },
+    "leadscrew_nut_block": {
+      "label": "丝杠螺母座",
+      "actions": [
+        "pass_hex",
+        "captured"
+      ],
+      "defaultAction": "pass_hex",
+      "q": {
+        "captured_hex": {
+          "pass_hex": -1.249999999916563,
+          "captured": 1.7008781823098467
+        },
+        "through_passage": {
+          "pass_hex": 1.7231348108987643,
+          "captured": -1.249999999916563
+        }
+      }
+    },
+    "manual_handwheel": {
+      "label": "手轮",
+      "actions": [
+        "closed_disk",
+        "open_frame"
+      ],
+      "defaultAction": "open_frame",
+      "q": {
+        "finger_access": {
+          "closed_disk": -1.249999999916563,
+          "open_frame": 1.7507985724671973
+        },
+        "closed_face": {
+          "closed_disk": 1.6125663906415073,
+          "open_frame": -1.249999999916563
+        }
+      }
+    },
+    "ratchet_index_wheel": {
+      "label": "棘轮",
+      "actions": [
+        "positive_flank",
+        "negative_flank"
+      ],
+      "defaultAction": "positive_flank",
+      "q": {
+        "negative_stop_flank": {
+          "positive_flank": -1.4999999998998756,
+          "negative_flank": 1.5817561867562424
+        },
+        "positive_stop_flank": {
+          "positive_flank": 1.597558664746359,
+          "negative_flank": -1.4999999998998756
+        }
+      }
+    },
+    "geneva_index_wheel": {
+      "label": "槽轮分度盘",
+      "actions": [
+        "four_index",
+        "six_index"
+      ],
+      "defaultAction": "six_index",
+      "q": {
+        "6": {
+          "four_index": -1.1999999999199005,
+          "six_index": 1.6284650867908987
+        },
+        "4": {
+          "four_index": 1.63425433889814,
+          "six_index": -1.1999999999199005
+        }
+      }
+    },
+    "face_dog_clutch": {
+      "label": "端面牙嵌离合件",
+      "actions": [
+        "four_dog",
+        "six_dog"
+      ],
+      "defaultAction": "four_dog",
+      "q": {
+        "6": {
+          "four_dog": -1.249999999916563,
+          "six_dog": 1.590380421034569
+        },
+        "4": {
+          "four_dog": 1.608473784218542,
+          "six_dog": -1.249999999916563
+        }
+      }
+    },
+    "offset_journal_shaft": {
+      "label": "偏心轴",
+      "actions": [
+        "offset_3",
+        "offset_6"
+      ],
+      "defaultAction": "offset_3",
+      "q": {
+        "6.0": {
+          "offset_3": -1.249999999916563,
+          "offset_6": 1.9242027057927409
+        },
+        "3.0": {
+          "offset_3": 1.9357453502121849,
+          "offset_6": -1.249999999916563
+        }
+      }
+    },
+    "t_slot_anchor": {
+      "label": "T 槽锚固件",
+      "actions": [
+        "narrow_anchor",
+        "wide_anchor"
+      ],
+      "defaultAction": "narrow_anchor",
+      "q": {
+        "wide_track": {
+          "narrow_anchor": -1.249999999916563,
+          "wide_anchor": 1.9102202886536774
+        },
+        "narrow_track": {
+          "narrow_anchor": 1.9248655350309694,
+          "wide_anchor": -1.249999999916563
+        }
+      }
+    },
+    "captive_nut_pocket": {
+      "label": "防转螺母座",
+      "actions": [
+        "hex_pocket",
+        "round_pocket"
+      ],
+      "defaultAction": "round_pocket",
+      "q": {
+        "rotatable": {
+          "hex_pocket": -1.3333333332443338,
+          "round_pocket": 1.9364848054900046
+        },
+        "captive": {
+          "hex_pocket": 1.9353735887292887,
+          "round_pocket": -1.3333333332443338
+        }
+      }
+    },
+    "v_block_locator": {
+      "label": "V 型定位块",
+      "actions": [
+        "narrow_v",
+        "wide_v"
+      ],
+      "defaultAction": "wide_v",
+      "q": {
+        "90_degree": {
+          "narrow_v": -1.4999999998998756,
+          "wide_v": 1.6922874549248355
+        },
+        "60_degree": {
+          "narrow_v": 1.6802604835934174,
+          "wide_v": -1.4999999998998756
+        }
+      }
+    },
+    "dowel_locating_base": {
+      "label": "双销定位基板",
+      "actions": [
+        "close_dowels",
+        "spaced_dowels"
+      ],
+      "defaultAction": "close_dowels",
+      "q": {
+        "long_pitch": {
+          "close_dowels": -1.4999999998998756,
+          "spaced_dowels": 1.8992663826135199
+        },
+        "short_pitch": {
+          "close_dowels": 1.9022998902682833,
+          "spaced_dowels": -1.4999999998998756
+        }
+      }
+    },
+    "panel_hinge_leaf": {
+      "label": "面板合页",
+      "actions": [
+        "centred_hinge",
+        "offset_hinge"
+      ],
+      "defaultAction": "centred_hinge",
+      "q": {
+        "offset_leaf": {
+          "centred_hinge": -1.4999999998998756,
+          "offset_hinge": 1.9740002899352782
+        },
+        "centred_leaf": {
+          "centred_hinge": 1.9759379090037197,
+          "offset_hinge": -1.4999999998998756
+        }
+      }
+    },
+    "telescoping_square_sleeve": {
+      "label": "伸缩方套",
+      "actions": [
+        "compact_sleeve",
+        "long_sleeve"
+      ],
+      "defaultAction": "compact_sleeve",
+      "q": {
+        "long_engagement": {
+          "compact_sleeve": -1.249999999916563,
+          "long_sleeve": 1.7234858209340072
+        },
+        "compact": {
+          "compact_sleeve": 1.7505570340169387,
+          "long_sleeve": -1.249999999916563
+        }
+      }
+    },
+    "ball_end_joint": {
+      "label": "球头接头",
+      "actions": [
+        "retaining_socket",
+        "open_socket"
+      ],
+      "defaultAction": "open_socket",
+      "q": {
+        "pivot_clearance": {
+          "retaining_socket": -1.3333333332443338,
+          "open_socket": 1.90929455207786
+        },
+        "captured": {
+          "retaining_socket": 1.9071423879578395,
+          "open_socket": -1.3333333332443338
+        }
+      }
+    },
+    "vise_soft_jaw": {
+      "label": "台钳软爪",
+      "actions": [
+        "vee_jaw",
+        "shelf_jaw"
+      ],
+      "defaultAction": "shelf_jaw",
+      "q": {
+        "rectangular_stock": {
+          "vee_jaw": -1.3333333332443338,
+          "shelf_jaw": 1.8021808411672857
+        },
+        "round_stock": {
+          "vee_jaw": 1.7991296005746251,
+          "shelf_jaw": -1.3333333332443338
+        }
+      }
+    },
+    "c_style_edge_clamp": {
+      "label": "C 形边夹",
+      "actions": [
+        "compact_frame",
+        "deep_frame"
+      ],
+      "defaultAction": "compact_frame",
+      "q": {
+        "deep_reach": {
+          "compact_frame": -1.3333333332443338,
+          "deep_frame": 1.7330470564191418
+        },
+        "compact_envelope": {
+          "compact_frame": 1.7889829885780466,
+          "deep_frame": -1.3333333332443338
+        }
+      }
+    },
+    "sliding_latch_keeper": {
+      "label": "门闩导向座",
+      "actions": [
+        "raised_keeper",
+        "lowered_keeper"
+      ],
+      "defaultAction": "raised_keeper",
+      "q": {
+        "low_bolt_line": {
+          "raised_keeper": -1.4999999998998756,
+          "lowered_keeper": 1.9566743263038788
+        },
+        "high_bolt_line": {
+          "raised_keeper": 1.9571926668216695,
+          "lowered_keeper": -1.4999999998998756
+        }
+      }
+    },
+    "fluid_elbow": {
+      "label": "流道弯头",
+      "actions": [
+        "short_elbow",
+        "wide_elbow"
+      ],
+      "defaultAction": "short_elbow",
+      "q": {
+        "wide_bend": {
+          "short_elbow": -1.249999999916563,
+          "wide_elbow": 1.9365754503720831
+        },
+        "compact": {
+          "short_elbow": 1.9574148347255422,
+          "wide_elbow": -1.249999999916563
+        }
+      }
+    },
+    "branch_manifold": {
+      "label": "分流歧管",
+      "actions": [
+        "side_exit",
+        "top_exit"
+      ],
+      "defaultAction": "side_exit",
+      "q": {
+        "top_exit": {
+          "side_exit": -1.4999999998998756,
+          "top_exit": 1.7980486707504462
+        },
+        "side_exit": {
+          "side_exit": 1.8081013238735086,
+          "top_exit": -1.4999999998998756
+        }
+      }
+    },
+    "ball_check_cage": {
+      "label": "止回阀球笼",
+      "actions": [
+        "compact_cage",
+        "long_cage"
+      ],
+      "defaultAction": "compact_cage",
+      "q": {
+        "extended_travel": {
+          "compact_cage": -1.249999999916563,
+          "long_cage": 1.9294138587943437
+        },
+        "compact": {
+          "compact_cage": 1.9418543880725418,
+          "long_cage": -1.249999999916563
+        }
+      }
+    },
+    "labyrinth_seal_pair": {
+      "label": "迷宫密封环对",
+      "actions": [
+        "shallow_labyrinth",
+        "deep_labyrinth"
+      ],
+      "defaultAction": "shallow_labyrinth",
+      "q": {
+        "deep_overlap": {
+          "shallow_labyrinth": -1.1999999999199005,
+          "deep_labyrinth": 1.9001907792694204
+        },
+        "shallow": {
+          "shallow_labyrinth": 1.9280478227248539,
+          "deep_labyrinth": -1.1999999999199005
+        }
+      }
+    },
+    "filter_cartridge_cage": {
+      "label": "滤网护笼",
+      "actions": [
+        "single_band",
+        "dual_band"
+      ],
+      "defaultAction": "dual_band",
+      "q": {
+        "two_perforation_bands": {
+          "single_band": -1.3333333332443338,
+          "dual_band": 1.9339616628540655
+        },
+        "one_perforation_band": {
+          "single_band": 1.9336684938065725,
+          "dual_band": -1.3333333332443338
+        }
+      }
+    },
+    "louver_vent_plate": {
+      "label": "百叶通风板",
+      "actions": [
+        "low_blade",
+        "raised_blade"
+      ],
+      "defaultAction": "low_blade",
+      "q": {
+        "raised_blades": {
+          "low_blade": -1.3333333332443338,
+          "raised_blade": 1.937847280188328
+        },
+        "low_profile": {
+          "low_blade": 1.938339015984313,
+          "raised_blade": -1.3333333332443338
+        }
+      }
+    },
+    "finned_heat_sink": {
+      "label": "鳍片散热器",
+      "actions": [
+        "short_fins",
+        "tall_fins"
+      ],
+      "defaultAction": "short_fins",
+      "q": {
+        "more_area": {
+          "short_fins": -1.249999999916563,
+          "tall_fins": 1.8113024302859528
+        },
+        "short_envelope": {
+          "short_fins": 1.85168672673817,
+          "tall_fins": -1.249999999916563
+        }
+      }
+    },
+    "flexure_hinge_strip": {
+      "label": "柔性铰链片",
+      "actions": [
+        "thin_section",
+        "thick_section"
+      ],
+      "defaultAction": "thin_section",
+      "q": {
+        "thick_web": {
+          "thin_section": -1.3333333332443338,
+          "thick_section": 1.9635175007731658
+        },
+        "thin_web": {
+          "thin_section": 1.9728403275640123,
+          "thick_section": -1.3333333332443338
+        }
+      }
+    },
+    "parallel_gripper_fingers": {
+      "label": "平行夹爪",
+      "actions": [
+        "straight_tip",
+        "stepped_tip"
+      ],
+      "defaultAction": "straight_tip",
+      "q": {
+        "narrow_stock": {
+          "straight_tip": -1.3333333332443338,
+          "stepped_tip": 1.9521630801767706
+        },
+        "wide_stock": {
+          "straight_tip": 1.957113669218309,
+          "stepped_tip": -1.3333333332443338
+        }
+      }
+    },
+    "rotary_plug_valve": {
+      "label": "旋塞阀芯与阀体",
+      "actions": [
+        "select_x",
+        "select_y"
+      ],
+      "defaultAction": "select_x",
+      "q": {
+        "select_y": {
+          "select_x": -1.4999999998998756,
+          "select_y": 1.8780075414590898
+        },
+        "select_x": {
+          "select_x": 1.879997494996175,
+          "select_y": -1.4999999998998756
+        }
+      }
+    },
+    "scotch_yoke_drive": {
+      "label": "曲柄滑槽往复机构",
+      "actions": [
+        "compact_yoke_crank",
+        "long_yoke_crank"
+      ],
+      "defaultAction": "compact_yoke_crank",
+      "q": {
+        "extended_stroke": {
+          "compact_yoke_crank": -1.1999999930524745,
+          "long_yoke_crank": 1.931100215958945
+        },
+        "compact": {
+          "compact_yoke_crank": 1.9543077969217222,
+          "long_yoke_crank": -1.1999999930524745
+        }
+      }
+    },
+    "eccentric_roller_follower": {
+      "label": "偏心圆盘滚轮从动机构",
+      "actions": [
+        "small_eccentric_cam",
+        "large_eccentric_cam"
+      ],
+      "defaultAction": "small_eccentric_cam",
+      "q": {
+        "high_lift": {
+          "small_eccentric_cam": -1.1999999930524745,
+          "large_eccentric_cam": 1.909178640270388
+        },
+        "compact": {
+          "small_eccentric_cam": 1.912121370599478,
+          "large_eccentric_cam": -1.1999999930524745
+        }
+      }
+    },
+    "slotted_quick_return": {
+      "label": "槽杆式急回机构",
+      "actions": [
+        "compact_slotted_lever",
+        "wide_swing_lever"
+      ],
+      "defaultAction": "compact_slotted_lever",
+      "q": {
+        "large_swing": {
+          "compact_slotted_lever": -1.1999999930524745,
+          "wide_swing_lever": 1.9298912821280854
+        },
+        "compact": {
+          "compact_slotted_lever": 1.9479468118967225,
+          "wide_swing_lever": -1.1999999930524745
+        }
+      }
+    },
+    "bell_crank_linkage": {
+      "label": "转向摇臂机构",
+      "actions": [
+        "right_angle_arm",
+        "obtuse_arm"
+      ],
+      "defaultAction": "right_angle_arm",
+      "q": {
+        "oblique_output": {
+          "right_angle_arm": -1.2499999927629946,
+          "obtuse_arm": 1.9516732746102834
+        },
+        "perpendicular_output": {
+          "right_angle_arm": 1.953134539266439,
+          "obtuse_arm": -1.2499999927629946
+        }
+      }
+    },
+    "guided_scissor_stage": {
+      "label": "导轨剪叉升降机构",
+      "actions": [
+        "compact_scissor_links",
+        "extended_scissor_links"
+      ],
+      "defaultAction": "compact_scissor_links",
+      "q": {
+        "high_lift": {
+          "compact_scissor_links": -1.1666666599121283,
+          "extended_scissor_links": 1.9042135203965458
+        },
+        "compact": {
+          "compact_scissor_links": 1.9209795258697113,
+          "extended_scissor_links": -1.1666666599121283
+        }
+      }
+    },
+    "split_bearing_pedestal": {
+      "label": "可拆分轴承座",
+      "actions": [
+        "top_split",
+        "side_split"
+      ],
+      "defaultAction": "top_split",
+      "q": {
+        "side_access": {
+          "top_split": -1.1999999930524745,
+          "side_split": 1.8500843118588743
+        },
+        "top_access": {
+          "top_split": 1.856242428062028,
+          "side_split": -1.1999999930524745
+        }
+      }
+    },
+    "floating_nut_carrier": {
+      "label": "双向选型浮动螺母组件",
+      "actions": [
+        "x_float_cage",
+        "y_float_cage"
+      ],
+      "defaultAction": "x_float_cage",
+      "q": {
+        "y_adjustment": {
+          "x_float_cage": -1.3999999918945536,
+          "y_float_cage": 1.9597950610568324
+        },
+        "x_adjustment": {
+          "x_float_cage": 1.9608622021477264,
+          "y_float_cage": -1.3999999918945536
+        }
+      }
+    },
+    "shaft_axial_retainer_stack": {
+      "label": "轴向卡环限位组件",
+      "actions": [
+        "close_axial_stack",
+        "thermal_float_stack"
+      ],
+      "defaultAction": "close_axial_stack",
+      "q": {
+        "thermal_float": {
+          "close_axial_stack": -1.1999999930524745,
+          "thermal_float_stack": 1.922132956971173
+        },
+        "locating_stack": {
+          "close_axial_stack": 1.9334838894573512,
+          "thermal_float_stack": -1.1999999930524745
+        }
+      }
+    },
+    "removable_linear_guard": {
+      "label": "直线机构可拆护罩",
+      "actions": [
+        "top_lift_cover",
+        "captive_end_slide"
+      ],
+      "defaultAction": "top_lift_cover",
+      "q": {
+        "end_service": {
+          "top_lift_cover": -1.2499999927629946,
+          "captive_end_slide": 1.9592116836053775
+        },
+        "overhead_service": {
+          "top_lift_cover": 1.9617628383655328,
+          "captive_end_slide": -1.4999999913155933
+        }
+      }
+    },
+    "face_radial_seal_gland": {
+      "label": "端面或径向密封压盖",
+      "actions": [
+        "flange_face_groove",
+        "stem_radial_groove"
+      ],
+      "defaultAction": "flange_face_groove",
+      "q": {
+        "stem_radial_interface": {
+          "flange_face_groove": -1.1999999930524745,
+          "stem_radial_groove": 1.9256343914950746
+        },
+        "flange_face_interface": {
+          "flange_face_groove": 1.9310177107149213,
+          "stem_radial_groove": -1.1999999930524745
+        }
+      }
+    },
+    "tube_bulkhead_feedthrough": {
+      "label": "穿板通管接头",
+      "actions": [
+        "short_shank",
+        "extended_shank"
+      ],
+      "defaultAction": "short_shank",
+      "q": {
+        "thick_panel": {
+          "short_shank": -1.1999993973982332,
+          "extended_shank": 1.7405642594085442
+        },
+        "thin_panel": {
+          "short_shank": 1.8534028818884005,
+          "extended_shank": -1.1999993973982332
+        }
+      }
+    },
+    "sanitary_face_ferrule": {
+      "label": "带密封槽的卫生级卡箍接管",
+      "actions": [
+        "inner_groove",
+        "outer_groove"
+      ],
+      "defaultAction": "inner_groove",
+      "q": {
+        "outer_gasket": {
+          "inner_groove": -1.2499993722898264,
+          "outer_groove": 1.9544421698482153
+        },
+        "inner_gasket": {
+          "inner_groove": 1.9541240579200685,
+          "outer_groove": -1.2499993722898264
+        }
+      }
+    },
+    "angled_y_junction": {
+      "label": "斜支管 Y 形接头",
+      "actions": [
+        "left_lateral",
+        "right_lateral"
+      ],
+      "defaultAction": "left_lateral",
+      "q": {
+        "pipework_right": {
+          "left_lateral": -1.4999992467477916,
+          "right_lateral": 1.9328878733503574
+        },
+        "pipework_left": {
+          "left_lateral": 1.9316149017141473,
+          "right_lateral": -1.4999992467477916
+        }
+      }
+    },
+    "tapered_metering_needle": {
+      "label": "锥针节流机构",
+      "actions": [
+        "insert_metering_stem",
+        "retract_metering_stem"
+      ],
+      "defaultAction": "insert_metering_stem",
+      "q": {
+        "clear_section": {
+          "insert_metering_stem": -1.2499993722898264,
+          "retract_metering_stem": 1.9286761706190043
+        },
+        "restricted_section": {
+          "insert_metering_stem": 1.927455879004224,
+          "retract_metering_stem": -1.2499993722898264
+        }
+      }
+    },
+    "replaceable_orifice_insert": {
+      "label": "可更换孔板芯",
+      "actions": [
+        "fine_orifice",
+        "wide_orifice"
+      ],
+      "defaultAction": "wide_orifice",
+      "q": {
+        "large_throat": {
+          "fine_orifice": -1.2499993722898264,
+          "wide_orifice": 1.985144873342102
+        },
+        "small_throat": {
+          "fine_orifice": 1.9812759367660526,
+          "wide_orifice": -1.2499993722898264
+        }
+      }
+    },
+    "coaxial_two_path_jacket": {
+      "label": "同轴双通路夹套",
+      "actions": [
+        "close_jacket",
+        "wide_jacket"
+      ],
+      "defaultAction": "close_jacket",
+      "q": {
+        "wide_annulus": {
+          "close_jacket": -1.1999993973982332,
+          "wide_jacket": 1.9208960213958477
+        },
+        "compact_jacket": {
+          "close_jacket": 1.9272136639167787,
+          "wide_jacket": -1.1999993973982332
+        }
+      }
+    },
+    "staggered_baffle_duct": {
+      "label": "错列挡板导流筒",
+      "actions": [
+        "left_first",
+        "right_first"
+      ],
+      "defaultAction": "left_first",
+      "q": {
+        "entry_gutter_right": {
+          "left_first": -1.333332663775815,
+          "right_first": 1.9152894458049097
+        },
+        "entry_gutter_left": {
+          "left_first": 1.9135419659449104,
+          "right_first": -1.333332663775815
+        }
+      }
+    },
+    "corrugated_expansion_sleeve": {
+      "label": "波纹管接套",
+      "actions": [
+        "three_corrugations",
+        "five_corrugations"
+      ],
+      "defaultAction": "three_corrugations",
+      "q": {
+        "long_sleeve": {
+          "three_corrugations": -1.2499993722898264,
+          "five_corrugations": 1.9503715357107487
+        },
+        "compact_sleeve": {
+          "three_corrugations": 1.9668933557390709,
+          "five_corrugations": -1.2499993722898264
+        }
+      }
+    },
+    "rectangular_round_transition": {
+      "label": "方圆变径接管",
+      "actions": [
+        "small_round_exit",
+        "large_round_exit"
+      ],
+      "defaultAction": "large_round_exit",
+      "q": {
+        "large_pipe": {
+          "small_round_exit": -1.3999992969646053,
+          "large_round_exit": 1.9439553642928855
+        },
+        "small_pipe": {
+          "small_round_exit": 1.9490354003396548,
+          "large_round_exit": -1.1999993973982332
+        }
+      }
+    },
+    "isolated_dual_circuit_block": {
+      "label": "双回路隔离分配块",
+      "actions": [
+        "parallel_ports",
+        "perpendicular_ports"
+      ],
+      "defaultAction": "parallel_ports",
+      "q": {
+        "orthogonal_routes": {
+          "parallel_ports": -1.3999992969646053,
+          "perpendicular_ports": 1.5934080107461885
+        },
+        "parallel_routes": {
+          "parallel_ports": 1.5906761986215496,
+          "perpendicular_ports": -1.3999992969646053
+        }
+      }
+    },
+    "oldham_cross_slider": {
+      "label": "十字滑块联轴器",
+      "actions": [
+        "short_cross_grooves",
+        "long_cross_grooves"
+      ],
+      "defaultAction": "short_cross_grooves",
+      "q": {
+        "13": {
+          "short_cross_grooves": -1.333332663775815,
+          "long_cross_grooves": 1.8876848478469175
+        },
+        "9.6": {
+          "short_cross_grooves": 1.9324463667005167,
+          "long_cross_grooves": -1.333332663775815
+        }
+      }
+    },
+    "cardan_cross_yokes": {
+      "label": "十字轴万向节叉架",
+      "actions": [
+        "small_yoke_journals",
+        "large_yoke_journals"
+      ],
+      "defaultAction": "small_yoke_journals",
+      "q": {
+        "large": {
+          "small_yoke_journals": -1.2499993722898264,
+          "large_yoke_journals": 1.946290373934924
+        },
+        "small": {
+          "small_yoke_journals": 1.948202188994986,
+          "large_yoke_journals": -1.2499993722898264
+        }
+      }
+    },
+    "belt_idler_tension_slot": {
+      "label": "偏置惰轮张紧支架",
+      "actions": [
+        "below_center_slot",
+        "above_center_slot"
+      ],
+      "defaultAction": "above_center_slot",
+      "q": {
+        "3.4": {
+          "below_center_slot": -1.333332663775815,
+          "above_center_slot": 1.9351140877065478
+        },
+        "-3.4": {
+          "below_center_slot": 1.9352818212247966,
+          "above_center_slot": -1.333332663775815
+        }
+      }
+    },
+    "miter_axis_bearing_carrier": {
+      "label": "直交锥齿轮轴承载体",
+      "actions": [
+        "low_intersecting_axes",
+        "high_intersecting_axes"
+      ],
+      "defaultAction": "low_intersecting_axes",
+      "q": {
+        "9": {
+          "low_intersecting_axes": -1.333332663775815,
+          "high_intersecting_axes": 1.9134720196472907
+        },
+        "5": {
+          "low_intersecting_axes": 1.9296866344064316,
+          "high_intersecting_axes": -1.333332663775815
+        }
+      }
+    },
+    "roller_freewheel_ramp": {
+      "label": "滚柱超越离合楔轨样段",
+      "actions": [
+        "release_right",
+        "release_left"
+      ],
+      "defaultAction": "release_right",
+      "q": {
+        "-1": {
+          "release_right": -1.4999992467477916,
+          "release_left": 1.9770143474772637
+        },
+        "1": {
+          "release_right": 1.976987241197594,
+          "release_left": -1.4999992467477916
+        }
+      }
+    },
+    "dual_nut_preload_cartridge": {
+      "label": "双螺母预紧调节套",
+      "actions": [
+        "short_spacer_pocket",
+        "long_spacer_pocket"
+      ],
+      "defaultAction": "short_spacer_pocket",
+      "q": {
+        "15.2": {
+          "short_spacer_pocket": -1.2499993722898264,
+          "long_spacer_pocket": 1.9088976330586311
+        },
+        "12.3": {
+          "short_spacer_pocket": 1.9236521380933482,
+          "long_spacer_pocket": -1.2499993722898264
+        }
+      }
+    },
+    "detent_indexing_drum": {
+      "label": "弹簧柱塞分度鼓",
+      "actions": [
+        "radial_detents",
+        "axial_detents"
+      ],
+      "defaultAction": "radial_detents",
+      "q": {
+        "axial": {
+          "radial_detents": -1.333332663775815,
+          "axial_detents": 1.9041772744070502
+        },
+        "radial": {
+          "radial_detents": 1.902734047599445,
+          "axial_detents": -1.333332663775815
+        }
+      }
+    },
+    "slip_spline_coupling": {
+      "label": "滑移花键联轴套",
+      "actions": [
+        "four_spline_keys",
+        "six_spline_keys"
+      ],
+      "defaultAction": "six_spline_keys",
+      "q": {
+        "6": {
+          "four_spline_keys": -1.333332663775815,
+          "six_spline_keys": 1.9080119171900878
+        },
+        "4": {
+          "four_spline_keys": 1.9053081816213904,
+          "six_spline_keys": -1.333332663775815
+        }
+      }
+    },
+    "captured_face_cam_follower": {
+      "label": "闭槽盘形端面凸轮",
+      "actions": [
+        "concentric_face_track",
+        "eccentric_face_track"
+      ],
+      "defaultAction": "eccentric_face_track",
+      "q": {
+        "2.8": {
+          "concentric_face_track": -1.4999992467477916,
+          "eccentric_face_track": 1.7958882626333705
+        },
+        "0": {
+          "concentric_face_track": 1.7960131423077186,
+          "eccentric_face_track": -1.4999992467477916
+        }
+      }
+    },
+    "over_center_toggle_links": {
+      "label": "过中心肘节锁扣静态样件",
+      "actions": [
+        "knee_toward_positive",
+        "knee_toward_negative"
+      ],
+      "defaultAction": "knee_toward_positive",
+      "q": {
+        "-1": {
+          "knee_toward_positive": -1.2499993722898264,
+          "knee_toward_negative": 1.9842688854663282
+        },
+        "1": {
+          "knee_toward_positive": 1.9838440182363717,
+          "knee_toward_negative": -1.2499993722898264
+        }
+      }
+    },
+    "joggled_panel_seam": {
+      "label": "错台搭接钣金接缝",
+      "actions": [
+        "flush_joggle",
+        "raised_lap"
+      ],
+      "defaultAction": "raised_lap",
+      "q": {
+        "stepped": {
+          "flush_joggle": -1.1999993973982332,
+          "raised_lap": 1.8956475375564839
+        },
+        "flush": {
+          "flush_joggle": 1.8918131590541953,
+          "raised_lap": -1.1999993973982332
+        }
+      }
+    },
+    "bulkhead_edge_grommet": {
+      "label": "机箱穿线孔护套",
+      "actions": [
+        "round_collar",
+        "oblong_collar"
+      ],
+      "defaultAction": "oblong_collar",
+      "q": {
+        "oblong_harness": {
+          "round_collar": -1.3999992969646053,
+          "oblong_collar": 1.9557969602657166
+        },
+        "round_harness": {
+          "round_collar": 1.9515157509947705,
+          "oblong_collar": -1.3999992969646053
+        }
+      }
+    },
+    "raised_floor_drain_tray": {
+      "label": "带翻边排液托盘",
+      "actions": [
+        "left_floor_outlet",
+        "right_floor_outlet"
+      ],
+      "defaultAction": "left_floor_outlet",
+      "q": {
+        "right_drain": {
+          "left_floor_outlet": -1.5999991965309779,
+          "right_floor_outlet": 1.8696981714383745
+        },
+        "left_drain": {
+          "left_floor_outlet": 1.8663738831978178,
+          "right_floor_outlet": -1.5999991965309779
+        }
+      }
+    },
+    "cabinet_door_overlap_baffle": {
+      "label": "柜门搭接挡边",
+      "actions": [
+        "rear_baffle",
+        "front_baffle"
+      ],
+      "defaultAction": "rear_baffle",
+      "q": {
+        "front_clear": {
+          "rear_baffle": -1.2499993722898264,
+          "front_baffle": 1.9443833872291523
+        },
+        "rear_clear": {
+          "rear_baffle": 1.9441241024988876,
+          "front_baffle": -1.2499993722898264
+        }
+      }
+    },
+    "pcb_card_guide_pair": {
+      "label": "印制板双边插卡导轨",
+      "actions": [
+        "thin_board_track",
+        "thick_board_track"
+      ],
+      "defaultAction": "thin_board_track",
+      "q": {
+        "stiff_card": {
+          "thin_board_track": -1.333332663775815,
+          "thick_board_track": 1.9137927350581698
+        },
+        "standard_card": {
+          "thin_board_track": 1.9306233414300802,
+          "thick_board_track": -1.333332663775815
+        }
+      }
+    },
+    "pcb_standoff_frame": {
+      "label": "电路板隔高支柱组件",
+      "actions": [
+        "low_standoffs",
+        "extended_standoffs"
+      ],
+      "defaultAction": "low_standoffs",
+      "q": {
+        "tall_board_stack": {
+          "low_standoffs": -1.3999992969646053,
+          "extended_standoffs": 1.8512416255781445
+        },
+        "low_board_stack": {
+          "low_standoffs": 1.853172065923487,
+          "extended_standoffs": -1.3999992969646053
+        }
+      }
+    },
+    "recessed_panel_handle": {
+      "label": "柜门内嵌拉手托槽",
+      "actions": [
+        "shallow_drawn_pocket",
+        "deep_drawn_pocket"
+      ],
+      "defaultAction": "shallow_drawn_pocket",
+      "q": {
+        "deep_access": {
+          "shallow_drawn_pocket": -1.1999993973982332,
+          "deep_drawn_pocket": 1.8789503393371034
+        },
+        "compact_backside": {
+          "shallow_drawn_pocket": 1.897509923811004,
+          "deep_drawn_pocket": -1.1999993973982332
+        }
+      }
+    },
+    "din_rail_equipment_foot": {
+      "label": "顶帽导轨设备卡脚",
+      "actions": [
+        "compact_rail_foot",
+        "wide_rail_foot"
+      ],
+      "defaultAction": "wide_rail_foot",
+      "q": {
+        "wide_top_hat": {
+          "compact_rail_foot": -1.3999992969646053,
+          "wide_rail_foot": 1.9268484985424559
+        },
+        "compact_top_hat": {
+          "compact_rail_foot": 1.9608526494526266,
+          "wide_rail_foot": -1.1999993973982332
+        }
+      }
+    },
+    "rack_ear_pair": {
+      "label": "设备机架安装耳组件",
+      "actions": [
+        "flush_ears",
+        "setback_ears"
+      ],
+      "defaultAction": "flush_ears",
+      "q": {
+        "recessed_rack_mount": {
+          "flush_ears": -1.3999992969646053,
+          "setback_ears": 1.6265528191288834
+        },
+        "flush_rack_mount": {
+          "flush_ears": 1.6118684285049079,
+          "setback_ears": -1.3999992969646053
+        }
+      }
+    },
+    "keyhole_panel_hanger": {
+      "label": "设备板钥匙孔挂件",
+      "actions": [
+        "vertical_keyholes",
+        "horizontal_keyholes"
+      ],
+      "defaultAction": "vertical_keyholes",
+      "q": {
+        "sideways_hang": {
+          "vertical_keyholes": -1.2499993722898264,
+          "horizontal_keyholes": 1.9261678275444798
+        },
+        "downward_hang": {
+          "vertical_keyholes": 1.9217441009219942,
+          "horizontal_keyholes": -1.2499993722898264
+        }
+      }
+    },
+    "vacuum_cup_fixture_plate": {
+      "label": "双吸盘工装板",
+      "actions": [
+        "x_ports",
+        "y_ports"
+      ],
+      "defaultAction": "x_ports",
+      "q": {
+        "y_ports": {
+          "x_ports": -1.6666658297197685,
+          "y_ports": 1.759239583365249
+        },
+        "x_ports": {
+          "x_ports": 1.7457297262132137,
+          "y_ports": -1.6666658297197685
+        }
+      }
+    },
+    "spring_index_plunger": {
+      "label": "弹簧定位销套筒",
+      "actions": [
+        "compact_cartridge",
+        "long_cartridge"
+      ],
+      "defaultAction": "compact_cartridge",
+      "q": {
+        "long_stroke": {
+          "compact_cartridge": -1.2499993722898264,
+          "long_cartridge": 1.9419477560491305
+        },
+        "short_stroke": {
+          "compact_cartridge": 1.9527519612216355,
+          "long_cartridge": -1.2499993722898264
+        }
+      }
+    },
+    "quick_pull_stud_receiver": {
+      "label": "拉钉快装接座",
+      "actions": [
+        "shallow_receiver",
+        "deep_receiver"
+      ],
+      "defaultAction": "shallow_receiver",
+      "q": {
+        "long_stud": {
+          "shallow_receiver": -1.333332663775815,
+          "deep_receiver": 1.8649941535546992
+        },
+        "short_stud": {
+          "shallow_receiver": 1.8560546010429142,
+          "deep_receiver": -1.333332663775815
+        }
+      }
+    },
+    "screw_jack_swivel_foot": {
+      "label": "螺杆支撑球铰脚座",
+      "actions": [
+        "low_swivel",
+        "tall_swivel"
+      ],
+      "defaultAction": "low_swivel",
+      "q": {
+        "greater_tilt": {
+          "low_swivel": -1.2499993722898264,
+          "tall_swivel": 1.9374629676823547
+        },
+        "compact_foot": {
+          "low_swivel": 1.9475970112899808,
+          "tall_swivel": -1.2499993722898264
+        }
+      }
+    },
+    "two_shoe_expanding_mandrel": {
+      "label": "双块胀芯夹具",
+      "actions": [
+        "small_shoes",
+        "large_shoes"
+      ],
+      "defaultAction": "small_shoes",
+      "q": {
+        "large_bore": {
+          "small_shoes": -1.333332663775815,
+          "large_shoes": 1.8311364650904827
+        },
+        "small_bore": {
+          "small_shoes": 1.8898096234174848,
+          "large_shoes": -1.333332663775815
+        }
+      }
+    },
+    "oscillating_rotary_end_stop": {
+      "label": "摆臂双向硬限位",
+      "actions": [
+        "quarter_arc_stop",
+        "wide_arc_stop"
+      ],
+      "defaultAction": "quarter_arc_stop",
+      "q": {
+        "wide_swing": {
+          "quarter_arc_stop": -1.333332663775815,
+          "wide_arc_stop": 1.8830066174940394
+        },
+        "short_swing": {
+          "quarter_arc_stop": 1.87518844388771,
+          "wide_arc_stop": -1.333332663775815
+        }
+      }
+    },
+    "interchangeable_punch_die": {
+      "label": "可换冲头与凹模",
+      "actions": [
+        "round_tool",
+        "slot_tool"
+      ],
+      "defaultAction": "round_tool",
+      "q": {
+        "slot_tool": {
+          "round_tool": -1.4999992467477916,
+          "slot_tool": 1.8963865899978392
+        },
+        "round_tool": {
+          "round_tool": 1.8888024459677855,
+          "slot_tool": -1.4999992467477916
+        }
+      }
+    },
+    "indexable_insert_holder": {
+      "label": "可转位刀片座",
+      "actions": [
+        "three_index_seat",
+        "four_index_seat"
+      ],
+      "defaultAction": "three_index_seat",
+      "q": {
+        "four_edge_insert": {
+          "three_index_seat": -1.2499993722898264,
+          "four_index_seat": 1.8993814840355223
+        },
+        "three_edge_insert": {
+          "three_index_seat": 1.8929415005917258,
+          "four_index_seat": -1.2499993722898264
+        }
+      }
+    },
+    "trunnion_tilt_workholder": {
+      "label": "耳轴翻转工装",
+      "actions": [
+        "short_yoke",
+        "wide_yoke"
+      ],
+      "defaultAction": "short_yoke",
+      "q": {
+        "wide_stock": {
+          "short_yoke": -1.333332663775815,
+          "wide_yoke": 1.909665314537788
+        },
+        "short_stock": {
+          "short_yoke": 1.9204937725062665,
+          "wide_yoke": -1.333332663775815
+        }
+      }
+    },
+    "three_ball_kinematic_coupler": {
+      "label": "锥槽平面三点定位联接",
+      "actions": [
+        "compact_seat_pattern",
+        "wide_seat_pattern"
+      ],
+      "defaultAction": "compact_seat_pattern",
+      "q": {
+        "wide_datum_pitch": {
+          "compact_seat_pattern": -1.333332663775815,
+          "wide_seat_pattern": 1.7566300146739102
+        },
+        "compact_datum_pitch": {
+          "compact_seat_pattern": 1.8087568983086786,
+          "wide_seat_pattern": -1.333332663775815
+        }
+      }
+    }
+  }
+}
