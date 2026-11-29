@@ -1,0 +1,222 @@
+{
+  "format": "aicad-multistructure-experiment-v1",
+  "trainingGroups": 1500,
+  "rewardUpdates": 4063,
+  "incrementalTrainingGroups": 1000,
+  "incrementalRewardUpdates": 2750,
+  "learningRate": 0.2,
+  "orderSeed": 42,
+  "sourcePolicySha256": "513556253e0346ff6835c328bc1eeaf16c414f8f25870015a5d38cf15cf19058",
+  "families": {
+    "mount": {
+      "label": "安装板",
+      "actions": [
+        "four_holes",
+        "twin_slots",
+        "four_slots"
+      ],
+      "defaultAction": "four_slots",
+      "q": {
+        "4/0/1": {
+          "four_holes": 1.6975885044886225,
+          "twin_slots": -1.4998979152899237,
+          "four_slots": -1.2452776335171305
+        },
+        "2/1/0": {
+          "four_holes": -1.2498338465005268,
+          "twin_slots": 1.6681565691404197,
+          "four_slots": 1.6670925316030718
+        },
+        "4/1/1": {
+          "four_holes": -1.4998006158006323,
+          "twin_slots": -1.4998006158006323,
+          "four_slots": -1.2452776335171305
+        },
+        "2/0/0": {
+          "four_holes": 1.6870416519054021,
+          "twin_slots": 1.6874084609158242,
+          "four_slots": 1.6862557920303267
+        },
+        "4/1/0": {
+          "four_holes": -1.2452776335171305,
+          "twin_slots": -1.2452776335171305,
+          "four_slots": 1.7332035736908262
+        }
+      }
+    },
+    "beam": {
+      "label": "矩形悬臂支臂",
+      "actions": [
+        "stock_6",
+        "stock_8",
+        "stock_10"
+      ],
+      "defaultAction": "stock_10",
+      "q": {
+        "general": {
+          "stock_6": -1.2499980843805738,
+          "stock_8": 1.530735947213829,
+          "stock_10": 1.475024388862854
+        },
+        "compact": {
+          "stock_6": 1.6257779809418254,
+          "stock_8": 1.5563945902723564,
+          "stock_10": 1.5008652374355314
+        },
+        "stiff": {
+          "stock_6": -1.2499980843805738,
+          "stock_8": -1.2499980843805738,
+          "stock_10": 1.3862998195270408
+        }
+      }
+    },
+    "rotary_flange": {
+      "label": "多孔安装法兰",
+      "actions": [
+        "four_bolts",
+        "six_bolts",
+        "eight_bolts"
+      ],
+      "defaultAction": "eight_bolts",
+      "q": {
+        "min_bolts_6": {
+          "four_bolts": -1.4999977012566885,
+          "six_bolts": 1.6866805204578001,
+          "eight_bolts": -1.1666648787552023
+        },
+        "min_bolts_4": {
+          "four_bolts": 1.7306663713939985,
+          "six_bolts": -1.1666663667048984,
+          "eight_bolts": -1.1666663667048984
+        },
+        "min_bolts_8": {
+          "four_bolts": -1.4999977012566885,
+          "six_bolts": -1.4999977012566885,
+          "eight_bolts": 1.6773748851408021
+        }
+      }
+    },
+    "shaft_spacer": {
+      "label": "轴用台阶隔套",
+      "actions": [
+        "straight",
+        "one_shoulder",
+        "two_shoulders"
+      ],
+      "defaultAction": "two_shoulders",
+      "q": {
+        "outer_supports_1": {
+          "straight": -1.1666648787552023,
+          "one_shoulder": 1.935066304858998,
+          "two_shoulders": 1.9257239489453357
+        },
+        "outer_supports_0": {
+          "straight": 1.9555522324698347,
+          "one_shoulder": -1.1666663667048984,
+          "two_shoulders": -1.1666663667048984
+        },
+        "outer_supports_2": {
+          "straight": -1.3333312900059455,
+          "one_shoulder": -1.1666648787552023,
+          "two_shoulders": 1.927853329562616
+        }
+      }
+    },
+    "linear_guide_slide": {
+      "label": "直线滑轨与滑块",
+      "actions": [
+        "open_slide",
+        "captured_slide"
+      ],
+      "defaultAction": "open_slide",
+      "q": {
+        "anti_lift": {
+          "open_slide": -1.1999981610053507,
+          "captured_slide": 1.8588257374775479
+        },
+        "top_access": {
+          "open_slide": 1.89443911408883,
+          "captured_slide": -1.1999996143348692
+        },
+        "general": {
+          "open_slide": 1.8737951624540483,
+          "captured_slide": 1.8616072865937563
+        }
+      }
+    },
+    "clevis_pin": {
+      "label": "叉耳、舌板和销轴",
+      "actions": [
+        "straight_ears",
+        "ribbed_ears"
+      ],
+      "defaultAction": "straight_ears",
+      "q": {
+        "large_ear_root": {
+          "straight_ears": -1.1666648787552023,
+          "ribbed_ears": 1.8782229246172835
+        },
+        "compact": {
+          "straight_ears": 1.9044229243610307,
+          "ribbed_ears": -1.1666662917144563
+        },
+        "general": {
+          "straight_ears": 1.8933606930815796,
+          "ribbed_ears": 1.8793844651387202
+        }
+      }
+    },
+    "angle_bracket": {
+      "label": "直角支座",
+      "actions": [
+        "plain",
+        "center_rib",
+        "side_ribs"
+      ],
+      "defaultAction": "center_rib",
+      "q": {
+        "center_access": {
+          "plain": -1.1666648787552023,
+          "center_rib": -1.1666648787552023,
+          "side_ribs": 1.5500191739314972
+        },
+        "open": {
+          "plain": 1.625930558498781,
+          "center_rib": 1.6037540480236558,
+          "side_ribs": 1.5831305909001292
+        },
+        "edge_access": {
+          "plain": -1.1666648787552023,
+          "center_rib": 1.5797469501024761,
+          "side_ribs": -1.1666648787552023
+        }
+      }
+    },
+    "shaft_collar": {
+      "label": "轴夹环",
+      "actions": [
+        "plain_ring",
+        "set_screw",
+        "split_clamp"
+      ],
+      "defaultAction": "plain_ring",
+      "q": {
+        "radial_fastener": {
+          "plain_ring": -1.1666648787552023,
+          "set_screw": 1.8571139824502039,
+          "split_clamp": -1.1666648787552023
+        },
+        "continuous_ring": {
+          "plain_ring": 1.8677919129408822,
+          "set_screw": -1.1666662917144563,
+          "split_clamp": -1.1666662917144563
+        },
+        "blocked_shaft_ends": {
+          "plain_ring": -1.1666648787552023,
+          "set_screw": -1.1666648787552023,
+          "split_clamp": 1.7766461158118723
+        }
+      }
+    }
+  }
+}
