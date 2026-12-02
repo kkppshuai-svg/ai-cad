@@ -1,0 +1,2 @@
+# Preserve the validated STEP export bytes.
+*.step binary

@@ -1,0 +1,115 @@
+{
+  "model": "civil_front_fan_demonstrator",
+  "axis": "Z",
+  "unit": "mm",
+  "bladeCount": 18,
+  "bladePitchDeg": 20.0,
+  "assemblySolidsReimported": 20,
+  "tipDiameterMmFromStl": 651.3537214142755,
+  "assemblyEnvelopeXyzMm": [
+    642.0000002,
+    651.3460956024865,
+    102.86646347717631
+  ],
+  "components": {
+    "blade": {
+      "dimensionsXyzMm": [
+        224.00000010000002,
+        92.10617053496435,
+        50.866463477176325
+      ],
+      "volumeMm3": 92062.76121715261,
+      "faceTypes": {
+        "PLANE": 9,
+        "BSPLINE": 6
+      }
+    },
+    "disk": {
+      "dimensionsXyzMm": [
+        219.50164541118153,
+        220.0,
+        46.00000000009575
+      ],
+      "volumeMm3": 1408848.195194504,
+      "faceTypes": {
+        "PLANE": 68,
+        "CONE": 42,
+        "CYLINDER": 35
+      }
+    },
+    "spinner": {
+      "dimensionsXyzMm": [
+        157.6,
+        157.6,
+        54.0000001000002
+      ],
+      "volumeMm3": 181753.31133709016,
+      "faceTypes": {
+        "PLANE": 1,
+        "CONE": 2,
+        "REVOLUTION": 2,
+        "CYLINDER": 1
+      }
+    }
+  },
+  "bladeCurvatureWitness": {
+    "face": "BSPLINE",
+    "principalCurvaturesPerMm": [
+      0.0002866254636284717,
+      0.01393168953414735
+    ],
+    "locationMm": [
+      181.99824885032527,
+      -11.640175529640505,
+      1.5027763936725258
+    ]
+  },
+  "geometricVerification": {
+    "maxBladeDiskOverlapMm3": 0.0,
+    "maxBladeSpinnerOverlapMm3": 0.0,
+    "maxBladePairOverlapMm3": 0.0,
+    "diskSpinnerOverlapMm3": 0.0,
+    "adjacentBladeClearanceMm": 6.241999959088927,
+    "bladeDiskPairsChecked": 18,
+    "bladePairSymmetryClassesChecked": 9,
+    "withSpinnerRemovedAxialSlideSamplesMm": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      72
+    ],
+    "sampledAxialSlideOverlapMm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "meshes": {
+    "blade": {
+      "triangles": 158826,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maxRadialExtentMm": 325.67686070713773,
+      "sha256": "0ac5552cc58ba5a79116dc08c80ce05369ef42ce2ba8aa9853baeda876540350"
+    },
+    "disk": {
+      "triangles": 8360,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maxRadialExtentMm": 110.00000335364287,
+      "sha256": "329592045942f75863200a6de7d35d79d6e90ad1024c5f2d18074b13f5749f57"
+    },
+    "spinner": {
+      "triangles": 11456,
+      "boundaryEdges": 0,
+      "nonManifoldEdges": 0,
+      "maxRadialExtentMm": 78.80000348319992,
+      "sha256": "54212ab2cd598a1602eafe159e1b4787478d0646e33367857f2bba998e4660b2"
+    }
+  }
+}

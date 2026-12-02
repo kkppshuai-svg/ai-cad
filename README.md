@@ -10,6 +10,14 @@ AI-CAD 把 FBS 的行为目标连到工程验证。系统从用户需求中提�
 
 离线尺寸策略使用 BRep 重建和工程验收结果计算奖励，并在留出算例上与固定规则比较。[尺寸策略训练与评估](docs/reinforcement-learning.md)
 
+## 建模案例 · 民用涡扇主风扇
+
+同一片 CadQuery 扫掠扭转叶片以 20° 间隔装入轮盘，组成 18 片主风扇。总装 STEP 回读了 20 个有效实体，并通过静态干涉检查。
+
+<img src="docs/assets/examples/civil-fan/assembly.jpg" alt="18 片民用涡扇主风扇总装的 CAD 渲染" width="760">
+
+[案例与几何核验](docs/civil-turbofan-fan.md) · [单片 STEP](docs/assets/examples/civil-fan/fan-blade.step) · [总装 STEP](docs/assets/examples/civil-fan/fan-rotor-assembly.step) · [完整模型包](docs/assets/examples/civil-fan/civil-turbofan-fan.zip)
+
 ## 从需求到验证和策略更新
 
 ```mermaid
