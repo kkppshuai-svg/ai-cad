@@ -1,0 +1,167 @@
+[
+  {
+    "file": "examples/spline_reducer_pipe.step",
+    "testIndex": 86,
+    "action": 7,
+    "solidCount": 1,
+    "stepReimportPassed": true,
+    "family": "spline_reducer_pipe",
+    "repair": "fit_throat_stock_and_centerline",
+    "label": "变截面弯管",
+    "curvature": {
+      "faceType": "BSPLINE",
+      "sampleXYZMm": [
+        0.22222795696080752,
+        0.20999998031507405,
+        26.146724807220696
+      ],
+      "principalCurvaturesPerMm": [
+        -0.14736893720097355,
+        -0.0009756669409765427
+      ]
+    },
+    "geometry": {
+      "lofted_shell": {
+        "valid": true,
+        "volumeMm3": 2281.172135593273,
+        "bboxMm": [
+          25.759930295458354,
+          13.260779726813784,
+          52.305924933089116
+        ]
+      }
+    }
+  },
+  {
+    "file": "examples/twisted_offset_diffuser.step",
+    "testIndex": 3,
+    "action": 7,
+    "solidCount": 1,
+    "stepReimportPassed": true,
+    "family": "twisted_offset_diffuser",
+    "repair": "all_three_edits",
+    "label": "扭转偏心风道",
+    "curvature": {
+      "faceType": "BSPLINE",
+      "sampleXYZMm": [
+        -6.412566931367386,
+        -1.400576321376564,
+        25.75284283651878
+      ],
+      "principalCurvaturesPerMm": [
+        -0.009077861531048396,
+        0.03477939279461063
+      ]
+    },
+    "geometry": {
+      "lofted_shell": {
+        "valid": true,
+        "volumeMm3": 3279.5320464219794,
+        "bboxMm": [
+          25.911383107978082,
+          14.718559177418388,
+          51.53785232092876
+        ]
+      }
+    }
+  },
+  {
+    "file": "examples/variable_twist_blade.step",
+    "testIndex": 8,
+    "action": 5,
+    "solidCount": 1,
+    "stepReimportPassed": true,
+    "family": "variable_twist_blade",
+    "repair": "fit_tip_chord_0.43",
+    "label": "扭转叶片",
+    "curvature": {
+      "faceType": "BSPLINE",
+      "sampleXYZMm": [
+        -7.486380581008065,
+        -1.3396623598109,
+        15.183594346968732
+      ],
+      "principalCurvaturesPerMm": [
+        -3.7947848703597225,
+        -0.07881140516671623
+      ]
+    },
+    "geometry": {
+      "twisted_foil_with_mounting_key": {
+        "valid": true,
+        "volumeMm3": 845.5082875596784,
+        "bboxMm": [
+          18.153526904410416,
+          5.097801563361972,
+          38.90202580000529
+        ]
+      }
+    }
+  },
+  {
+    "file": "examples/asymmetric_protective_shell.step",
+    "testIndex": 7,
+    "action": 0,
+    "solidCount": 1,
+    "stepReimportPassed": true,
+    "family": "asymmetric_protective_shell",
+    "repair": "height_limited_real_roof",
+    "label": "偏置防护罩",
+    "curvature": {
+      "faceType": "BSPLINE",
+      "sampleXYZMm": [
+        -22.88488339903719,
+        -0.9746928273783949,
+        9.290218499385396
+      ],
+      "principalCurvaturesPerMm": [
+        -0.0793461417097754,
+        -0.06416337983515599
+      ]
+    },
+    "geometry": {
+      "curved_enclosure": {
+        "valid": true,
+        "volumeMm3": 8050.980168089082,
+        "bboxMm": [
+          50.981559600000004,
+          38.2985388,
+          15.080186315839715
+        ]
+      }
+    }
+  },
+  {
+    "file": "examples/variable_curvature_guide_saddle.step",
+    "testIndex": 1,
+    "action": 1,
+    "solidCount": 1,
+    "stepReimportPassed": true,
+    "family": "variable_curvature_guide_saddle",
+    "repair": "widen_curved_saddle_4.7",
+    "label": "变曲率鞍座",
+    "curvature": {
+      "faceType": "BSPLINE",
+      "sampleXYZMm": [
+        0.013269861617908333,
+        2.2803507778095347e-06,
+        3.8214815316391286
+      ],
+      "principalCurvaturesPerMm": [
+        -0.017644183607131728,
+        0.21498424680670175
+      ]
+    },
+    "geometry": {
+      "nonlinear_guide_shoe": {
+        "valid": true,
+        "volumeMm3": 6631.164615090501,
+        "bboxMm": [
+          34.13681320000001,
+          29.363317000001842,
+          9.641809089386083
+        ]
+      }
+    }
+  }
+]

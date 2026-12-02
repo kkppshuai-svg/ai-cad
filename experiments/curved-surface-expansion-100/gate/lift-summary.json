@@ -1,0 +1,242 @@
+{
+  "sourceStamp": "040003cb5a84a6da595e1f21d557778f5a131e250e8ae3bb9383a565d19593be",
+  "previousPolicySha256": "1138c1d76c67a8ce84048efd4ace2e91af9a50077118cfaaf130ff4b15c77077",
+  "legacy": {
+    "groups": 60,
+    "originalQPasses": 46,
+    "originalRulePasses": 46,
+    "oldTwoEditOraclePasses": 46,
+    "enhancedPasses": 59,
+    "rescuedByThirdEdit": 5,
+    "rescuedByLocalGeometry": 8,
+    "originalPolicyBuilds": 151,
+    "enhancedPolicyBuilds": 173,
+    "candidateRebuilds": 22,
+    "remainingFailures": [
+      [
+        "variable_curvature_guide_saddle",
+        7
+      ]
+    ],
+    "repairMethods": {
+      "two_edit_policy": 46,
+      "all_three_edits": 5,
+      "height_limited_real_roof": 1,
+      "widen_curved_saddle_4.7": 6,
+      "fit_tip_chord_0.43": 1
+    },
+    "byFamily": {
+      "spline_reducer_pipe": {
+        "groups": 12,
+        "originalQPasses": 11,
+        "originalRulePasses": 11,
+        "oldTwoEditOraclePasses": 11,
+        "enhancedPasses": 12,
+        "rescuedByThirdEdit": 1,
+        "rescuedByLocalGeometry": 0,
+        "originalPolicyBuilds": 31,
+        "enhancedPolicyBuilds": 32,
+        "candidateRebuilds": 1,
+        "remainingFailures": [],
+        "repairMethods": {
+          "two_edit_policy": 11,
+          "all_three_edits": 1
+        }
+      },
+      "twisted_offset_diffuser": {
+        "groups": 12,
+        "originalQPasses": 10,
+        "originalRulePasses": 10,
+        "oldTwoEditOraclePasses": 10,
+        "enhancedPasses": 12,
+        "rescuedByThirdEdit": 2,
+        "rescuedByLocalGeometry": 0,
+        "originalPolicyBuilds": 31,
+        "enhancedPolicyBuilds": 33,
+        "candidateRebuilds": 2,
+        "remainingFailures": [],
+        "repairMethods": {
+          "two_edit_policy": 10,
+          "all_three_edits": 2
+        }
+      },
+      "variable_twist_blade": {
+        "groups": 12,
+        "originalQPasses": 10,
+        "originalRulePasses": 10,
+        "oldTwoEditOraclePasses": 10,
+        "enhancedPasses": 12,
+        "rescuedByThirdEdit": 1,
+        "rescuedByLocalGeometry": 1,
+        "originalPolicyBuilds": 27,
+        "enhancedPolicyBuilds": 30,
+        "candidateRebuilds": 3,
+        "remainingFailures": [],
+        "repairMethods": {
+          "two_edit_policy": 10,
+          "all_three_edits": 1,
+          "fit_tip_chord_0.43": 1
+        }
+      },
+      "asymmetric_protective_shell": {
+        "groups": 12,
+        "originalQPasses": 10,
+        "originalRulePasses": 10,
+        "oldTwoEditOraclePasses": 10,
+        "enhancedPasses": 12,
+        "rescuedByThirdEdit": 1,
+        "rescuedByLocalGeometry": 1,
+        "originalPolicyBuilds": 30,
+        "enhancedPolicyBuilds": 33,
+        "candidateRebuilds": 3,
+        "remainingFailures": [],
+        "repairMethods": {
+          "two_edit_policy": 10,
+          "all_three_edits": 1,
+          "height_limited_real_roof": 1
+        }
+      },
+      "variable_curvature_guide_saddle": {
+        "groups": 12,
+        "originalQPasses": 5,
+        "originalRulePasses": 5,
+        "oldTwoEditOraclePasses": 5,
+        "enhancedPasses": 11,
+        "rescuedByThirdEdit": 0,
+        "rescuedByLocalGeometry": 6,
+        "originalPolicyBuilds": 32,
+        "enhancedPolicyBuilds": 45,
+        "candidateRebuilds": 13,
+        "remainingFailures": [
+          [
+            "variable_curvature_guide_saddle",
+            7
+          ]
+        ],
+        "repairMethods": {
+          "two_edit_policy": 5,
+          "widen_curved_saddle_4.7": 6
+        }
+      }
+    }
+  },
+  "fresh": {
+    "groups": 40,
+    "originalQPasses": 30,
+    "originalRulePasses": 30,
+    "oldTwoEditOraclePasses": 30,
+    "enhancedPasses": 39,
+    "rescuedByThirdEdit": 2,
+    "rescuedByLocalGeometry": 7,
+    "originalPolicyBuilds": 104,
+    "enhancedPolicyBuilds": 121,
+    "candidateRebuilds": 297,
+    "remainingFailures": [
+      [
+        "variable_curvature_guide_saddle",
+        87
+      ]
+    ],
+    "repairMethods": {
+      "two_edit_policy": 30,
+      "all_three_edits": 2,
+      "height_limited_real_roof": 1,
+      "fit_throat_stock_and_centerline": 1,
+      "widen_curved_saddle_4.7": 4,
+      "fit_tip_chord_0.43": 1
+    },
+    "byFamily": {
+      "spline_reducer_pipe": {
+        "groups": 8,
+        "originalQPasses": 7,
+        "originalRulePasses": 7,
+        "oldTwoEditOraclePasses": 7,
+        "enhancedPasses": 8,
+        "rescuedByThirdEdit": 0,
+        "rescuedByLocalGeometry": 1,
+        "originalPolicyBuilds": 21,
+        "enhancedPolicyBuilds": 23,
+        "candidateRebuilds": 58,
+        "remainingFailures": [],
+        "repairMethods": {
+          "two_edit_policy": 7,
+          "fit_throat_stock_and_centerline": 1
+        }
+      },
+      "twisted_offset_diffuser": {
+        "groups": 8,
+        "originalQPasses": 7,
+        "originalRulePasses": 7,
+        "oldTwoEditOraclePasses": 7,
+        "enhancedPasses": 8,
+        "rescuedByThirdEdit": 1,
+        "rescuedByLocalGeometry": 0,
+        "originalPolicyBuilds": 21,
+        "enhancedPolicyBuilds": 22,
+        "candidateRebuilds": 57,
+        "remainingFailures": [],
+        "repairMethods": {
+          "two_edit_policy": 7,
+          "all_three_edits": 1
+        }
+      },
+      "variable_twist_blade": {
+        "groups": 8,
+        "originalQPasses": 7,
+        "originalRulePasses": 7,
+        "oldTwoEditOraclePasses": 7,
+        "enhancedPasses": 8,
+        "rescuedByThirdEdit": 0,
+        "rescuedByLocalGeometry": 1,
+        "originalPolicyBuilds": 19,
+        "enhancedPolicyBuilds": 21,
+        "candidateRebuilds": 58,
+        "remainingFailures": [],
+        "repairMethods": {
+          "fit_tip_chord_0.43": 1,
+          "two_edit_policy": 7
+        }
+      },
+      "asymmetric_protective_shell": {
+        "groups": 8,
+        "originalQPasses": 6,
+        "originalRulePasses": 6,
+        "oldTwoEditOraclePasses": 6,
+        "enhancedPasses": 8,
+        "rescuedByThirdEdit": 1,
+        "rescuedByLocalGeometry": 1,
+        "originalPolicyBuilds": 21,
+        "enhancedPolicyBuilds": 24,
+        "candidateRebuilds": 59,
+        "remainingFailures": [],
+        "repairMethods": {
+          "two_edit_policy": 6,
+          "all_three_edits": 1,
+          "height_limited_real_roof": 1
+        }
+      },
+      "variable_curvature_guide_saddle": {
+        "groups": 8,
+        "originalQPasses": 3,
+        "originalRulePasses": 3,
+        "oldTwoEditOraclePasses": 3,
+        "enhancedPasses": 7,
+        "rescuedByThirdEdit": 0,
+        "rescuedByLocalGeometry": 4,
+        "originalPolicyBuilds": 22,
+        "enhancedPolicyBuilds": 31,
+        "candidateRebuilds": 65,
+        "remainingFailures": [
+          [
+            "variable_curvature_guide_saddle",
+            87
+          ]
+        ],
+        "repairMethods": {
+          "two_edit_policy": 3,
+          "widen_curved_saddle_4.7": 4
+        }
+      }
+    }
+  }
+}

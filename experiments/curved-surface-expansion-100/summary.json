@@ -1,0 +1,2766 @@
+{
+  "failureAudit": {
+    "additionalCadBuilds": 78,
+    "failedByPolicy": 26,
+    "failedGateCounts": {
+      "required_reach": 26
+    },
+    "noPassingCombination": 26,
+    "totalHeldOut": 300,
+    "withPassingCombination": 0
+  },
+  "smoke": false,
+  "combinations": 100,
+  "bodyTypes": {
+    "sweep_elbow_core": "S 形弯流道型芯",
+    "rounded_rect_transition": "圆转圆角矩形渐扩体",
+    "twisted_hydrofoil": "变弦长扭转翼型体",
+    "shield_dome": "拱顶三边防护体",
+    "kidney_manifold_core": "凹腰肾形汇流型芯",
+    "trilobe_coupler": "三瓣渐变联接体",
+    "saddle_guide": "双曲率鞍形导向体",
+    "eccentric_d_reducer": "偏心 D 形渐缩体",
+    "helical_oval_scroll": "螺旋偏心椭圆蜗形体",
+    "double_waisted_form": "双鼓腰曲面成形块"
+  },
+  "interfaceTypes": {
+    "four_bolt_flange": "四螺栓通孔法兰",
+    "two_slot_plate": "双长槽调节底板",
+    "counterbore_tripod": "三点台阶沉孔座",
+    "countersunk_pair": "对角双锥面沉头座",
+    "dowel_clamp_register": "双盲定位销与夹紧座",
+    "keyhole_hanger_plate": "双钥匙孔挂接底板",
+    "open_edge_forks": "开放式边缘双叉座",
+    "paired_dovetail_rails": "双底部燕尾导槽座",
+    "transverse_pin_sleeve": "横向穿销底座",
+    "blind_hex_register": "底部盲六角定位穴"
+  },
+  "trainingPerFamily": 20,
+  "heldoutPerFamily": 3,
+  "trainingGroups": 2000,
+  "heldoutGroups": 300,
+  "uniqueTaskGeometries": 2300,
+  "distinctMeasuredStockDescriptors": 2300,
+  "trainingCandidateBuilds": 11188,
+  "heldoutCandidateBuilds": 1524,
+  "qUpdates": 64248,
+  "epochs": 6,
+  "weightsSha256": "a9c615f917e80dd915749beae69bb068921f0a79759a9a54ee66df0839570e82",
+  "training": {
+    "groups": 2000,
+    "uniqueCandidateBuilds": 11188,
+    "validBrepCandidates": 11188,
+    "splineCandidates": 11188,
+    "observedFeasibleGroups": 1829,
+    "policies": {
+      "repair": {
+        "passes": 1829,
+        "builds": 6651,
+        "meanBuilds": 3.3255,
+        "cumulativePassesByEditDepth": [
+          165,
+          333,
+          1015,
+          1665,
+          1829
+        ]
+      },
+      "explore": {
+        "passes": 1829,
+        "builds": 8057,
+        "meanBuilds": 4.0285,
+        "cumulativePassesByEditDepth": [
+          165,
+          204,
+          386,
+          1017,
+          1829
+        ]
+      }
+    },
+    "candidateFaceTypes": {
+      "BSPLINE": 11188,
+      "PLANE": 116329,
+      "CYLINDER": 30336,
+      "CONE": 2274
+    }
+  },
+  "heldout": {
+    "groups": 300,
+    "uniqueCandidateBuilds": 1524,
+    "validBrepCandidates": 1524,
+    "splineCandidates": 1524,
+    "observedFeasibleGroups": 274,
+    "policies": {
+      "stock": {
+        "passes": 29,
+        "builds": 300,
+        "meanBuilds": 1,
+        "cumulativePassesByEditDepth": [
+          29,
+          29,
+          29,
+          29,
+          29
+        ]
+      },
+      "fixed": {
+        "passes": 274,
+        "builds": 1209,
+        "meanBuilds": 4.03,
+        "cumulativePassesByEditDepth": [
+          29,
+          29,
+          29,
+          178,
+          274
+        ]
+      },
+      "repair3": {
+        "passes": 246,
+        "builds": 950,
+        "meanBuilds": 3.1666666666666665,
+        "cumulativePassesByEditDepth": [
+          29,
+          59,
+          162,
+          246,
+          246
+        ]
+      },
+      "repair": {
+        "passes": 274,
+        "builds": 978,
+        "meanBuilds": 3.26,
+        "cumulativePassesByEditDepth": [
+          29,
+          59,
+          162,
+          246,
+          274
+        ]
+      },
+      "learned": {
+        "passes": 274,
+        "builds": 978,
+        "meanBuilds": 3.26,
+        "cumulativePassesByEditDepth": [
+          29,
+          59,
+          162,
+          246,
+          274
+        ]
+      }
+    },
+    "candidateFaceTypes": {
+      "BSPLINE": 1524,
+      "PLANE": 15906,
+      "CYLINDER": 4098,
+      "CONE": 300
+    },
+    "learnedVersusRepair": {
+      "extraPasses": 0,
+      "lostPasses": 0,
+      "netPasses": 0
+    }
+  },
+  "gate": {
+    "sourceStamp": "040003cb5a84a6da595e1f21d557778f5a131e250e8ae3bb9383a565d19593be",
+    "previousPolicySha256": "1138c1d76c67a8ce84048efd4ace2e91af9a50077118cfaaf130ff4b15c77077",
+    "legacy": {
+      "groups": 60,
+      "originalQPasses": 46,
+      "originalRulePasses": 46,
+      "oldTwoEditOraclePasses": 46,
+      "enhancedPasses": 59,
+      "rescuedByThirdEdit": 5,
+      "rescuedByLocalGeometry": 8,
+      "originalPolicyBuilds": 151,
+      "enhancedPolicyBuilds": 173,
+      "candidateRebuilds": 22,
+      "remainingFailures": [
+        [
+          "variable_curvature_guide_saddle",
+          7
+        ]
+      ],
+      "repairMethods": {
+        "two_edit_policy": 46,
+        "all_three_edits": 5,
+        "height_limited_real_roof": 1,
+        "widen_curved_saddle_4.7": 6,
+        "fit_tip_chord_0.43": 1
+      },
+      "byFamily": {
+        "spline_reducer_pipe": {
+          "groups": 12,
+          "originalQPasses": 11,
+          "originalRulePasses": 11,
+          "oldTwoEditOraclePasses": 11,
+          "enhancedPasses": 12,
+          "rescuedByThirdEdit": 1,
+          "rescuedByLocalGeometry": 0,
+          "originalPolicyBuilds": 31,
+          "enhancedPolicyBuilds": 32,
+          "candidateRebuilds": 1,
+          "remainingFailures": [],
+          "repairMethods": {
+            "two_edit_policy": 11,
+            "all_three_edits": 1
+          }
+        },
+        "twisted_offset_diffuser": {
+          "groups": 12,
+          "originalQPasses": 10,
+          "originalRulePasses": 10,
+          "oldTwoEditOraclePasses": 10,
+          "enhancedPasses": 12,
+          "rescuedByThirdEdit": 2,
+          "rescuedByLocalGeometry": 0,
+          "originalPolicyBuilds": 31,
+          "enhancedPolicyBuilds": 33,
+          "candidateRebuilds": 2,
+          "remainingFailures": [],
+          "repairMethods": {
+            "two_edit_policy": 10,
+            "all_three_edits": 2
+          }
+        },
+        "variable_twist_blade": {
+          "groups": 12,
+          "originalQPasses": 10,
+          "originalRulePasses": 10,
+          "oldTwoEditOraclePasses": 10,
+          "enhancedPasses": 12,
+          "rescuedByThirdEdit": 1,
+          "rescuedByLocalGeometry": 1,
+          "originalPolicyBuilds": 27,
+          "enhancedPolicyBuilds": 30,
+          "candidateRebuilds": 3,
+          "remainingFailures": [],
+          "repairMethods": {
+            "two_edit_policy": 10,
+            "all_three_edits": 1,
+            "fit_tip_chord_0.43": 1
+          }
+        },
+        "asymmetric_protective_shell": {
+          "groups": 12,
+          "originalQPasses": 10,
+          "originalRulePasses": 10,
+          "oldTwoEditOraclePasses": 10,
+          "enhancedPasses": 12,
+          "rescuedByThirdEdit": 1,
+          "rescuedByLocalGeometry": 1,
+          "originalPolicyBuilds": 30,
+          "enhancedPolicyBuilds": 33,
+          "candidateRebuilds": 3,
+          "remainingFailures": [],
+          "repairMethods": {
+            "two_edit_policy": 10,
+            "all_three_edits": 1,
+            "height_limited_real_roof": 1
+          }
+        },
+        "variable_curvature_guide_saddle": {
+          "groups": 12,
+          "originalQPasses": 5,
+          "originalRulePasses": 5,
+          "oldTwoEditOraclePasses": 5,
+          "enhancedPasses": 11,
+          "rescuedByThirdEdit": 0,
+          "rescuedByLocalGeometry": 6,
+          "originalPolicyBuilds": 32,
+          "enhancedPolicyBuilds": 45,
+          "candidateRebuilds": 13,
+          "remainingFailures": [
+            [
+              "variable_curvature_guide_saddle",
+              7
+            ]
+          ],
+          "repairMethods": {
+            "two_edit_policy": 5,
+            "widen_curved_saddle_4.7": 6
+          }
+        }
+      }
+    },
+    "fresh": {
+      "groups": 40,
+      "originalQPasses": 30,
+      "originalRulePasses": 30,
+      "oldTwoEditOraclePasses": 30,
+      "enhancedPasses": 39,
+      "rescuedByThirdEdit": 2,
+      "rescuedByLocalGeometry": 7,
+      "originalPolicyBuilds": 104,
+      "enhancedPolicyBuilds": 121,
+      "candidateRebuilds": 297,
+      "remainingFailures": [
+        [
+          "variable_curvature_guide_saddle",
+          87
+        ]
+      ],
+      "repairMethods": {
+        "two_edit_policy": 30,
+        "all_three_edits": 2,
+        "height_limited_real_roof": 1,
+        "fit_throat_stock_and_centerline": 1,
+        "widen_curved_saddle_4.7": 4,
+        "fit_tip_chord_0.43": 1
+      },
+      "byFamily": {
+        "spline_reducer_pipe": {
+          "groups": 8,
+          "originalQPasses": 7,
+          "originalRulePasses": 7,
+          "oldTwoEditOraclePasses": 7,
+          "enhancedPasses": 8,
+          "rescuedByThirdEdit": 0,
+          "rescuedByLocalGeometry": 1,
+          "originalPolicyBuilds": 21,
+          "enhancedPolicyBuilds": 23,
+          "candidateRebuilds": 58,
+          "remainingFailures": [],
+          "repairMethods": {
+            "two_edit_policy": 7,
+            "fit_throat_stock_and_centerline": 1
+          }
+        },
+        "twisted_offset_diffuser": {
+          "groups": 8,
+          "originalQPasses": 7,
+          "originalRulePasses": 7,
+          "oldTwoEditOraclePasses": 7,
+          "enhancedPasses": 8,
+          "rescuedByThirdEdit": 1,
+          "rescuedByLocalGeometry": 0,
+          "originalPolicyBuilds": 21,
+          "enhancedPolicyBuilds": 22,
+          "candidateRebuilds": 57,
+          "remainingFailures": [],
+          "repairMethods": {
+            "two_edit_policy": 7,
+            "all_three_edits": 1
+          }
+        },
+        "variable_twist_blade": {
+          "groups": 8,
+          "originalQPasses": 7,
+          "originalRulePasses": 7,
+          "oldTwoEditOraclePasses": 7,
+          "enhancedPasses": 8,
+          "rescuedByThirdEdit": 0,
+          "rescuedByLocalGeometry": 1,
+          "originalPolicyBuilds": 19,
+          "enhancedPolicyBuilds": 21,
+          "candidateRebuilds": 58,
+          "remainingFailures": [],
+          "repairMethods": {
+            "fit_tip_chord_0.43": 1,
+            "two_edit_policy": 7
+          }
+        },
+        "asymmetric_protective_shell": {
+          "groups": 8,
+          "originalQPasses": 6,
+          "originalRulePasses": 6,
+          "oldTwoEditOraclePasses": 6,
+          "enhancedPasses": 8,
+          "rescuedByThirdEdit": 1,
+          "rescuedByLocalGeometry": 1,
+          "originalPolicyBuilds": 21,
+          "enhancedPolicyBuilds": 24,
+          "candidateRebuilds": 59,
+          "remainingFailures": [],
+          "repairMethods": {
+            "two_edit_policy": 6,
+            "all_three_edits": 1,
+            "height_limited_real_roof": 1
+          }
+        },
+        "variable_curvature_guide_saddle": {
+          "groups": 8,
+          "originalQPasses": 3,
+          "originalRulePasses": 3,
+          "oldTwoEditOraclePasses": 3,
+          "enhancedPasses": 7,
+          "rescuedByThirdEdit": 0,
+          "rescuedByLocalGeometry": 4,
+          "originalPolicyBuilds": 22,
+          "enhancedPolicyBuilds": 31,
+          "candidateRebuilds": 65,
+          "remainingFailures": [
+            [
+              "variable_curvature_guide_saddle",
+              87
+            ]
+          ],
+          "repairMethods": {
+            "two_edit_policy": 3,
+            "widen_curved_saddle_4.7": 4
+          }
+        }
+      }
+    }
+  },
+  "byBody": {
+    "sweep_elbow_core": {
+      "label": "S 形弯流道型芯",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 162,
+        "validBrepCandidates": 162,
+        "splineCandidates": 162,
+        "observedFeasibleGroups": 26,
+        "policies": {
+          "stock": {
+            "passes": 1,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "fixed": {
+            "passes": 26,
+            "builds": 125,
+            "meanBuilds": 4.166666666666667,
+            "cumulativePassesByEditDepth": [
+              1,
+              1,
+              1,
+              18,
+              26
+            ]
+          },
+          "repair3": {
+            "passes": 25,
+            "builds": 96,
+            "meanBuilds": 3.2,
+            "cumulativePassesByEditDepth": [
+              1,
+              4,
+              19,
+              25,
+              25
+            ]
+          },
+          "repair": {
+            "passes": 26,
+            "builds": 97,
+            "meanBuilds": 3.2333333333333334,
+            "cumulativePassesByEditDepth": [
+              1,
+              4,
+              19,
+              25,
+              26
+            ]
+          },
+          "learned": {
+            "passes": 26,
+            "builds": 97,
+            "meanBuilds": 3.2333333333333334,
+            "cumulativePassesByEditDepth": [
+              1,
+              4,
+              19,
+              25,
+              26
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 162,
+          "PLANE": 1682,
+          "CYLINDER": 432,
+          "CONE": 38
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/sweep_elbow_core.step",
+        "family": "sweep_elbow_core--two_slot_plate",
+        "body": "sweep_elbow_core",
+        "interface": "two_slot_plate",
+        "split": "test",
+        "index": 0,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          38.4888605
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -9.796886287064169,
+            -0.3746855464505163,
+            15.833659308241385
+          ],
+          "principalCurvaturesPerMm": [
+            -0.22655609470126878,
+            -0.005548540786965894
+          ]
+        }
+      }
+    },
+    "rounded_rect_transition": {
+      "label": "圆转圆角矩形渐扩体",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 141,
+        "validBrepCandidates": 141,
+        "splineCandidates": 141,
+        "observedFeasibleGroups": 29,
+        "policies": {
+          "stock": {
+            "passes": 5,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              5,
+              5,
+              5,
+              5,
+              5
+            ]
+          },
+          "fixed": {
+            "passes": 29,
+            "builds": 116,
+            "meanBuilds": 3.8666666666666667,
+            "cumulativePassesByEditDepth": [
+              5,
+              5,
+              5,
+              18,
+              29
+            ]
+          },
+          "repair3": {
+            "passes": 24,
+            "builds": 89,
+            "meanBuilds": 2.966666666666667,
+            "cumulativePassesByEditDepth": [
+              5,
+              9,
+              17,
+              24,
+              24
+            ]
+          },
+          "repair": {
+            "passes": 29,
+            "builds": 94,
+            "meanBuilds": 3.1333333333333333,
+            "cumulativePassesByEditDepth": [
+              5,
+              9,
+              17,
+              24,
+              29
+            ]
+          },
+          "learned": {
+            "passes": 29,
+            "builds": 94,
+            "meanBuilds": 3.1333333333333333,
+            "cumulativePassesByEditDepth": [
+              5,
+              9,
+              17,
+              24,
+              29
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 141,
+          "PLANE": 1424,
+          "CYLINDER": 407,
+          "CONE": 36
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/rounded_rect_transition.step",
+        "family": "rounded_rect_transition--dowel_clamp_register",
+        "body": "rounded_rect_transition",
+        "interface": "dowel_clamp_register",
+        "split": "test",
+        "index": 0,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          31.734239900000002
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -9.80536923917423,
+            -0.339084137196501,
+            12.595989900024806
+          ],
+          "principalCurvaturesPerMm": [
+            -0.022675783885677866,
+            -0.00809564237536367
+          ]
+        }
+      }
+    },
+    "twisted_hydrofoil": {
+      "label": "变弦长扭转翼型体",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 141,
+        "validBrepCandidates": 141,
+        "splineCandidates": 141,
+        "observedFeasibleGroups": 26,
+        "policies": {
+          "stock": {
+            "passes": 5,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              5,
+              5,
+              5,
+              5,
+              5
+            ]
+          },
+          "fixed": {
+            "passes": 26,
+            "builds": 112,
+            "meanBuilds": 3.7333333333333334,
+            "cumulativePassesByEditDepth": [
+              5,
+              5,
+              5,
+              19,
+              26
+            ]
+          },
+          "repair3": {
+            "passes": 24,
+            "builds": 89,
+            "meanBuilds": 2.966666666666667,
+            "cumulativePassesByEditDepth": [
+              5,
+              9,
+              17,
+              24,
+              24
+            ]
+          },
+          "repair": {
+            "passes": 26,
+            "builds": 91,
+            "meanBuilds": 3.033333333333333,
+            "cumulativePassesByEditDepth": [
+              5,
+              9,
+              17,
+              24,
+              26
+            ]
+          },
+          "learned": {
+            "passes": 26,
+            "builds": 91,
+            "meanBuilds": 3.033333333333333,
+            "cumulativePassesByEditDepth": [
+              5,
+              9,
+              17,
+              24,
+              26
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 141,
+          "PLANE": 1524,
+          "CYLINDER": 385,
+          "CONE": 22
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/twisted_hydrofoil.step",
+        "family": "twisted_hydrofoil--blind_hex_register",
+        "body": "twisted_hydrofoil",
+        "interface": "blind_hex_register",
+        "split": "test",
+        "index": 1,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          28.0589009
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -9.371474178631253,
+            -0.8897797503585017,
+            10.960449918237076
+          ],
+          "principalCurvaturesPerMm": [
+            -0.5631642382828829,
+            -0.05271246489949078
+          ]
+        }
+      }
+    },
+    "shield_dome": {
+      "label": "拱顶三边防护体",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 158,
+        "validBrepCandidates": 158,
+        "splineCandidates": 158,
+        "observedFeasibleGroups": 26,
+        "policies": {
+          "stock": {
+            "passes": 1,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "fixed": {
+            "passes": 26,
+            "builds": 125,
+            "meanBuilds": 4.166666666666667,
+            "cumulativePassesByEditDepth": [
+              1,
+              1,
+              1,
+              18,
+              26
+            ]
+          },
+          "repair3": {
+            "passes": 23,
+            "builds": 99,
+            "meanBuilds": 3.3,
+            "cumulativePassesByEditDepth": [
+              1,
+              4,
+              16,
+              23,
+              23
+            ]
+          },
+          "repair": {
+            "passes": 26,
+            "builds": 102,
+            "meanBuilds": 3.4,
+            "cumulativePassesByEditDepth": [
+              1,
+              4,
+              16,
+              23,
+              26
+            ]
+          },
+          "learned": {
+            "passes": 26,
+            "builds": 102,
+            "meanBuilds": 3.4,
+            "cumulativePassesByEditDepth": [
+              1,
+              4,
+              16,
+              23,
+              26
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 158,
+          "PLANE": 1632,
+          "CYLINDER": 418,
+          "CONE": 32
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/shield_dome.step",
+        "family": "shield_dome--four_bolt_flange",
+        "body": "shield_dome",
+        "interface": "four_bolt_flange",
+        "split": "test",
+        "index": 0,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          34.619299100000006
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -12.302276913250973,
+            -0.19897517403398218,
+            14.257461731378346
+          ],
+          "principalCurvaturesPerMm": [
+            -0.2236082408648627,
+            -0.06956417671322308
+          ]
+        }
+      }
+    },
+    "kidney_manifold_core": {
+      "label": "凹腰肾形汇流型芯",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 159,
+        "validBrepCandidates": 159,
+        "splineCandidates": 159,
+        "observedFeasibleGroups": 27,
+        "policies": {
+          "stock": {
+            "passes": 2,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "fixed": {
+            "passes": 27,
+            "builds": 124,
+            "meanBuilds": 4.133333333333334,
+            "cumulativePassesByEditDepth": [
+              2,
+              2,
+              2,
+              17,
+              27
+            ]
+          },
+          "repair3": {
+            "passes": 25,
+            "builds": 98,
+            "meanBuilds": 3.2666666666666666,
+            "cumulativePassesByEditDepth": [
+              2,
+              4,
+              16,
+              25,
+              25
+            ]
+          },
+          "repair": {
+            "passes": 27,
+            "builds": 100,
+            "meanBuilds": 3.3333333333333335,
+            "cumulativePassesByEditDepth": [
+              2,
+              4,
+              16,
+              25,
+              27
+            ]
+          },
+          "learned": {
+            "passes": 27,
+            "builds": 100,
+            "meanBuilds": 3.3333333333333335,
+            "cumulativePassesByEditDepth": [
+              2,
+              4,
+              16,
+              25,
+              27
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 159,
+          "PLANE": 1682,
+          "CYLINDER": 441,
+          "CONE": 32
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/kidney_manifold_core.step",
+        "family": "kidney_manifold_core--paired_dovetail_rails",
+        "body": "kidney_manifold_core",
+        "interface": "paired_dovetail_rails",
+        "split": "test",
+        "index": 0,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          34.8464681000028
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -7.400230995654459,
+            -3.8284226488852986,
+            14.091918326100568
+          ],
+          "principalCurvaturesPerMm": [
+            -0.0535214107131713,
+            -0.011519163732284234
+          ]
+        }
+      }
+    },
+    "trilobe_coupler": {
+      "label": "三瓣渐变联接体",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 158,
+        "validBrepCandidates": 158,
+        "splineCandidates": 158,
+        "observedFeasibleGroups": 28,
+        "policies": {
+          "stock": {
+            "passes": 1,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "fixed": {
+            "passes": 28,
+            "builds": 126,
+            "meanBuilds": 4.2,
+            "cumulativePassesByEditDepth": [
+              1,
+              1,
+              1,
+              19,
+              28
+            ]
+          },
+          "repair3": {
+            "passes": 26,
+            "builds": 101,
+            "meanBuilds": 3.3666666666666667,
+            "cumulativePassesByEditDepth": [
+              1,
+              3,
+              15,
+              26,
+              26
+            ]
+          },
+          "repair": {
+            "passes": 28,
+            "builds": 103,
+            "meanBuilds": 3.433333333333333,
+            "cumulativePassesByEditDepth": [
+              1,
+              3,
+              15,
+              26,
+              28
+            ]
+          },
+          "learned": {
+            "passes": 28,
+            "builds": 103,
+            "meanBuilds": 3.433333333333333,
+            "cumulativePassesByEditDepth": [
+              1,
+              3,
+              15,
+              26,
+              28
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 158,
+          "PLANE": 1640,
+          "CYLINDER": 422,
+          "CONE": 32
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/trilobe_coupler.step",
+        "family": "trilobe_coupler--transverse_pin_sleeve",
+        "body": "trilobe_coupler",
+        "interface": "transverse_pin_sleeve",
+        "split": "test",
+        "index": 0,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          32.5060297
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -7.518526005526285,
+            1.0055662655817112,
+            12.979670858357949
+          ],
+          "principalCurvaturesPerMm": [
+            -0.00876904660874736,
+            0.07769131134666077
+          ]
+        }
+      }
+    },
+    "saddle_guide": {
+      "label": "双曲率鞍形导向体",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 153,
+        "validBrepCandidates": 153,
+        "splineCandidates": 153,
+        "observedFeasibleGroups": 29,
+        "policies": {
+          "stock": {
+            "passes": 3,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          "fixed": {
+            "passes": 29,
+            "builds": 123,
+            "meanBuilds": 4.1,
+            "cumulativePassesByEditDepth": [
+              3,
+              3,
+              3,
+              17,
+              29
+            ]
+          },
+          "repair3": {
+            "passes": 25,
+            "builds": 99,
+            "meanBuilds": 3.3,
+            "cumulativePassesByEditDepth": [
+              3,
+              5,
+              13,
+              25,
+              25
+            ]
+          },
+          "repair": {
+            "passes": 29,
+            "builds": 103,
+            "meanBuilds": 3.433333333333333,
+            "cumulativePassesByEditDepth": [
+              3,
+              5,
+              13,
+              25,
+              29
+            ]
+          },
+          "learned": {
+            "passes": 29,
+            "builds": 103,
+            "meanBuilds": 3.433333333333333,
+            "cumulativePassesByEditDepth": [
+              3,
+              5,
+              13,
+              25,
+              29
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 153,
+          "PLANE": 1567,
+          "CYLINDER": 407,
+          "CONE": 32
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/saddle_guide.step",
+        "family": "saddle_guide--keyhole_hanger_plate",
+        "body": "saddle_guide",
+        "interface": "keyhole_hanger_plate",
+        "split": "test",
+        "index": 2,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          36.064314100000004
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -10.285713524026463,
+            -0.01161267302418549,
+            14.691284235505584
+          ],
+          "principalCurvaturesPerMm": [
+            -0.08119754225365193,
+            -0.005537919836211947
+          ]
+        }
+      }
+    },
+    "eccentric_d_reducer": {
+      "label": "偏心 D 形渐缩体",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 146,
+        "validBrepCandidates": 146,
+        "splineCandidates": 146,
+        "observedFeasibleGroups": 28,
+        "policies": {
+          "stock": {
+            "passes": 5,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              5,
+              5,
+              5,
+              5,
+              5
+            ]
+          },
+          "fixed": {
+            "passes": 28,
+            "builds": 117,
+            "meanBuilds": 3.9,
+            "cumulativePassesByEditDepth": [
+              5,
+              5,
+              5,
+              16,
+              28
+            ]
+          },
+          "repair3": {
+            "passes": 24,
+            "builds": 92,
+            "meanBuilds": 3.066666666666667,
+            "cumulativePassesByEditDepth": [
+              5,
+              7,
+              16,
+              24,
+              24
+            ]
+          },
+          "repair": {
+            "passes": 28,
+            "builds": 96,
+            "meanBuilds": 3.2,
+            "cumulativePassesByEditDepth": [
+              5,
+              7,
+              16,
+              24,
+              28
+            ]
+          },
+          "learned": {
+            "passes": 28,
+            "builds": 96,
+            "meanBuilds": 3.2,
+            "cumulativePassesByEditDepth": [
+              5,
+              7,
+              16,
+              24,
+              28
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 146,
+          "PLANE": 1492,
+          "CYLINDER": 406,
+          "CONE": 22
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/eccentric_d_reducer.step",
+        "family": "eccentric_d_reducer--counterbore_tripod",
+        "body": "eccentric_d_reducer",
+        "interface": "counterbore_tripod",
+        "split": "test",
+        "index": 1,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          36.4367973
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -6.681603821771403,
+            -0.30878301885276627,
+            14.978415607572767
+          ],
+          "principalCurvaturesPerMm": [
+            -0.05195205720002051,
+            -0.019935313721914497
+          ]
+        }
+      }
+    },
+    "helical_oval_scroll": {
+      "label": "螺旋偏心椭圆蜗形体",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 150,
+        "validBrepCandidates": 150,
+        "splineCandidates": 150,
+        "observedFeasibleGroups": 28,
+        "policies": {
+          "stock": {
+            "passes": 4,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ]
+          },
+          "fixed": {
+            "passes": 28,
+            "builds": 118,
+            "meanBuilds": 3.933333333333333,
+            "cumulativePassesByEditDepth": [
+              4,
+              4,
+              4,
+              18,
+              28
+            ]
+          },
+          "repair3": {
+            "passes": 25,
+            "builds": 89,
+            "meanBuilds": 2.966666666666667,
+            "cumulativePassesByEditDepth": [
+              4,
+              8,
+              19,
+              25,
+              25
+            ]
+          },
+          "repair": {
+            "passes": 28,
+            "builds": 92,
+            "meanBuilds": 3.066666666666667,
+            "cumulativePassesByEditDepth": [
+              4,
+              8,
+              19,
+              25,
+              28
+            ]
+          },
+          "learned": {
+            "passes": 28,
+            "builds": 92,
+            "meanBuilds": 3.066666666666667,
+            "cumulativePassesByEditDepth": [
+              4,
+              8,
+              19,
+              25,
+              28
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 150,
+          "PLANE": 1603,
+          "CYLINDER": 390,
+          "CONE": 22
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/helical_oval_scroll.step",
+        "family": "helical_oval_scroll--open_edge_forks",
+        "body": "helical_oval_scroll",
+        "interface": "open_edge_forks",
+        "split": "test",
+        "index": 1,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          31.3197887
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -10.699320773434765,
+            -3.1850187317325136,
+            12.441974446429608
+          ],
+          "principalCurvaturesPerMm": [
+            -0.47205718955253456,
+            -0.0044226829562535085
+          ]
+        }
+      }
+    },
+    "double_waisted_form": {
+      "label": "双鼓腰曲面成形块",
+      "combinations": 10,
+      "trainingGroups": 200,
+      "heldout": {
+        "groups": 30,
+        "uniqueCandidateBuilds": 156,
+        "validBrepCandidates": 156,
+        "splineCandidates": 156,
+        "observedFeasibleGroups": 27,
+        "policies": {
+          "stock": {
+            "passes": 2,
+            "builds": 30,
+            "meanBuilds": 1,
+            "cumulativePassesByEditDepth": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "fixed": {
+            "passes": 27,
+            "builds": 123,
+            "meanBuilds": 4.1,
+            "cumulativePassesByEditDepth": [
+              2,
+              2,
+              2,
+              18,
+              27
+            ]
+          },
+          "repair3": {
+            "passes": 25,
+            "builds": 98,
+            "meanBuilds": 3.2666666666666666,
+            "cumulativePassesByEditDepth": [
+              2,
+              6,
+              14,
+              25,
+              25
+            ]
+          },
+          "repair": {
+            "passes": 27,
+            "builds": 100,
+            "meanBuilds": 3.3333333333333335,
+            "cumulativePassesByEditDepth": [
+              2,
+              6,
+              14,
+              25,
+              27
+            ]
+          },
+          "learned": {
+            "passes": 27,
+            "builds": 100,
+            "meanBuilds": 3.3333333333333335,
+            "cumulativePassesByEditDepth": [
+              2,
+              6,
+              14,
+              25,
+              27
+            ]
+          }
+        },
+        "candidateFaceTypes": {
+          "BSPLINE": 156,
+          "PLANE": 1660,
+          "CYLINDER": 390,
+          "CONE": 32
+        },
+        "learnedVersusRepair": {
+          "extraPasses": 0,
+          "lostPasses": 0,
+          "netPasses": 0
+        }
+      },
+      "example": {
+        "file": "examples/double_waisted_form.step",
+        "family": "double_waisted_form--countersunk_pair",
+        "body": "double_waisted_form",
+        "interface": "countersunk_pair",
+        "split": "test",
+        "index": 0,
+        "sourcePolicy": "learned",
+        "mask": 15,
+        "edits": [
+          "降低弯曲偏移",
+          "缩短曲面主体",
+          "对准安装界面",
+          "加厚底座"
+        ],
+        "validClosedSolid": true,
+        "stepReimportPassed": true,
+        "sizeMm": [
+          58.0000002,
+          50.0000002,
+          28.5887469
+        ],
+        "curvatureWitness": {
+          "faceType": "BSPLINE",
+          "sampleXYZMm": [
+            -7.617796505648356,
+            0.8963909349449836,
+            11.179522605037691
+          ],
+          "principalCurvaturesPerMm": [
+            -1.3631508582769163,
+            0.07636147594073292
+          ]
+        }
+      }
+    }
+  },
+  "byInterface": {
+    "four_bolt_flange": {
+      "label": "四螺栓通孔法兰",
+      "groups": 30,
+      "uniqueCandidateBuilds": 147,
+      "validBrepCandidates": 147,
+      "splineCandidates": 147,
+      "observedFeasibleGroups": 28,
+      "policies": {
+        "stock": {
+          "passes": 4,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "fixed": {
+          "passes": 28,
+          "builds": 119,
+          "meanBuilds": 3.966666666666667,
+          "cumulativePassesByEditDepth": [
+            4,
+            4,
+            4,
+            17,
+            28
+          ]
+        },
+        "repair3": {
+          "passes": 24,
+          "builds": 91,
+          "meanBuilds": 3.033333333333333,
+          "cumulativePassesByEditDepth": [
+            4,
+            8,
+            17,
+            24,
+            24
+          ]
+        },
+        "repair": {
+          "passes": 28,
+          "builds": 95,
+          "meanBuilds": 3.1666666666666665,
+          "cumulativePassesByEditDepth": [
+            4,
+            8,
+            17,
+            24,
+            28
+          ]
+        },
+        "learned": {
+          "passes": 28,
+          "builds": 95,
+          "meanBuilds": 3.1666666666666665,
+          "cumulativePassesByEditDepth": [
+            4,
+            8,
+            17,
+            24,
+            28
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 147,
+        "CYLINDER": 588,
+        "PLANE": 1029
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "two_slot_plate": {
+      "label": "双长槽调节底板",
+      "groups": 30,
+      "uniqueCandidateBuilds": 151,
+      "validBrepCandidates": 151,
+      "splineCandidates": 151,
+      "observedFeasibleGroups": 30,
+      "policies": {
+        "stock": {
+          "passes": 3,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "fixed": {
+          "passes": 30,
+          "builds": 122,
+          "meanBuilds": 4.066666666666666,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            19,
+            30
+          ]
+        },
+        "repair3": {
+          "passes": 26,
+          "builds": 93,
+          "meanBuilds": 3.1,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            18,
+            26,
+            26
+          ]
+        },
+        "repair": {
+          "passes": 30,
+          "builds": 97,
+          "meanBuilds": 3.2333333333333334,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            18,
+            26,
+            30
+          ]
+        },
+        "learned": {
+          "passes": 30,
+          "builds": 97,
+          "meanBuilds": 3.2333333333333334,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            18,
+            26,
+            30
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 151,
+        "CYLINDER": 604,
+        "PLANE": 1661
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "counterbore_tripod": {
+      "label": "三点台阶沉孔座",
+      "groups": 30,
+      "uniqueCandidateBuilds": 157,
+      "validBrepCandidates": 157,
+      "splineCandidates": 157,
+      "observedFeasibleGroups": 27,
+      "policies": {
+        "stock": {
+          "passes": 2,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "fixed": {
+          "passes": 27,
+          "builds": 123,
+          "meanBuilds": 4.1,
+          "cumulativePassesByEditDepth": [
+            2,
+            2,
+            2,
+            18,
+            27
+          ]
+        },
+        "repair3": {
+          "passes": 26,
+          "builds": 97,
+          "meanBuilds": 3.2333333333333334,
+          "cumulativePassesByEditDepth": [
+            2,
+            4,
+            17,
+            26,
+            26
+          ]
+        },
+        "repair": {
+          "passes": 27,
+          "builds": 98,
+          "meanBuilds": 3.2666666666666666,
+          "cumulativePassesByEditDepth": [
+            2,
+            4,
+            17,
+            26,
+            27
+          ]
+        },
+        "learned": {
+          "passes": 27,
+          "builds": 98,
+          "meanBuilds": 3.2666666666666666,
+          "cumulativePassesByEditDepth": [
+            2,
+            4,
+            17,
+            26,
+            27
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 157,
+        "CYLINDER": 942,
+        "PLANE": 1570
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "countersunk_pair": {
+      "label": "对角双锥面沉头座",
+      "groups": 30,
+      "uniqueCandidateBuilds": 150,
+      "validBrepCandidates": 150,
+      "splineCandidates": 150,
+      "observedFeasibleGroups": 25,
+      "policies": {
+        "stock": {
+          "passes": 3,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "fixed": {
+          "passes": 25,
+          "builds": 118,
+          "meanBuilds": 3.933333333333333,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            18,
+            25
+          ]
+        },
+        "repair3": {
+          "passes": 23,
+          "builds": 94,
+          "meanBuilds": 3.1333333333333333,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            17,
+            23,
+            23
+          ]
+        },
+        "repair": {
+          "passes": 25,
+          "builds": 96,
+          "meanBuilds": 3.2,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            17,
+            23,
+            25
+          ]
+        },
+        "learned": {
+          "passes": 25,
+          "builds": 96,
+          "meanBuilds": 3.2,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            17,
+            23,
+            25
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 150,
+        "CONE": 300,
+        "CYLINDER": 300,
+        "PLANE": 1050
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "dowel_clamp_register": {
+      "label": "双盲定位销与夹紧座",
+      "groups": 30,
+      "uniqueCandidateBuilds": 147,
+      "validBrepCandidates": 147,
+      "splineCandidates": 147,
+      "observedFeasibleGroups": 28,
+      "policies": {
+        "stock": {
+          "passes": 4,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "fixed": {
+          "passes": 28,
+          "builds": 119,
+          "meanBuilds": 3.966666666666667,
+          "cumulativePassesByEditDepth": [
+            4,
+            4,
+            4,
+            17,
+            28
+          ]
+        },
+        "repair3": {
+          "passes": 24,
+          "builds": 96,
+          "meanBuilds": 3.2,
+          "cumulativePassesByEditDepth": [
+            4,
+            7,
+            13,
+            24,
+            24
+          ]
+        },
+        "repair": {
+          "passes": 28,
+          "builds": 100,
+          "meanBuilds": 3.3333333333333335,
+          "cumulativePassesByEditDepth": [
+            4,
+            7,
+            13,
+            24,
+            28
+          ]
+        },
+        "learned": {
+          "passes": 28,
+          "builds": 100,
+          "meanBuilds": 3.3333333333333335,
+          "cumulativePassesByEditDepth": [
+            4,
+            7,
+            13,
+            24,
+            28
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 147,
+        "CYLINDER": 588,
+        "PLANE": 1323
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "keyhole_hanger_plate": {
+      "label": "双钥匙孔挂接底板",
+      "groups": 30,
+      "uniqueCandidateBuilds": 151,
+      "validBrepCandidates": 151,
+      "splineCandidates": 151,
+      "observedFeasibleGroups": 26,
+      "policies": {
+        "stock": {
+          "passes": 3,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "fixed": {
+          "passes": 26,
+          "builds": 119,
+          "meanBuilds": 3.966666666666667,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            18,
+            26
+          ]
+        },
+        "repair3": {
+          "passes": 23,
+          "builds": 93,
+          "meanBuilds": 3.1,
+          "cumulativePassesByEditDepth": [
+            3,
+            7,
+            17,
+            23,
+            23
+          ]
+        },
+        "repair": {
+          "passes": 26,
+          "builds": 96,
+          "meanBuilds": 3.2,
+          "cumulativePassesByEditDepth": [
+            3,
+            7,
+            17,
+            23,
+            26
+          ]
+        },
+        "learned": {
+          "passes": 26,
+          "builds": 96,
+          "meanBuilds": 3.2,
+          "cumulativePassesByEditDepth": [
+            3,
+            7,
+            17,
+            23,
+            26
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 151,
+        "CYLINDER": 604,
+        "PLANE": 1661
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "open_edge_forks": {
+      "label": "开放式边缘双叉座",
+      "groups": 30,
+      "uniqueCandidateBuilds": 159,
+      "validBrepCandidates": 159,
+      "splineCandidates": 159,
+      "observedFeasibleGroups": 28,
+      "policies": {
+        "stock": {
+          "passes": 1,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "fixed": {
+          "passes": 28,
+          "builds": 126,
+          "meanBuilds": 4.2,
+          "cumulativePassesByEditDepth": [
+            1,
+            1,
+            1,
+            19,
+            28
+          ]
+        },
+        "repair3": {
+          "passes": 27,
+          "builds": 106,
+          "meanBuilds": 3.533333333333333,
+          "cumulativePassesByEditDepth": [
+            1,
+            2,
+            11,
+            27,
+            27
+          ]
+        },
+        "repair": {
+          "passes": 28,
+          "builds": 107,
+          "meanBuilds": 3.566666666666667,
+          "cumulativePassesByEditDepth": [
+            1,
+            2,
+            11,
+            27,
+            28
+          ]
+        },
+        "learned": {
+          "passes": 28,
+          "builds": 107,
+          "meanBuilds": 3.566666666666667,
+          "cumulativePassesByEditDepth": [
+            1,
+            2,
+            11,
+            27,
+            28
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 159,
+        "CYLINDER": 318,
+        "PLANE": 2067
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "paired_dovetail_rails": {
+      "label": "双底部燕尾导槽座",
+      "groups": 30,
+      "uniqueCandidateBuilds": 155,
+      "validBrepCandidates": 155,
+      "splineCandidates": 155,
+      "observedFeasibleGroups": 27,
+      "policies": {
+        "stock": {
+          "passes": 3,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "fixed": {
+          "passes": 27,
+          "builds": 122,
+          "meanBuilds": 4.066666666666666,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            16,
+            27
+          ]
+        },
+        "repair3": {
+          "passes": 24,
+          "builds": 96,
+          "meanBuilds": 3.2,
+          "cumulativePassesByEditDepth": [
+            3,
+            7,
+            14,
+            24,
+            24
+          ]
+        },
+        "repair": {
+          "passes": 27,
+          "builds": 99,
+          "meanBuilds": 3.3,
+          "cumulativePassesByEditDepth": [
+            3,
+            7,
+            14,
+            24,
+            27
+          ]
+        },
+        "learned": {
+          "passes": 27,
+          "builds": 99,
+          "meanBuilds": 3.3,
+          "cumulativePassesByEditDepth": [
+            3,
+            7,
+            14,
+            24,
+            27
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 155,
+        "PLANE": 2325
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "transverse_pin_sleeve": {
+      "label": "横向穿销底座",
+      "groups": 30,
+      "uniqueCandidateBuilds": 154,
+      "validBrepCandidates": 154,
+      "splineCandidates": 154,
+      "observedFeasibleGroups": 27,
+      "policies": {
+        "stock": {
+          "passes": 3,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "fixed": {
+          "passes": 27,
+          "builds": 121,
+          "meanBuilds": 4.033333333333333,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            17,
+            27
+          ]
+        },
+        "repair3": {
+          "passes": 24,
+          "builds": 96,
+          "meanBuilds": 3.2,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            15,
+            24,
+            24
+          ]
+        },
+        "repair": {
+          "passes": 27,
+          "builds": 99,
+          "meanBuilds": 3.3,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            15,
+            24,
+            27
+          ]
+        },
+        "learned": {
+          "passes": 27,
+          "builds": 99,
+          "meanBuilds": 3.3,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            15,
+            24,
+            27
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 154,
+        "CYLINDER": 154,
+        "PLANE": 1078
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    },
+    "blind_hex_register": {
+      "label": "底部盲六角定位穴",
+      "groups": 30,
+      "uniqueCandidateBuilds": 153,
+      "validBrepCandidates": 153,
+      "splineCandidates": 153,
+      "observedFeasibleGroups": 28,
+      "policies": {
+        "stock": {
+          "passes": 3,
+          "builds": 30,
+          "meanBuilds": 1,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "fixed": {
+          "passes": 28,
+          "builds": 120,
+          "meanBuilds": 4,
+          "cumulativePassesByEditDepth": [
+            3,
+            3,
+            3,
+            19,
+            28
+          ]
+        },
+        "repair3": {
+          "passes": 25,
+          "builds": 88,
+          "meanBuilds": 2.933333333333333,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            23,
+            25,
+            25
+          ]
+        },
+        "repair": {
+          "passes": 28,
+          "builds": 91,
+          "meanBuilds": 3.033333333333333,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            23,
+            25,
+            28
+          ]
+        },
+        "learned": {
+          "passes": 28,
+          "builds": 91,
+          "meanBuilds": 3.033333333333333,
+          "cumulativePassesByEditDepth": [
+            3,
+            6,
+            23,
+            25,
+            28
+          ]
+        }
+      },
+      "candidateFaceTypes": {
+        "BSPLINE": 153,
+        "PLANE": 2142
+      },
+      "learnedVersusRepair": {
+        "extraPasses": 0,
+        "lostPasses": 0,
+        "netPasses": 0
+      }
+    }
+  },
+  "examples": [
+    {
+      "file": "examples/sweep_elbow_core.step",
+      "family": "sweep_elbow_core--two_slot_plate",
+      "body": "sweep_elbow_core",
+      "interface": "two_slot_plate",
+      "split": "test",
+      "index": 0,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        38.4888605
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -9.796886287064169,
+          -0.3746855464505163,
+          15.833659308241385
+        ],
+        "principalCurvaturesPerMm": [
+          -0.22655609470126878,
+          -0.005548540786965894
+        ]
+      }
+    },
+    {
+      "file": "examples/rounded_rect_transition.step",
+      "family": "rounded_rect_transition--dowel_clamp_register",
+      "body": "rounded_rect_transition",
+      "interface": "dowel_clamp_register",
+      "split": "test",
+      "index": 0,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        31.734239900000002
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -9.80536923917423,
+          -0.339084137196501,
+          12.595989900024806
+        ],
+        "principalCurvaturesPerMm": [
+          -0.022675783885677866,
+          -0.00809564237536367
+        ]
+      }
+    },
+    {
+      "file": "examples/twisted_hydrofoil.step",
+      "family": "twisted_hydrofoil--blind_hex_register",
+      "body": "twisted_hydrofoil",
+      "interface": "blind_hex_register",
+      "split": "test",
+      "index": 1,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        28.0589009
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -9.371474178631253,
+          -0.8897797503585017,
+          10.960449918237076
+        ],
+        "principalCurvaturesPerMm": [
+          -0.5631642382828829,
+          -0.05271246489949078
+        ]
+      }
+    },
+    {
+      "file": "examples/shield_dome.step",
+      "family": "shield_dome--four_bolt_flange",
+      "body": "shield_dome",
+      "interface": "four_bolt_flange",
+      "split": "test",
+      "index": 0,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        34.619299100000006
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -12.302276913250973,
+          -0.19897517403398218,
+          14.257461731378346
+        ],
+        "principalCurvaturesPerMm": [
+          -0.2236082408648627,
+          -0.06956417671322308
+        ]
+      }
+    },
+    {
+      "file": "examples/kidney_manifold_core.step",
+      "family": "kidney_manifold_core--paired_dovetail_rails",
+      "body": "kidney_manifold_core",
+      "interface": "paired_dovetail_rails",
+      "split": "test",
+      "index": 0,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        34.8464681000028
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -7.400230995654459,
+          -3.8284226488852986,
+          14.091918326100568
+        ],
+        "principalCurvaturesPerMm": [
+          -0.0535214107131713,
+          -0.011519163732284234
+        ]
+      }
+    },
+    {
+      "file": "examples/trilobe_coupler.step",
+      "family": "trilobe_coupler--transverse_pin_sleeve",
+      "body": "trilobe_coupler",
+      "interface": "transverse_pin_sleeve",
+      "split": "test",
+      "index": 0,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        32.5060297
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -7.518526005526285,
+          1.0055662655817112,
+          12.979670858357949
+        ],
+        "principalCurvaturesPerMm": [
+          -0.00876904660874736,
+          0.07769131134666077
+        ]
+      }
+    },
+    {
+      "file": "examples/saddle_guide.step",
+      "family": "saddle_guide--keyhole_hanger_plate",
+      "body": "saddle_guide",
+      "interface": "keyhole_hanger_plate",
+      "split": "test",
+      "index": 2,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        36.064314100000004
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -10.285713524026463,
+          -0.01161267302418549,
+          14.691284235505584
+        ],
+        "principalCurvaturesPerMm": [
+          -0.08119754225365193,
+          -0.005537919836211947
+        ]
+      }
+    },
+    {
+      "file": "examples/eccentric_d_reducer.step",
+      "family": "eccentric_d_reducer--counterbore_tripod",
+      "body": "eccentric_d_reducer",
+      "interface": "counterbore_tripod",
+      "split": "test",
+      "index": 1,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        36.4367973
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -6.681603821771403,
+          -0.30878301885276627,
+          14.978415607572767
+        ],
+        "principalCurvaturesPerMm": [
+          -0.05195205720002051,
+          -0.019935313721914497
+        ]
+      }
+    },
+    {
+      "file": "examples/helical_oval_scroll.step",
+      "family": "helical_oval_scroll--open_edge_forks",
+      "body": "helical_oval_scroll",
+      "interface": "open_edge_forks",
+      "split": "test",
+      "index": 1,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        31.3197887
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -10.699320773434765,
+          -3.1850187317325136,
+          12.441974446429608
+        ],
+        "principalCurvaturesPerMm": [
+          -0.47205718955253456,
+          -0.0044226829562535085
+        ]
+      }
+    },
+    {
+      "file": "examples/double_waisted_form.step",
+      "family": "double_waisted_form--countersunk_pair",
+      "body": "double_waisted_form",
+      "interface": "countersunk_pair",
+      "split": "test",
+      "index": 0,
+      "sourcePolicy": "learned",
+      "mask": 15,
+      "edits": [
+        "降低弯曲偏移",
+        "缩短曲面主体",
+        "对准安装界面",
+        "加厚底座"
+      ],
+      "validClosedSolid": true,
+      "stepReimportPassed": true,
+      "sizeMm": [
+        58.0000002,
+        50.0000002,
+        28.5887469
+      ],
+      "curvatureWitness": {
+        "faceType": "BSPLINE",
+        "sampleXYZMm": [
+          -7.617796505648356,
+          0.8963909349449836,
+          11.179522605037691
+        ],
+        "principalCurvaturesPerMm": [
+          -1.3631508582769163,
+          0.07636147594073292
+        ]
+      }
+    }
+  ],
+  "archive": "AI-CAD-surface-expansion-100-2000.zip"
+}

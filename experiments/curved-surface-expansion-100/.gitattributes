@@ -1,0 +1,3 @@
+# Preserve the checked CAD exports and frozen checkpoint digest.
+*.step binary
+curved-combination-policy.json binary

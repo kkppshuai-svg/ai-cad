@@ -12,6 +12,8 @@ AI-CAD 把 FBS 的行为目标连到工程验证。系统从用户需求中提�
 
 100 类机械结构的离线实验已累计训练 20,000 组，保留每个候选的数字验收证据。[训练结果与复现](experiments/structure-training-10000/README.md)
 
+复杂曲面组合实验覆盖 100 类、2,000 组训练和 300 组留出，并记录了多步修复的通过率变化。[复杂曲面训练结果与复现](experiments/curved-surface-expansion-100/README.md)
+
 ## 从需求到验证和策略更新
 
 ```mermaid
