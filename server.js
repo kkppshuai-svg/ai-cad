@@ -90,7 +90,11 @@ const maxChatImages = boundedInt(process.env.AICAD_MAX_CHAT_IMAGES, 3, 1, 6);
 const maxChatImageBytes = boundedInt(process.env.AICAD_MAX_CHAT_IMAGE_BYTES, 2_000_000, 10_000, 8_000_000);
 const maxVisualReviewImages = boundedInt(process.env.AICAD_MAX_VISUAL_REVIEW_IMAGES, 6, 1, 8);
 const maxVisualReviewImageBytes = boundedInt(process.env.AICAD_MAX_VISUAL_REVIEW_IMAGE_BYTES, 1_500_000, 10_000, 5_000_000);
-const cadqueryPython = validateCommandPath(process.env.CADQUERY_PYTHON || path.join(__dirname, ".venv-cadquery", "bin", "python"), "CADQUERY_PYTHON");
+const portablePython = path.join(__dirname, ".runtime", "python", "python.exe");
+const defaultCadqueryPython = process.platform === "win32"
+  ? (existsSync(portablePython) ? portablePython : path.join(__dirname, ".venv-cadquery", "Scripts", "python.exe"))
+  : path.join(__dirname, ".venv-cadquery", "bin", "python");
+const cadqueryPython = validateCommandPath(process.env.CADQUERY_PYTHON || defaultCadqueryPython, "CADQUERY_PYTHON");
 const codexBin = validateCommandPath(process.env.CODEX_BIN || "codex", "CODEX_BIN");
 const codexModel = normalizeCodexModel(process.env.AICAD_CODEX_MODEL, "gpt-6-astra");
 const codexReasoningEffort = normalizeCodexReasoningEffort(process.env.AICAD_CODEX_REASONING_EFFORT, "medium");
@@ -162,7 +166,8 @@ const mimeTypes = {
 const server = createServer(async (req, res) => {
   try {
     applySecurityHeaders(res);
-    if (!isAllowedHostHeader(req.headers.host, { host, port })) {
+    const boundPort = server.address().port;
+    if (!isAllowedHostHeader(req.headers.host, { host, port: boundPort })) {
       return json(res, 403, { error: "Host is not allowed" });
     }
     if (!allowRemote && !isLocalRequest(req)) {
@@ -179,7 +184,7 @@ const server = createServer(async (req, res) => {
     }
 
     if (url.pathname.startsWith("/api/")) {
-      const guard = validateApiRequest(req);
+      const guard = validateApiRequest(req, boundPort);
       if (!guard.ok) return json(res, guard.status, { error: guard.error });
       return await handleApi(req, res, url);
     }
@@ -213,7 +218,7 @@ const server = createServer(async (req, res) => {
 });
 
 server.listen(port, host, () => {
-  console.log(`AI CAD server: http://${host}:${port}`);
+  console.log(`AI CAD server: http://${host}:${server.address().port}`);
   console.log(`CadQuery Python: ${cadqueryPython}`);
   console.log(`Codex: ${codexBin} · ${codexModel} · reasoning=${codexReasoningEffort}`);
   console.log(`LLM provider: ${llmPolicy.provider}${llmPolicy.provider === "deepseek" ? ` · ${llmPolicy.deepseek.model} · vision=${llmPolicy.deepseek.supportsImages ? "on" : "off"}` : ""}${llmPolicy.strict ? " · strict" : ""}`);
@@ -796,6 +801,12 @@ async function handleAssemblyById(req, res, url) {
 // Declaration order is match order: /api/assembly/latest must stay ahead
 // of the /api/assembly/ prefix that would otherwise swallow it.
 const apiRoutes = createRouteTable([
+  { method: "GET", path: "/api/health", handler: (req, res) => json(res, 200, {
+    ok: true,
+    service: "ai-cad",
+    pid: process.pid,
+    runtimeId: process.env.AICAD_RUNTIME_ID || ""
+  }) },
   { method: "GET", path: "/api/status", handler: handleStatus },
   { method: "POST", path: "/api/usd/export", handler: handleUsdExport },
   { method: "POST", path: "/api/usd/generate", handler: handleNativeUsdGenerate },
@@ -2924,9 +2935,9 @@ function isAllowedMethod(method) {
   return ["GET", "HEAD", "POST"].includes(String(method || "").toUpperCase());
 }
 
-function validateApiRequest(req) {
+function validateApiRequest(req, boundPort) {
   if (!isStateChangingMethod(req.method)) return { ok: true };
-  if (!isAllowedOriginHeader(req.headers.origin, { host, port })) {
+  if (!isAllowedOriginHeader(req.headers.origin, { host, port: boundPort })) {
     return { ok: false, status: 403, error: "Origin is not allowed" };
   }
   if (!isValidRequestToken(req.headers["x-ai-cad-token"], requestToken)) {

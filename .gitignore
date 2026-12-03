@@ -4,6 +4,8 @@ logs/*.log
 
 # Local runtimes and generated CAD outputs
 .venv-cadquery/
+.runtime/
+dist/
 node_modules/
 pretraining-data/
 .worktrees/
