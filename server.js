@@ -94,7 +94,7 @@ const portablePython = path.join(__dirname, ".runtime", "python", "python.exe");
 const defaultCadqueryPython = process.platform === "win32"
   ? (existsSync(portablePython) ? portablePython : path.join(__dirname, ".venv-cadquery", "Scripts", "python.exe"))
   : path.join(__dirname, ".venv-cadquery", "bin", "python");
-const cadqueryPython = validateCommandPath(process.env.CADQUERY_PYTHON || defaultCadqueryPython, "CADQUERY_PYTHON");
+const cadqueryPython = validateCommandPath(process.env.CADQUERY_PYTHON || defaultCadqueryPython, "CADQUERY_PYTHON", { allowAbsolutePath: true });
 const codexBin = validateCommandPath(process.env.CODEX_BIN || "codex", "CODEX_BIN");
 const codexModel = normalizeCodexModel(process.env.AICAD_CODEX_MODEL, "gpt-6-astra");
 const codexReasoningEffort = normalizeCodexReasoningEffort(process.env.AICAD_CODEX_REASONING_EFFORT, "medium");
@@ -2959,22 +2959,26 @@ function isLocalRequest(req) {
     || address === "localhost";
 }
 
-function validateCommandPath(value, envName) {
+function validateCommandPath(value, envName, { allowAbsolutePath = false } = {}) {
   const command = String(value || "").trim();
   if (!command) throw new Error(`${envName} is empty`);
+  if (command.split(/[\\/]/).includes("..")) {
+    throw new Error(`${envName} must not contain parent directory segments`);
+  }
+  // The CadQuery interpreter is passed directly to spawn as a single executable.
+  if (allowAbsolutePath && path.isAbsolute(command) && !/[\x00-\x1f\x7f]/.test(command)) {
+    return command;
+  }
   if (/[\s;&|`$<>(){}[\]\\'"!*?]/.test(command)) {
     throw new Error(`${envName} contains unsafe characters`);
-  }
-  if (command.includes("..")) {
-    throw new Error(`${envName} must not contain parent directory segments`);
   }
   return command;
 }
 
 function publicCommandName(command) {
   const value = String(command || "");
-  if (!value.includes("/")) return value;
-  if (value.startsWith(__dirname)) return path.relative(__dirname, value);
+  if (!/[\\/]/.test(value)) return value;
+  if (isPathInside(value, __dirname)) return path.relative(__dirname, value);
   return path.basename(value);
 }
 

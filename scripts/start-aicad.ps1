@@ -264,7 +264,11 @@ try {
             }
         }
     }
-    if (-not $launchPort) { throw "AI-CAD could not start. Check for an occupied port and see $logDir\ai-cad-error.log." }
+    if (-not $launchPort) {
+        $errorLog = Join-Path $logDir 'ai-cad-error.log'
+        Get-Content -LiteralPath $errorLog -Tail 12 -ErrorAction SilentlyContinue | Write-Host
+        throw "AI-CAD could not start. See $errorLog."
+    }
     $url = "$($localUrl):$launchPort"
     Write-Host "AI-CAD ready: $url"
     if (-not $NoBrowser) { Start-Process $url }

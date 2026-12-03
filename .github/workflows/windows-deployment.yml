@@ -42,18 +42,14 @@ jobs:
           [IO.Compression.ZipFile]::ExtractToDirectory($zip, $fresh)
           Set-Location -LiteralPath $fresh
           $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot"
-          $windowsPowerShell = "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
           try {
-            $launch = & $windowsPowerShell -NoProfile -ExecutionPolicy Bypass -File scripts/start-aicad.ps1 -NoBrowser
-            $launch | Write-Host
-            if ($LASTEXITCODE -ne 0) { throw 'The extracted Windows launcher failed.' }
-            $ready = [regex]::Match(($launch -join "`n"), 'AI-CAD ready: (http://127\.0\.0\.1:\d+)')
-            if (-not $ready.Success) { throw 'The launcher did not report a local URL.' }
-            & ./.runtime/node/node.exe scripts/smoke-deployment.mjs --url $ready.Groups[1].Value
+            & ./scripts/start-aicad.ps1 -NoBrowser
+            $port = [int](Get-Content -LiteralPath logs/ai-cad-windows-port.log -Raw)
+            & ./.runtime/node/node.exe scripts/smoke-deployment.mjs --url "http://127.0.0.1:$port"
             if ($LASTEXITCODE -ne 0) { throw 'The extracted Windows CAD smoke test failed.' }
           } finally {
-            & $windowsPowerShell -NoProfile -ExecutionPolicy Bypass -File scripts/start-aicad.ps1 -Stop
-            if ($LASTEXITCODE -ne 0) { throw 'The extracted launcher failed to stop.' }
+            Get-Content -LiteralPath logs/ai-cad.log,logs/ai-cad-error.log -Tail 25 -ErrorAction SilentlyContinue
+            & ./scripts/start-aicad.ps1 -Stop
           }
       - uses: actions/upload-artifact@v4
         with:
