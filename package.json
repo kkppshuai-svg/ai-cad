@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "mechanical:design": ".venv-cadquery/bin/python scripts/mechanical/design.py",
     "start": "node server.js",
     "dev": "node --watch server.js",
     "architecture": "node scripts/render_architecture.mjs",
