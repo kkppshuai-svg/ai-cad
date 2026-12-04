@@ -4,13 +4,13 @@
 
 | 想看什么 | 从这里开始 | 已经确认什么 |
 | --- | --- | --- |
-| 第一个零件 | [Windows 5 分钟上手](https://github.com/kkppshuai-svg/ai-cad/blob/release/windows-x64-civil/docs/windows-quickstart.md) | [Windows 自动测试](https://github.com/kkppshuai-svg/ai-cad/actions/runs/47276622853)成功启动便携版，导出的带孔板 STEP 可读回为一个有效实体。 |
+| 第一个零件 | [Windows 5 分钟上手](https://github.com/kkppshuai-svg/ai-cad/blob/v0.1.0-windows.5/docs/windows-quickstart.md) | [Windows 自动测试](https://github.com/kkppshuai-svg/ai-cad/actions/runs/47319733187)在 Edge 中加载示例、下载 STEP 并通过几何审查，下载的文件可读回为一个有效实体。 |
 | 齿轮和减速机 | [正齿轮啮合](#渐开线正齿轮啮合) · [行星减速机](#行星减速机) | 可看参数和装配关系；下方区分概念预览和精确几何。 |
 | 多零件与 STEP | [民用涡扇总装](civil-turbofan-fan.md) | 提供总装 STEP、渲染图和几何回读结果；未验证气动性能。 |
 
 ## 入门案例：带孔板
 
-便携版内置一块 **40 × 30 × 6 mm** 的安装板，中央有一个 **Ø8 mm 通孔**。解压、双击 `启动AICAD.cmd`、点「加载带孔板示例」和「下载 STEP」，不需要配置 AI 模型。想先跑一遍，再看[操作步骤](https://github.com/kkppshuai-svg/ai-cad/blob/release/windows-x64-civil/docs/windows-quickstart.md)。
+便携版内置一块 **40 × 30 × 6 mm** 的安装板，中央有一个 **Ø8 mm 通孔**。解压、双击 `启动AICAD.cmd`、点「加载带孔板示例」和「下载 STEP」，不需要配置 AI 模型。想先跑一遍，再看[操作步骤](https://github.com/kkppshuai-svg/ai-cad/blob/v0.1.0-windows.5/docs/windows-quickstart.md)。
 
 下面的截图用于展示研发中的模型和装配，不是制造或性能验收报告。
 
