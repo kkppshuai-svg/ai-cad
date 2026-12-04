@@ -4,6 +4,8 @@
 
 ## Windows x64 便携安装
 
+第一次使用？先看 [Windows 5 分钟上手](windows-quickstart.md)，用内置带孔板练习启动、审查和导出 STEP。
+
 1. 在 GitHub 的 Releases 页面下载 `AI-CAD-Windows-x64.zip`，解压到可写目录。[GitHub Releases](https://github.com/kkppshuai-svg/ai-cad/releases)
 2. 双击 `启动AICAD.cmd`。脚本启动本机服务并打开浏览器，控制台会显示实际地址。
 3. 点击 **加载带孔板示例**，查看模型并下载 STEP。便携包带有 Node.js、Python 和 CadQuery，此示例可离线运行。
