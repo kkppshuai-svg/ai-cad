@@ -4,7 +4,7 @@
 
 | 时间 | 照着做 |
 | --- | --- |
-| 0–1 分钟 | [下载 Windows x64 便携 ZIP（v0.1.0-windows.4）](https://github.com/kkppshuai-svg/ai-cad/releases/download/v0.1.0-windows.4/AI-CAD-Windows-x64.zip)。右键 ZIP → **全部解压**，放在有写入权限的目录。不要下载 Releases 里的 `Source code`，也不要在压缩包里直接运行。 |
+| 0–1 分钟 | [下载 Windows x64 便携 ZIP（v0.1.0-windows.5）](https://github.com/kkppshuai-svg/ai-cad/releases/download/v0.1.0-windows.5/AI-CAD-Windows-x64.zip)。右键 ZIP → **全部解压**，放在有写入权限的目录。不要下载 Releases 里的 `Source code`，也不要在压缩包里直接运行。 |
 | 1–2 分钟 | 双击解压目录里的 `启动AICAD.cmd`。浏览器没有自动打开，就复制启动窗口显示的本机地址。便携包已经带了示例所需的运行环境。 |
 | 2–3 分钟 | 点击 **加载带孔板示例**。不用登录模型提供器，也不用填 API Key。看到一块 **40 × 30 × 6 mm** 的板，中央有一个 **Ø8 mm 通孔**，就找对了。 |
 | 3–4 分钟 | 预览出来后点 **下载 STEP**。到浏览器的下载列表确认文件是 `.step`，不是 STL。 |
@@ -14,4 +14,4 @@
 
 这个示例走内置几何流程。想用自然语言设计新零件，或做完整视觉审查，再按[安装与运行](getting-started.md)设置模型提供器。
 
-[版本说明和校验文件](https://github.com/kkppshuai-svg/ai-cad/releases/tag/v0.1.0-windows.4) · [Windows 自动验收记录](https://github.com/kkppshuai-svg/ai-cad/actions/runs/47276622853)
+[版本说明和校验文件](https://github.com/kkppshuai-svg/ai-cad/releases/tag/v0.1.0-windows.5) · [上一版 Windows 验收记录](https://github.com/kkppshuai-svg/ai-cad/actions/runs/47276622853)

@@ -83,6 +83,9 @@ try {
         Copy-Item -LiteralPath (Join-Path $repo $relative) -Destination $target
     }
 
+    $guide = Get-Content -LiteralPath (Join-Path $bundle 'docs/windows-quickstart.md') -Raw -Encoding UTF8
+    [IO.File]::WriteAllText((Join-Path $bundle '5分钟上手.md'), $guide.Replace('](getting-started.md)', '](docs/getting-started.md)'), [Text.UTF8Encoding]::new($false))
+
     $nodePath = Join-Path $bundle '.runtime\node'
     $pythonPath = Join-Path $bundle '.runtime\python'
     New-Item -ItemType Directory -Path $nodePath, $pythonPath | Out-Null
