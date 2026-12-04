@@ -186,8 +186,10 @@ try {
     if ($portable) {
         $node = Join-Path $runtime 'node/node.exe'
         $cadPython = Join-Path $runtime 'python/python.exe'
+        $cadPackage = Join-Path $runtime 'python/Lib/site-packages/cadquery/__init__.py'
         if (-not (Test-Path -LiteralPath $node -PathType Leaf) -or
             -not (Test-Path -LiteralPath $cadPython -PathType Leaf) -or
+            -not (Test-Path -LiteralPath $cadPackage -PathType Leaf) -or
             -not (Test-Path -LiteralPath 'node_modules/three/build/three.module.js' -PathType Leaf)) {
             throw 'The portable package is incomplete. Extract the entire GitHub release ZIP to a writable folder.'
         }
@@ -217,10 +219,8 @@ try {
     }
     if (-not $launchPort) {
         if (-not $portable) { $cadPython = Install-SourceDependencies $node $nodeVersion $config.python }
-        if ($InstallOnly -or $portable) {
-            Assert-CadQuery $cadPython
-        }
         if ($InstallOnly) {
+            Assert-CadQuery $cadPython
             Write-Host "Dependencies ready. Node $nodeVersion, CadQuery $cadPython"
             return
         }
