@@ -2,7 +2,7 @@
 
 **本地 AI 参数化建模与几何审查工作台。**
 
-**[下载 Windows x64 便携版](https://github.com/kkppshuai-svg/ai-cad/releases/tag/v0.1.0-windows.4)** · **[5 分钟上手](https://github.com/kkppshuai-svg/ai-cad/blob/release/windows-x64-civil/docs/windows-quickstart.md)** · **[看工程案例](docs/examples.md)**
+**[下载 Windows x64 便携版 .5（预发布）](https://github.com/kkppshuai-svg/ai-cad/releases/tag/v0.1.0-windows.5)** · **[5 分钟上手](https://github.com/kkppshuai-svg/ai-cad/blob/v0.1.0-windows.5/docs/windows-quickstart.md)** · **[看工程案例](docs/examples.md)**
 
 第一次用？解压后双击 `启动AICAD.cmd`，加载带孔板示例，再点「下载 STEP」。这个示例不需要 API Key。想用文字设计自己的零件，再配置模型提供器。
 
