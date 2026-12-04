@@ -41,15 +41,20 @@ jobs:
           }
           [IO.Compression.ZipFile]::ExtractToDirectory($zip, $fresh)
           Set-Location -LiteralPath $fresh
-          $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot"
+          $testPython = (Get-Command python.exe).Source
+          & $testPython -m pip install playwright==1.55.0
+          if ($LASTEXITCODE -ne 0) { throw 'Browser test setup failed.' }
+          $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot;$env:SystemRoot\System32\WindowsPowerShell\v1.0"
           try {
-            & ./scripts/start-aicad.ps1 -NoBrowser
+            & ./启动AICAD.cmd -NoBrowser
             $port = [int](Get-Content -LiteralPath logs/ai-cad-windows-port.log -Raw)
             & ./.runtime/node/node.exe scripts/smoke-deployment.mjs --url "http://127.0.0.1:$port"
             if ($LASTEXITCODE -ne 0) { throw 'The extracted Windows CAD smoke test failed.' }
+            & $testPython "$env:GITHUB_WORKSPACE/.github/tests/windows_quickstart.py" "http://127.0.0.1:$port"
+            if ($LASTEXITCODE -ne 0) { throw 'Edge quickstart failed.' }
           } finally {
             Get-Content -LiteralPath logs/ai-cad.log,logs/ai-cad-error.log -Tail 25 -ErrorAction SilentlyContinue
-            & ./scripts/start-aicad.ps1 -Stop
+            & ./启动AICAD.cmd -Stop
           }
       - uses: actions/upload-artifact@v4
         with:
