@@ -2,13 +2,21 @@
 
 [中文首页](../README.zh-CN.md) · [English guide](getting-started.en.md)
 
+## Windows x64 便携安装
+
+1. 在 GitHub 的 Releases 页面下载 `AI-CAD-Windows-x64.zip`，解压到可写目录。[GitHub Releases](https://github.com/kkppshuai-svg/ai-cad/releases)
+2. 双击 `启动AICAD.cmd`。脚本启动本机服务并打开浏览器，控制台会显示实际地址。
+3. 点击 **加载带孔板示例**，查看模型并下载 STEP。便携包带有 Node.js、Python 和 CadQuery，此示例可离线运行。
+
+升级时把新版解压到新目录。旧目录保存已有模型和记录，可按需迁移 `assemblies/`、`renders/`、`workspace/` 和本机配置。
+
 ## 1. 环境要求
 
 | 组件 | 要求 | 用途 |
 | --- | --- | --- |
-| 操作系统 | Linux 或 Windows | 安装步骤分别见下文；Windows 使用显式 Python 路径 |
+| 操作系统 | Linux 或 Windows x64 | 本节为源码运行要求 |
 | Node.js | 20 或更高版本 | Web 服务、前端依赖和测试 |
-| Python | Python 3，支持 `venv` | CadQuery、OCP 和训练脚本 |
+| Python | Windows 使用 64 位 Python 3.12。Linux 使用支持 `venv` 的 Python | CadQuery、OCP 和训练脚本 |
 | 模型提供器 | AI 功能需要配置 | 默认 Codex，支持按配置使用 DeepSeek；确定性示例无需 AI 调用 |
 | USD BRep | 可选，独立 Python 3.12 环境 | NVIDIA 原生实体与精确 USD 导出 |
 | FreeCAD | 可选，提供 `freecadcmd` | FCStd/FreeCAD 桥接与后续编辑 |
@@ -18,12 +26,6 @@
 ```bash
 git clone https://github.com/kkppshuai-svg/ai-cad.git
 cd ai-cad
-```
-
-需要 FBS 独立基线时使用：
-
-```bash
-git switch feature/fbs-system
 ```
 
 ## 3. 安装依赖
@@ -37,17 +39,13 @@ bash scripts/setup_cadquery_env.sh
 
 脚本创建 `.venv-cadquery/`，安装 `requirements-cadquery.txt`，并在缺失时生成 `.env.local`。机器专用路径应写入 `.env.local`，不要写入代码默认值。
 
-Windows PowerShell：
+Windows 源码目录中运行：
 
 ```powershell
-npm ci
-py -3.12 -m venv .venv-cadquery
-& ./.venv-cadquery/Scripts/python.exe -m pip install -r requirements-cadquery.txt
-$env:CADQUERY_PYTHON = (Resolve-Path ./.venv-cadquery/Scripts/python.exe).Path
-npm start
+.\启动AICAD.cmd
 ```
 
-上述环境变量对当前终端有效。需要持久配置时，在 `.env.local` 保存 `CADQUERY_PYTHON`。默认服务地址为 `http://127.0.0.1:3101`。
+首次启动会安装锁定的 Node.js 包并创建 CadQuery 虚拟环境。之后会复用已安装依赖。源码更新时，在同一目录依次运行 `.\启动AICAD.cmd -Stop`、`git pull --ff-only` 和 `.\启动AICAD.cmd`，脚本会补齐变化的依赖。
 
 确认关键程序：
 
@@ -69,7 +67,9 @@ npm run dev            # Node watch 模式
 bash stop-ai-cad.sh    # Linux 停止后台服务
 ```
 
-默认地址为 `http://127.0.0.1:3101`。后台服务日志位于 `logs/ai-cad.log`。
+默认地址为 `http://127.0.0.1:3101`。Windows 以启动脚本输出的地址及日志位置为准。
+
+Windows 可用 `.\启动AICAD.cmd -Stop` 停止当前目录启动的服务。启动错误会写入 `logs/ai-cad-error.log`。
 
 ## 5. 首次验证
 
@@ -94,7 +94,7 @@ CadQuery 参数化构建可产生修订、特征树、验证摘要和 STEP；NVI
 
 ### 页面显示 API route not found
 
-通常是浏览器连接了旧服务或错误端口。停止旧服务，重新运行 `./launch-ai-cad.sh`，并以终端输出的地址为准。
+通常是浏览器连接了旧服务或错误端口。重新运行当前目录的启动脚本，并打开它输出的地址。
 
 ### Codex 提示未知 feature flag 或 reasoning effort
 

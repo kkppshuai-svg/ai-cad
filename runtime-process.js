@@ -74,6 +74,7 @@ export function createProcessRunner(rootDir) {
     const timeoutMs = options.timeoutMs || 30000;
     return new Promise((resolve, reject) => {
       const child = spawn(command, args, {
+        shell: false,
         cwd: options.cwd || rootDir,
         env: buildChildEnv(options.env || process.env),
         stdio: [options.input === undefined ? "ignore" : "pipe", "pipe", "pipe"]
