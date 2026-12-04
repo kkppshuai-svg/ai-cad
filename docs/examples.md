@@ -1,6 +1,18 @@
 # 工程示例
 
-以下截图来自 AI-CAD 当前研发过程，用于记录参数化几何、装配组织和工程预览能力。截图不是验收报告；模型是否可制造、可装配或满足实际工况，必须以对应修订的 BREP 验证、尺寸报告、材料计算和工程评审为准。
+新手先做一块带孔板，再看齿轮啮合和完整装配。下面把**能亲手复现的操作**、**研发截图**和**已经核对的几何结果**分开列出。
+
+| 想看什么 | 从这里开始 | 已经确认什么 |
+| --- | --- | --- |
+| 第一个零件 | [Windows 5 分钟上手](https://github.com/kkppshuai-svg/ai-cad/blob/release/windows-x64-civil/docs/windows-quickstart.md) | [Windows 自动测试](https://github.com/kkppshuai-svg/ai-cad/actions/runs/47276622853)成功启动便携版，导出的带孔板 STEP 可读回为一个有效实体。 |
+| 齿轮和减速机 | [正齿轮啮合](#渐开线正齿轮啮合) · [行星减速机](#行星减速机) | 可看参数和装配关系；下方区分概念预览和精确几何。 |
+| 多零件与 STEP | [民用涡扇总装](civil-turbofan-fan.md) | 提供总装 STEP、渲染图和几何回读结果；未验证气动性能。 |
+
+## 入门案例：带孔板
+
+便携版内置一块 **40 × 30 × 6 mm** 的安装板，中央有一个 **Ø8 mm 通孔**。解压、双击 `启动AICAD.cmd`、点「加载带孔板示例」和「下载 STEP」，不需要配置 AI 模型。想先跑一遍，再看[操作步骤](https://github.com/kkppshuai-svg/ai-cad/blob/release/windows-x64-civil/docs/windows-quickstart.md)。
+
+下面的截图用于展示研发中的模型和装配，不是制造或性能验收报告。
 
 ## 渐开线正齿轮啮合
 
