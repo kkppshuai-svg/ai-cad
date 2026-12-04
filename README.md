@@ -50,7 +50,9 @@ flowchart TD
 
 ## 快速开始
 
-需要 Node.js 20+、支持 `venv` 的 Python。Linux：
+**Windows x64** 从 [GitHub Releases](https://github.com/kkppshuai-svg/ai-cad/releases) 下载 `AI-CAD-Windows-x64.zip`。解压后双击 `启动AICAD.cmd`，浏览器打开后点击 **加载带孔板示例**。便携包自带 Node.js、Python 和 CadQuery。
+
+**Linux** 可从源码运行。需要 Node.js 20+ 和支持 `venv` 的 Python。
 
 ```bash
 git clone https://github.com/kkppshuai-svg/ai-cad.git

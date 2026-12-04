@@ -21,7 +21,9 @@
 
 ## 快速开始
 
-需要 Node.js 20+、支持 `venv` 的 Python。Linux：
+**Windows x64** 在 [GitHub Releases](https://github.com/kkppshuai-svg/ai-cad/releases) 下载 `AI-CAD-Windows-x64.zip`，解压后双击 `启动AICAD.cmd`。进入网页后可直接加载带孔板示例。
+
+**Linux** 源码运行需要 Node.js 20+ 和支持 `venv` 的 Python。
 
 ```bash
 git clone https://github.com/kkppshuai-svg/ai-cad.git

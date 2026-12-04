@@ -20,19 +20,21 @@ npm start
 
 The setup script creates `.venv-cadquery` and creates `.env.local` if absent. Open `http://127.0.0.1:3101`. `npm start` runs in the foreground; stop it with Ctrl+C. Linux background launch/stop scripts are also available.
 
-## Windows PowerShell
+## Windows x64 portable package
 
-After cloning and entering the repository:
+Download `AI-CAD-Windows-x64.zip`, extract it to a writable folder, then double-click `启动AICAD.cmd`. The package includes Node.js, Python, and CadQuery. When the launcher opens the browser, load the drilled-plate example to build a STEP solid locally. [GitHub Releases](https://github.com/kkppshuai-svg/ai-cad/releases)
+
+Extract updates to a new folder. Copy the local model output and settings you want to carry forward.
+
+### Run from source on Windows
+
+Install Node.js 20+ and x64 Python 3.12. Run the launcher from the root of the checkout.
 
 ```powershell
-npm ci
-py -3.12 -m venv .venv-cadquery
-& ./.venv-cadquery/Scripts/python.exe -m pip install -r requirements-cadquery.txt
-$env:CADQUERY_PYTHON = (Resolve-Path ./.venv-cadquery/Scripts/python.exe).Path
-npm start
+.\启动AICAD.cmd
 ```
 
-The variable applies to the current terminal. Save the Python path in `.env.local` for persistent configuration. Keep local paths and credentials outside source commits.
+The first run installs the locked web and CAD dependencies. Later runs reuse them. Read the URL and log path printed by the launcher.
 
 ## First model and review
 

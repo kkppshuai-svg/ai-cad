@@ -190,7 +190,7 @@ async function init() {
     state.requestToken = status.requestToken || "";
     state.usdBrepAvailable = Boolean(status.usdBrep?.available);
     els.usdExportBtn.hidden = !state.usdBrepAvailable;
-    els.usdDemoBtn.hidden = !state.usdBrepAvailable;
+    els.usdDemoBtn.hidden = false;
     els.usdPlanetaryBtn.hidden = !state.usdBrepAvailable;
     els.compareKernelsBtn.hidden = !state.usdBrepAvailable;
     state.previewEngine = state.usdBrepAvailable && localStorage.getItem("ai-cad-modeling-engine") !== "cadquery" ? "usd-brep" : "cadquery";
