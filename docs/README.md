@@ -11,7 +11,7 @@
 3. [配置参考](configuration.md)：配置模型、超时、搜索、安全和数据目录。
 4. [HTTP API](api.md)：集成前端、脚本或其他本机客户端。
 5. [验证与自动修复](validation-and-repair.md)：理解“通过”“失败”和“已修复”的工程含义。
-6. [工程示例](examples.md) · 查看齿轮啮合、减速机与[民用涡扇主风扇](civil-turbofan-fan.md)。
+6. [工程示例](examples.md) · 查看齿轮啮合、减速机、[民用涡扇发动机整机](civil-turbofan-engine.md)与[主风扇](civil-turbofan-fan.md)。
 7. [FBS 系统规范](fbs-system.md)：理解 FBS 如何进入 CAD 计划和 BREP 验收。
 8. [参数化编辑](parametric-editing.md)：实现稳定特征 ID 和局部修订。
 9. [开发与测试](development.md)：修改代码、运行回归和维护文档。

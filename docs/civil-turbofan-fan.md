@@ -2,6 +2,8 @@
 
 这是一个从单片叶片到整圈风扇的 CadQuery/OpenCascade 建模案例。11 道截面放样形成 B 样条叶身，单片含平台、叶颈和轴向燕尾榫根。18 片同型叶片绕 Z 轴等距安装，轮盘和圆鼻整流罩分别建模。图中的材质和灯光由 Blender 加到同一组 CAD 导出的网格上。
 
+这组主风扇也装入了[民用涡扇发动机整机案例](civil-turbofan-engine.md)，可查看完整外观、结构剖视和双轴运动演示。
+
 ![18 片主风扇正视、榫槽示意和独立叶片](assets/examples/civil-fan/structure.png)
 
 <img src="assets/examples/civil-fan/blade.jpg" alt="单片主叶片的曲面、平台和燕尾榫根" width="365">

@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 第一个零件 | [Windows 5 分钟上手](https://github.com/kkppshuai-svg/ai-cad/blob/v0.1.0-windows.5/docs/windows-quickstart.md) | [Windows 自动测试](https://github.com/kkppshuai-svg/ai-cad/actions/runs/47319733187)在 Edge 中加载示例、下载 STEP 并通过几何审查，下载的文件可读回为一个有效实体。 |
 | 齿轮和减速机 | [正齿轮啮合](#渐开线正齿轮啮合) · [行星减速机](#行星减速机) | 可看参数和装配关系；下方区分概念预览和精确几何。 |
-| 多零件与 STEP | [民用涡扇总装](civil-turbofan-fan.md) | 提供总装 STEP、渲染图和几何回读结果；未验证气动性能。 |
+| 多零件与 STEP | [民用涡扇发动机整机](civil-turbofan-engine.md) | 完整和剖切 STEP 均回读为 560 个有效实体，附燃烧室接口核验和双轴运动演示。 |
 
 ## 入门案例：带孔板
 
@@ -35,6 +35,10 @@
 ![AI-CAD 谐波减速机示例](assets/examples/harmonic-reducer.png)
 
 展示谐波减速机概念装配及透明工程查看。该示例主要证明多层结构表达和装配预览能力；柔轮变形、齿形接触、材料疲劳、刚度和传动误差仍需专用仿真与试验验证。
+
+## 民用涡扇发动机整机
+
+扩展至 12 个子装配的双轴整机，包含内外涵道和环形燃烧室。剖切视图可查看压气机出口与燃烧室的连接，离线演示可分别调节两根轴的转速。[查看修正版渲染、STEP 与核验](civil-turbofan-engine.md)
 
 ## 民用涡扇主风扇
 
