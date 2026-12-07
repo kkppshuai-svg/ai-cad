@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "ok": false,
+  "operation": "mounting_plate",
+  "units": "mm",
+  "occt_binding": "7.8.1.1",
+  "native_brep_valid": true,
+  "step_readback_valid": true,
+  "measured_on": "step_readback",
+  "step": "plate.step",
+  "checks": {
+    "pitch_x": [
+      {
+        "measured": 40.35,
+        "nominal": 40.0,
+        "allowed": [
+          39.8,
+          40.2
+        ],
+        "pass": false,
+        "out_of_tolerance_by": 0.15
+      },
+      {
+        "measured": 40.35,
+        "nominal": 40.0,
+        "allowed": [
+          39.8,
+          40.2
+        ],
+        "pass": false,
+        "out_of_tolerance_by": 0.15
+      }
+    ],
+    "pitch_y": [
+      {
+        "measured": 16.0,
+        "nominal": 16.0,
+        "allowed": [
+          15.8,
+          16.2
+        ],
+        "pass": true,
+        "out_of_tolerance_by": 0
+      },
+      {
+        "measured": 16.0,
+        "nominal": 16.0,
+        "allowed": [
+          15.8,
+          16.2
+        ],
+        "pass": true,
+        "out_of_tolerance_by": 0
+      }
+    ],
+    "hole_diameter": [
+      {
+        "measured": 4.0,
+        "nominal": 4.0,
+        "allowed": [
+          3.9,
+          4.1
+        ],
+        "pass": true,
+        "out_of_tolerance_by": 0
+      },
+      {
+        "measured": 4.0,
+        "nominal": 4.0,
+        "allowed": [
+          3.9,
+          4.1
+        ],
+        "pass": true,
+        "out_of_tolerance_by": 0
+      },
+      {
+        "measured": 4.0,
+        "nominal": 4.0,
+        "allowed": [
+          3.9,
+          4.1
+        ],
+        "pass": true,
+        "out_of_tolerance_by": 0
+      },
+      {
+        "measured": 4.0,
+        "nominal": 4.0,
+        "allowed": [
+          3.9,
+          4.1
+        ],
+        "pass": true,
+        "out_of_tolerance_by": 0
+      }
+    ]
+  },
+  "suggested_changes": [
+    {
+      "path": "/part/pitch_x",
+      "value": 40.0
+    }
+  ]
+}

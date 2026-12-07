@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "operation": "mounting_plate",
+  "units": "mm",
+  "part": {
+    "length": 60, "width": 30, "thickness": 6,
+    "hole_diameter": 4, "pitch_x": 40.35, "pitch_y": 16
+  },
+  "requirements": {
+    "pitch_x": {"nominal": 40, "tolerance": 0.2},
+    "pitch_y": {"nominal": 16, "tolerance": 0.2},
+    "hole_diameter": {"nominal": 4, "tolerance": 0.1}
+  }
+}
