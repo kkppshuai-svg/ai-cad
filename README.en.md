@@ -23,7 +23,9 @@ Build and edit CAD models from text or reference images, inspect the result in 3
 
 ## Quick start
 
-Node.js 20+ and Python with `venv`. Linux:
+**Windows x64.** Download `AI-CAD-Windows-x64.zip` from [GitHub Releases](https://github.com/kkppshuai-svg/ai-cad/releases), extract it, and double-click `启动AICAD.cmd`. Load the drilled-plate example when the browser opens.
+
+**Linux.** Run from source with Node.js 20+ and Python with `venv`.
 
 ```bash
 git clone https://github.com/kkppshuai-svg/ai-cad.git
